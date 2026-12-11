@@ -26,16 +26,16 @@ export interface PestProduct {
 export const topProductsByPest: Record<string, PestProduct[]> = {
   'rats': [
     {
-      name: 'Rat Reaper XXL Snap Trap',
-      asin: 'B08V918HNB',
+      name: 'BATUUTAH XXL Rat Traps, 2 Pack',
+      asin: 'B0BWQ61ZL2',
       bestFor: 'Best Overall',
-      features: ['Extra large snap trap designed for UK rats', 'Professional quality construction'],
+      features: ['Two extra-large snap traps; number of pieces listed as 2', 'Target species listed as Mouse, Rat'],
     },
     {
-      name: 'ROSHIELD Rat Bait Station Box',
+      name: 'Mastertrap Rat Bait Station Box',
       asin: 'B07W9FMLWF',
       bestFor: 'Best for Pet & Child Safety',
-      features: ['Lockable tamper-resistant bait station', 'Protects bait from children and pets'],
+      features: ['A snap trap inside a box, one unit with a black lid', 'The maker describes a double-lock lid'],
     },
     {
       name: 'ROSHIELD 4-Pack Rat Trap',
@@ -52,10 +52,10 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
  features: ['Professional quality snap traps — 6-pack', ],
     },
     {
-      name: 'Trisiki 6-Pack Heavy Duty Mouse Trap',
-      asin: 'B08ML78RC5',
+      name: 'Trisiki 2-Pack Reusable Snap Trap',
+      asin: 'B0DQTB7P2P',
       bestFor: 'Best Heavy Duty',
-      features: ['Heavy-duty high-sensitivity snap traps', 'Effective for persistent mouse problems'],
+      features: ['Titled as a 2-pack of reusable snap traps', 'The maker describes a detachable bait cup and ABS and steel'],
     },
     {
       name: 'ASPECTEK 6-Pack Mouse Trap',
@@ -72,10 +72,10 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
       features: ['4-meter jet spray for safe distance application', 'Professional strength formula'],
     },
     {
-      name: 'Zero In Ultra Power XL Wasp Trap',
-      asin: 'B08BJ1LFNS',
+      name: 'Pest-X Pro Vortex Wasp Trap, 2 Pack',
+      asin: 'B0H8XRYM9R',
       bestFor: 'Best Wasp Trap',
-      features: ['Dual chamber reusable design', 'Ready-baited — just add water'],
+      features: ['Titled as a 2-pack with four attractant sachets', 'The maker says it uses lure alone and no poisons'],
     },
     {
       name: 'Zero In Wasp Killer 300ml',
@@ -100,10 +100,10 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
   ],
   'cockroaches': [
     {
-      name: 'Cockroach Sticky Traps 12-Pack',
-      asin: 'B075FM7TST',
+      name: 'Super Ninja Cockroach Traps, 12 Pack',
+      asin: 'B0BQ3DGXQP',
       bestFor: 'Best for Monitoring',
-      features: ['Toxin-free sticky traps', 'Food attractant lures cockroaches to the trap'],
+      features: ['Twelve traps with food-bait glue; number of pieces 12', 'Target species listed as Cockroach; material listed as Paper'],
     },
   ],
   'ants': [
@@ -171,7 +171,7 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
       name: 'London Moth Killer Pheromone Traps',
       asin: 'B0CGB12XNN',
       bestFor: 'Best Pheromone Trap',
-      features: ['Six traps per pack for whole-home monitoring', 'Pheromone-based — attracts and traps male moths'],
+      features: ['Ten sticky pheromone traps, as the listing title states', 'Listed for the common clothes moth'],
     },
     {
       name: 'Acana Carpet & Fabric Moth Killer Spray',

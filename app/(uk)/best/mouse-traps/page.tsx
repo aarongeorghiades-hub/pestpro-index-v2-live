@@ -10,8 +10,9 @@ import DecisionBox from '@/components/DecisionBox';
 // rank numerals, anchor ids and card order UNCHANGED as ruled. The subtitle's "Our pick
 // of the most effective" is held by the standing rule and reported.
 //
-// Card names were corrected against their listings at S67 R10 and S68 R1 (Trisiki 4-pack,
-// AKCHY, UNIQU) and are carried as corrected. The old page's "one in ten UK properties"
+// Card names were corrected against their listings at S67 R10 and S68 R1 (Trisiki,
+// AKCHY, UNIQU). On 2026-12-11 B08ML78RC5 resolved to B0DQTB7P2P, titled as a 2-pack,
+// and the Trisiki card follows that listing. The old page's "one in ten UK properties"
 // BPCA figure, "spoke with professional pest controllers" and "trusted by pest
 // controllers" are gone: 11 unsourced sentences deleted, none softened. Three G3 hits
 // cleared.
@@ -117,24 +118,24 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-heavy-duty",
-    asin: "B08ML78RC5",
+    asin: "B0DQTB7P2P",
     rank: 2,
-    cardName: "Trisiki 4-Pack Heavy Duty Mouse Trap",
+    cardName: "Trisiki 2-Pack Reusable Snap Trap",
     cardLabel: "Best Heavy Duty",
     features: [
-      "Fetched title: 4 Pack Upgraded Rat Traps; number of pieces 4",
-      "Target species listed as Mouse, Rat",
-      "Material listed as ABS plastic; 318g",
-      "The maker describes it as a larger trap for a range of rodent sizes",
+      "Fetched title: Mouse Traps, 2 Pack Reusable Snap Traps that Kill Instantly",
+      "Unit count 2; the maker's pack line reads 2x Mouse Traps",
+      "The maker describes a detachable bait cup and ABS and steel; the material row reads Plastic",
+      "Item weight listed as 110 g; colour black",
     ],
-    tableCells: ["Trisiki 4-Pack", "Snap trap; 4, as listed", "Best Heavy Duty"],
+    tableCells: ["Trisiki 2-Pack", "Snap trap; 2, as the title states", "Best Heavy Duty"],
     h2Label: "Best Heavy Duty",
-    h2Name: "Trisiki 4-Pack Heavy Duty Mouse Trap",
+    h2Name: "Trisiki 2-Pack Reusable Snap Trap",
     tocLabel: "Best Heavy Duty",
-    tocName: "Trisiki 4-Pack",
-    pick: "If it could be a mouse or a rat: four larger ABS traps listed for both.",
-    blurb: "Pick these if the droppings could be a rat's as well as a mouse's. The listing names both as target species, and the maker describes a larger trap made for a range of rodent sizes. You get four, in ABS plastic.",
-    pros: ["Four traps in the pack", "Listed for mice and rats", "ABS plastic, 318g as listed", "Larger trap for a range of rodent sizes, per the maker"],
+    tocName: "Trisiki 2-Pack",
+    pick: "A 2-pack of reusable snap traps, with a detachable bait cup the maker describes.",
+    blurb: "The title is a 2-pack of reusable snap traps. The maker describes a detachable bait cup and ABS and steel; the material row reads Plastic, and the item weight is listed as 110 g. There is no target-species row on this listing.",
+    pros: ["Two traps in the pack", "Detachable bait cup, per the maker", "ABS and steel, per the maker; material row reads Plastic", "Item weight listed as 110 g"],
   },
   {
     anchorId: "best-budget",
@@ -270,8 +271,8 @@ export default function BestMouseTrapsPage() {
       <p>
         Here are five mouse traps: three snap traps and two humane live-catch
         traps. The ROSHIELD six-pack is our overall pick if you want several
-        traps down at once, and the Trisiki suits you if the droppings could be
-        a rat&rsquo;s. For catch and release, the AKCHY pair is ABS plastic and
+        traps down at once, and the Trisiki is a 2-pack of reusable snap traps
+        with a detachable bait cup. For catch and release, the AKCHY pair is ABS plastic and
         the UNIQU pair is wooden cages.
       </p>
 
@@ -460,13 +461,13 @@ export default function BestMouseTrapsPage() {
       </p>
       <h3>2. How many in the pack</h3>
       <p>
-        Six, four, six, two and two, per the listings&rsquo; number-of-pieces
-        rows. The Trisiki card was corrected from six to four against its
-        listing at S67 R10.
+        Six, two, six, two and two, in that order down the page. The Trisiki
+        title is a 2-pack of reusable snap traps.
       </p>
       <h3>3. What the listing says it is made of</h3>
       <p>
-        ABS plastic for the Trisiki and AKCHY, plastic for the ASPECTEK, wood
+        ABS and steel, per the maker, for the Trisiki, whose material row reads
+        Plastic; ABS plastic for the AKCHY, plastic for the ASPECTEK, wood
         with a wire cage for the UNIQU. Roshield&rsquo;s listing states a
         welded kill bar and a high-strength spring rather than a material.
       </p>
@@ -515,7 +516,7 @@ export default function BestMouseTrapsPage() {
           Nebraska Extension.
         </li>
         <li>
-          <strong>Set more than one.</strong> The packs here are six, four,
+          <strong>Set more than one.</strong> The packs here are six, two,
           six, two and two.
         </li>
         <li>

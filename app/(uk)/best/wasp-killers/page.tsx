@@ -116,25 +116,25 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-trap",
-    asin: "B08BJ1LFNS",
+    asin: "B0H8XRYM9R",
     rank: 2,
-    cardName: "Zero In Ultra Power XL Wasp Trap",
+    cardName: "Pest-X Pro Vortex Wasp Trap, 2 Pack",
     cardLabel: "Best Wasp Trap",
     features: [
-      "Listed as poison-free, supplied with 2 sachets of attractant bait",
-      "Listed for outdoor use: gardens, smallholdings, refuse areas, stables and barns",
-      "Listed as reusable, with a refill available and a twist-off base for emptying",
-      "Listing directions: put the trap in a bag in a freezer for 2 hours before emptying",
-      "Target species listed as Wasp",
+      "Fetched title: Vortex Reusable Wasp Trap with 4 Attractant Sachets, 2 Pack",
+      "Number of items listed as 2; the unit-count row reads 1.0 count",
+      "The maker says four 50ml sachets, one mixed with 150ml of water, each lasting up to two weeks",
+      "The maker describes heavy-duty plastic, a hanging hook, and 9.5 x 9.5 x 20 cm",
+      "The maker says no poisons, sprays or zappers, and that it uses lure alone",
     ],
-    tableCells: ["Zero In XL Wasp Trap", "Baited trap; poison-free; outdoor, as listed", "Best Wasp Trap"],
+    tableCells: ["Pest-X Pro Vortex, 2 pack", "Hanging trap; lure only, per the maker; 4 sachets", "Best Wasp Trap"],
     h2Label: "Best Wasp Trap",
-    h2Name: "Zero In Ultra Power XL Wasp Trap",
+    h2Name: "Pest-X Pro Vortex Wasp Trap",
     tocLabel: "Best Trap",
-    tocName: "Zero In XL",
-    pick: "For wasps around the garden: a reusable, poison-free trap with two bait sachets.",
-    blurb: "Pick the trap if wasps are bothering you around the garden and there is no nest to treat. It is listed as poison-free and reusable, comes with two sachets of attractant bait, and has a twist-off base with a refill available. The listing covers outdoor use in gardens, smallholdings, refuse areas, stables and barns.",
-    pros: ["Poison-free, as listed", "2 bait sachets supplied; refill available", "Reusable, with a twist-off base", "Listed for gardens, refuse areas, stables and barns"],
+    tocName: "Pest-X Pro Vortex",
+    pick: "For wasps around the garden: a reusable hanging trap with four attractant sachets.",
+    blurb: "Pick the trap if wasps are bothering you around the garden and there is no nest to treat. The title is a 2-pack with four attractant sachets. The maker says to mix one 50ml sachet with 150ml of water, and that the trap uses lure alone, with no poisons.",
+    pros: ["Titled as a 2-pack with four attractant sachets", "Reusable hanging trap, per the maker", "No poisons, the maker says", "Number of items listed as 2"],
   },
   {
     anchorId: "best-spray",
@@ -254,7 +254,7 @@ export default function BestWaspKillersPage() {
         Four wasp products, each matched to a job. Rentokil&rsquo;s foam suits a
         nest you can reach, and the Zero In foam is listed as reaching up to 2
         metres if you want to keep your distance. If there is no nest and the
-        wasps are around the garden, the Zero In trap is poison-free, and for a
+        wasps are around the garden, the Pest-X Pro trap uses lure alone, and for a
         nest you cannot get at there is Rentokil&rsquo;s powder.
       </p>
 
@@ -388,8 +388,8 @@ export default function BestWaspKillersPage() {
       {/* [1] Legal */}
       <h2 id="legal">The Legal Position on Wasp Products</h2>
       <p>
-        Three of the four products are insecticides; the trap is poison-free by
-        its listing. HSE&rsquo;s guidance on using biocides:{" "}
+        Three of the four products are insecticides; the trap&rsquo;s maker says
+        it uses lure alone and no poisons. HSE&rsquo;s guidance on using biocides:{" "}
         <em>
           &ldquo;If you are a member of the public, you should only use
           biocidal products that are intended for the general public -
@@ -423,8 +423,8 @@ export default function BestWaspKillersPage() {
         <em>&ldquo;However, larger nests may require professional treatment.&rdquo;</em>
       </p>
       <p>
-        <strong>A trap does not treat a nest.</strong> The Zero In trap is
-        listed for outdoor use with a bait attractant. It is for wasps in the
+        <strong>A trap does not treat a nest.</strong> The Pest-X Pro trap is a
+        reusable hanging trap with attractant sachets. It is for wasps in the
         garden, not the colony they came from.
       </p>
       <p>
@@ -488,8 +488,8 @@ export default function BestWaspKillersPage() {
           late evening or early morning.
         </li>
         <li>
-          <strong>Empty the trap the way its listing says.</strong> Bagged and
-          frozen for two hours first.
+          <strong>Empty the trap the way its listing says.</strong> The maker says
+          rinse it and re-bait with one sachet mixed into 150ml of water.
         </li>
       </ol>
 
