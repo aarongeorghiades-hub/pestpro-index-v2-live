@@ -253,6 +253,11 @@ export default function BedBugsPage() {
       readingTime="15 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
+      relatedPages={[
+        { title: 'German cockroaches', href: '/us/german-cockroaches' },
+        { title: 'House mice', href: '/us/house-mice' },
+        { title: 'All US pest guides', href: '/us' },
+      ]}
       homeHref={BED_BUGS_HOME}
       clusterNav={BED_BUGS_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}

@@ -112,8 +112,10 @@ type ProductRecord = {
 //
 // AWARD LABELS, RANK NUMERALS AND CARD ORDER ARE UNCHANGED: this is not a Law 191 route,
 // so the existing labels stand. ONE CARD NAME IS CORRECTED TO ITS FETCHED TITLE (S50-H):
-// the sticky traps are a 12-pack whose listing brand row reads Rentokil while its
-// manufacturer row reads Trapro, and the card now says so rather than picking one.
+// the sticky traps were a 12-pack whose listing brand row read Rentokil while its
+// manufacturer row read Trapro. On 2026-12-11 that ASIN (B075FM7TST) was currently
+// unavailable. The card is now Super Ninja B0BQ3DGXQP, also a 12-pack, in stock
+// that day. Award label and rank are unchanged.
 const products: ProductRecord[] = [
   {
     anchorId: "best-overall",
@@ -139,25 +141,25 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-monitoring",
-    asin: "B075FM7TST",
+    asin: "B0BQ3DGXQP",
     rank: 2,
-    cardName: "Cockroach Sticky Traps with Bait — 12 Pack",
+    cardName: "Super Ninja Cockroach Traps, 12 Pack",
     cardLabel: "Best for Monitoring",
     features: [
-      "12 fold-together sticky traps, with bait pellets included, as listed",
-      "Target species listed as Ant, Cockroach, Spider",
-      "The maker describes the glue coating as BASF and the trap material as non-toxic",
-      "Listed for corners of kitchens, cupboards, cabinets and behind furniture",
-      "Brand row reads Rentokil while the manufacturer row reads Trapro — the listing gives both",
+      "Fetched title: Super Ninja Cockroach Killer, 12 Traps with Food Bait Infused Glue",
+      "Number of pieces 12; target species listed as Cockroach",
+      "Material listed as Paper; item weight listed as 160 g",
+      "The maker says unfold, peel the strip and place the trap, with no sprays and no batteries",
+      "The power-source row reads AC, which the maker's no-batteries line does not explain",
     ],
-    tableCells: ["Cockroach sticky traps, 12 pack", "Monitoring trap", "None — glue and bait pellet", "12 traps", "Best for Monitoring"],
+    tableCells: ["Super Ninja traps, 12 pack", "Monitoring trap", "None — glue with food bait, as listed", "12 traps", "Best for Monitoring"],
     h2Label: "Best for Monitoring",
-    h2Name: "Cockroach Sticky Traps, 12 Pack",
+    h2Name: "Super Ninja Cockroach Traps, 12 Pack",
     tocLabel: "Best for Monitoring",
-    tocName: "Cockroach Sticky Traps",
-    pick: "Best for tracking activity: 12 sticky traps with bait pellets, for corners and cupboards.",
-    blurb: "These suit you if you want to see where cockroaches are running and whether numbers fall after baiting. The pack has twelve fold-together sticky traps with bait pellets included, listed for kitchen corners, cupboards, cabinets and behind furniture. The maker describes the trap material as non-toxic.",
-    pros: ["12 fold-together traps per pack", "Bait pellets included, as listed", "Listed for kitchen corners, cupboards and behind furniture", "Trap material described as non-toxic by the maker"],
+    tocName: "Super Ninja Cockroach Traps",
+    pick: "Best for tracking activity: 12 paper traps with food-bait glue.",
+    blurb: "These suit you if you want to see where cockroaches are running and whether numbers fall after baiting. The title is 12 traps with food bait in the glue, the target species is listed as Cockroach, and the material row reads Paper. The maker says to unfold the trap, peel the strip and place it, with no sprays and no batteries.",
+    pros: ["12 traps in the pack", "Food bait in the glue, per the title", "Target species listed as Cockroach", "Material listed as Paper"],
   },
 ];
 

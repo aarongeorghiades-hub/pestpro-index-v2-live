@@ -137,7 +137,11 @@ const tocItems = [
   { id: 'sources', title: 'Sources' },
 ];
 
-const relatedPages = [{ title: 'Armadillos: damage, range and control', href: '/us/armadillos' }];
+const relatedPages = [
+  { title: 'Armadillos: damage, range and control', href: '/us/armadillos' },
+  { title: 'Raccoon cage traps', href: '/us/best-raccoon-traps' },
+  { title: 'All US pest guides', href: '/us' },
+];
 
 // The sourced minimum every carded trap is measured against, quoted once here and
 // repeated beside each card so the reader never has to scroll back for it.

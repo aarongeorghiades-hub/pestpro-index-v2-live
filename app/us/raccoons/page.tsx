@@ -172,6 +172,11 @@ export default function RaccoonsPage() {
       lastUpdated="August 2026"
       readingTime="10 min"
       tocItems={tocItems}
+      relatedPages={[
+        { title: 'Raccoon cage traps', href: '/us/best-raccoon-traps' },
+        { title: 'Armadillo traps', href: '/us/best-armadillo-traps' },
+        { title: 'All US pest guides', href: '/us' },
+      ]}
       homeHref={RACCOON_HOME}
       clusterNav={RACCOON_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}

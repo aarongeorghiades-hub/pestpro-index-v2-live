@@ -55,6 +55,34 @@ export const dynamic = 'force-dynamic';
 
 const APP_DIR = path.join(process.cwd(), 'app');
 const ROUTES_MANIFEST = path.join(process.cwd(), '.next', 'app-path-routes-manifest.json');
+const PAGE_FILE_EXTS = ['.tsx', '.ts', '.jsx', '.js'] as const;
+
+type DiscoveredRoute = { urlPath: string; lastModified: Date };
+
+// lastmod is the source file's mtime, which stays put between requests. new Date()
+// on every sitemap load told crawlers that all 1,684 URLs had just changed.
+function fileDate(relFromRoot: string): Date {
+  try {
+    return fs.statSync(path.join(process.cwd(), relFromRoot)).mtime;
+  } catch {
+    return fs.statSync(path.join(process.cwd(), 'app/(uk)/sitemap.ts')).mtime;
+  }
+}
+
+function mtimeForPageKey(key: string): Date {
+  const normalized = key.replace(/^\//, '');
+  const bases = [path.join(process.cwd(), 'app', normalized), path.join(process.cwd(), normalized)];
+  for (const base of bases) {
+    for (const ext of PAGE_FILE_EXTS) {
+      try {
+        return fs.statSync(base + ext).mtime;
+      } catch {
+        // The manifest key's spelling varies by Next version; try the next file.
+      }
+    }
+  }
+  return fileDate('app/(uk)/sitemap.ts');
+}
 
 // Discovery must never silently degrade. If both sources fail, or return an
 // implausibly small set, emitting a truncated sitemap would tell Google that
@@ -106,17 +134,17 @@ function isPublishable(urlPath: string): boolean {
 }
 
 // ---- source 1: the build's own route manifest -----------------------------
-function discoverFromManifest(): string[] {
+function discoverFromManifest(): DiscoveredRoute[] {
   const raw = fs.readFileSync(ROUTES_MANIFEST, 'utf8');
   const manifest = JSON.parse(raw) as Record<string, string>;
   return Object.entries(manifest)
     .filter(([key]) => key.endsWith('/page'))
-    .map(([, urlPath]) => urlPath);
+    .map(([key, urlPath]) => ({ urlPath, lastModified: mtimeForPageKey(key) }));
 }
 
 // ---- source 2: the app/ source tree ---------------------------------------
-function discoverFromFilesystem(): string[] {
-  const found: string[] = [];
+function discoverFromFilesystem(): DiscoveredRoute[] {
+  const found: DiscoveredRoute[] = [];
   const walk = (dir: string, segments: string[]) => {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
       if (entry.isDirectory()) {
@@ -126,16 +154,20 @@ function discoverFromFilesystem(): string[] {
           name.startsWith('(') && name.endsWith(')') ? segments : [...segments, name];
         walk(path.join(dir, name), next);
       } else if (/^page\.(tsx|ts|jsx|js)$/.test(entry.name)) {
-        found.push('/' + segments.join('/'));
+        const joined = '/' + segments.join('/');
+        found.push({
+          urlPath: joined === '/' ? '/' : joined,
+          lastModified: fs.statSync(path.join(dir, entry.name)).mtime,
+        });
       }
     }
   };
   walk(APP_DIR, []);
-  return found.map((p) => (p === '/' ? '/' : p));
+  return found;
 }
 
-function discoverStaticRoutes(): string[] {
-  let discovered: string[] = [];
+function discoverStaticRoutes(): DiscoveredRoute[] {
+  let discovered: DiscoveredRoute[] = [];
   let source = 'manifest';
   try {
     discovered = discoverFromManifest();
@@ -143,11 +175,16 @@ function discoverStaticRoutes(): string[] {
     source = 'filesystem';
     discovered = discoverFromFilesystem();
   }
-  if (discovered.filter(isPublishable).length < MIN_EXPECTED_STATIC_ROUTES && source === 'manifest') {
+  if (discovered.filter((route) => isPublishable(route.urlPath)).length < MIN_EXPECTED_STATIC_ROUTES && source === 'manifest') {
     source = 'filesystem';
     discovered = discoverFromFilesystem();
   }
-  const publishable = Array.from(new Set(discovered.filter(isPublishable))).sort();
+  const byPath = new Map<string, DiscoveredRoute>();
+  for (const route of discovered) {
+    if (!isPublishable(route.urlPath) || byPath.has(route.urlPath)) continue;
+    byPath.set(route.urlPath, route);
+  }
+  const publishable = Array.from(byPath.values()).sort((a, b) => a.urlPath.localeCompare(b.urlPath));
   if (publishable.length < MIN_EXPECTED_STATIC_ROUTES) {
     throw new Error(
       `[sitemap] route discovery returned ${publishable.length} static routes via ${source}, ` +
@@ -261,7 +298,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((p) => p.slug && !isProviderThin(p) && !seenSlugs.has(p.slug) && seenSlugs.add(p.slug))
     .map((p) => ({
       url: `${baseUrl}/provider/${p.slug}`,
-      lastModified: new Date(),
+      lastModified: fileDate('app/(uk)/provider/[slug]/page.tsx'),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     }));
@@ -270,7 +307,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const regions = getAllRegions();
   const regionUrls = regions.map((region) => ({
     url: `${baseUrl}/pest-control/${region.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/data/regions.ts'),
     changeFrequency: 'weekly' as const,
     priority: region.status === 'live' ? 0.8 : 0.7,
   }));
@@ -280,7 +317,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const boroughs = listedPlaces('london', getAllBoroughs());
   const boroughUrls = boroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/london/london-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -289,7 +326,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const manchesterBoroughs = listedPlaces('manchester', getAllManchesterBoroughs());
   const manchesterBoroughUrls = manchesterBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/manchester/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/manchester/manchester-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -298,7 +335,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const liverpoolBoroughs = listedPlaces('liverpool', getAllLiverpoolBoroughs());
   const liverpoolBoroughUrls = liverpoolBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/liverpool/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/liverpool/liverpool-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -307,7 +344,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const leedsBoroughs = listedPlaces('leeds', getAllLeedsBoroughs());
   const leedsBoroughUrls = leedsBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/leeds/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/leeds/leeds-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -316,7 +353,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const nottinghamBoroughs = listedPlaces('nottingham', getAllNottinghamBoroughs());
   const nottinghamBoroughUrls = nottinghamBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/nottingham/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/nottingham/nottingham-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -325,7 +362,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const brightonBoroughs = listedPlaces('brighton', getAllBrightonBoroughs());
   const brightonBoroughUrls = brightonBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/brighton/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/brighton/brighton-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -334,7 +371,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const sheffieldBoroughs = listedPlaces('sheffield', getAllSheffieldBoroughs());
   const sheffieldBoroughUrls = sheffieldBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/sheffield/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/sheffield/sheffield-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -343,7 +380,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const bristolBoroughs = listedPlaces('bristol', getAllBristolBoroughs());
   const bristolBoroughUrls = bristolBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/bristol/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/bristol/bristol-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -352,7 +389,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const glasgowBoroughs = listedPlaces('glasgow', getAllGlasgowBoroughs());
   const glasgowBoroughUrls = glasgowBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/glasgow/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/glasgow/glasgow-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -361,7 +398,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const bradfordBoroughs = listedPlaces('bradford', getAllBradfordBoroughs());
   const bradfordBoroughUrls = bradfordBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/bradford/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/bradford/bradford-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -370,7 +407,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const newcastleBoroughs = listedPlaces('newcastle', getAllNewcastleBoroughs());
   const newcastleBoroughUrls = newcastleBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/newcastle/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/newcastle/newcastle-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -379,7 +416,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const cardiffBoroughs = listedPlaces('cardiff', getAllCardiffBoroughs());
   const cardiffBoroughUrls = cardiffBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/cardiff/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/cardiff/cardiff-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -388,7 +425,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const edinburghBoroughs = listedPlaces('edinburgh', getAllEdinburghBoroughs());
   const edinburghBoroughUrls = edinburghBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/edinburgh/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/edinburgh/edinburgh-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -397,7 +434,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const leicesterBoroughs = listedPlaces('leicester', getAllLeicesterBoroughs());
   const leicesterBoroughUrls = leicesterBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/leicester/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/leicester/leicester-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -406,7 +443,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const coventryBoroughs = listedPlaces('coventry', getAllCoventryBoroughs());
   const coventryBoroughUrls = coventryBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/coventry/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/coventry/coventry-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -415,7 +452,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const belfastBoroughs = listedPlaces('belfast', getAllBelfastBoroughs());
   const belfastBoroughUrls = belfastBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/belfast/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/belfast/belfast-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -424,7 +461,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const derbyBoroughs = listedPlaces('derby', getAllDerbyBoroughs());
   const derbyBoroughUrls = derbyBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/derby/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/derby/derby-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -433,7 +470,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const hampshireTowns = listedPlaces('hampshire', getAllHampshireTowns());
   const hampshireTownUrls = hampshireTowns.map((town) => ({
     url: `${baseUrl}/pest-control/hampshire/${town.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/hampshire/hampshire-towns.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -442,7 +479,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const birminghamBoroughs = listedPlaces('birmingham', getAllBirminghamBoroughs());
   const birminghamBoroughUrls = birminghamBoroughs.map((borough) => ({
     url: `${baseUrl}/pest-control/birmingham/${borough.slug}`,
-    lastModified: new Date(),
+    lastModified: fileDate('app/(uk)/pest-control/birmingham/birmingham-boroughs.ts'),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -455,7 +492,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       (pest) => !directoryIndex || directoryIndex.pests.includes(`${location.slug}/${pest.slug}`),
     ).map((pest) => ({
       url: `${baseUrl}/pest-control/${location.slug}/${pest.slug}`,
-      lastModified: new Date(),
+      lastModified: fileDate('app/(uk)/pest-control/pest-city-config.ts'),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     }))
@@ -464,24 +501,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Blog posts
   const blogPostUrls = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(),
+    lastModified: post.publishDate ? new Date(post.publishDate + 'T00:00:00.000Z') : fileDate('app/(uk)/blog/data/posts.ts'),
     changeFrequency: 'monthly' as const,
     priority: 0.5,
   }));
   // Static routes, discovered. The root is emitted as the bare origin with no
   // trailing slash, matching the sitemap this replaces and the site's
   // trailingSlash:false normalisation.
-  const staticUrls = discoverStaticRoutes().map((urlPath) => ({
-    url: urlPath === '/' ? baseUrl : `${baseUrl}${urlPath}`,
-    lastModified: new Date(),
-    ...hintFor(urlPath),
+  const staticUrls = discoverStaticRoutes().map((route) => ({
+    url: route.urlPath === '/' ? baseUrl : `${baseUrl}${route.urlPath}`,
+    lastModified: route.lastModified,
+    ...hintFor(route.urlPath),
   }));
 
   const entries: MetadataRoute.Sitemap = [
     ...staticUrls,
     ...pestGuides.map((pest) => ({
       url: `${baseUrl}/pest/${pest.slug}`,
-      lastModified: new Date(),
+      lastModified: fileDate('data/pest-guides.ts'),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),

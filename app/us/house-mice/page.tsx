@@ -233,6 +233,11 @@ export default function HouseMicePage() {
       readingTime="13 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
+      relatedPages={[
+        { title: 'Rats', href: '/us/rats' },
+        { title: 'Bed bugs', href: '/us/bed-bugs' },
+        { title: 'All US pest guides', href: '/us' },
+      ]}
       homeHref={HOUSE_MICE_HOME}
       clusterNav={HOUSE_MICE_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}

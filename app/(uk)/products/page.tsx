@@ -185,7 +185,7 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
                 { name: 'ROSHIELD 6-Pack Mouse Trap', asin: 'B01NB0QNPI', note: 'Professional', desc: 'Professional quality snap traps. trusted by pest controllers.' },
-              { name: 'Trisiki 4-Pack Mouse Trap', asin: 'B08ML78RC5', note: 'Heavy duty', desc: 'Heavy duty, high sensitivity snap traps. Effective for persistent problems.' },
+              { name: 'Trisiki 2-Pack Mouse Trap', asin: 'B0DQTB7P2P', note: 'Reusable', desc: '2-pack of reusable snap traps. The maker describes a detachable bait cup.' },
                 { name: 'ASPECTEK 6-Pack Mouse Trap', asin: 'B00HDVUTZA', desc: 'Reusable snap traps with professional design. Reliable and durable.' },
               { name: 'ROSHIELD Humane Mouse Trap 2-Pack', asin: 'B07L8JNPF2', note: 'Humane', desc: 'Live catch and release option. Safe for household use.' },
               { name: 'Motel Mouse Humane Trap', asin: 'B09PKWXRGK', note: 'Easy clean', desc: 'Reusable humane trap. Easy to clean and reset.' },
@@ -221,8 +221,8 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { name: 'ROSHIELD 4-Pack Rat Trap', asin: 'B071DJVBT4', note: 'Heavy duty', desc: 'Professional quality rat traps. Heavy duty design for large rats.' },
-              { name: 'ROSHIELD Rat Bait Station Box', asin: 'B07W9FMLWF', note: 'Tamper-resistant', desc: 'Lockable bait station. Protects bait from children and pets.' },
-              { name: 'Rat Reaper XXL Snap Trap', asin: 'B08V918HNB', note: 'Extra large', desc: 'Extra large snap trap designed for UK rats.' },
+              { name: 'Mastertrap Rat Bait Station Box', asin: 'B07W9FMLWF', note: 'Boxed snap trap', desc: 'Snap trap inside a box with a black lid. The maker describes a double-lock lid.' },
+              { name: 'BATUUTAH XXL Rat Traps, 2 Pack', asin: 'B0BWQ61ZL2', note: 'Extra large', desc: 'Two extra-large snap traps. Target species listed as mouse and rat.' },
                 { name: 'The Big Cheese Rat Bait Station', asin: 'B088TH1XCS', desc: 'Compact bait station. proven effective.' },
               { name: 'Ultrasonic Pest Repeller', asin: 'B0BW9C4D3J', note: 'Electronic', desc: 'Ultrasonic repeller for rats and rodents.' }
             ].map((product, idx) => (
@@ -282,7 +282,7 @@ export default function ProductsPage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { name: 'Sticky Traps 12-Pack', asin: 'B075FM7TST', note: 'Toxin-free', desc: 'Toxin-free sticky traps with food attractant.' },
+              { name: 'Super Ninja Cockroach Traps, 12 Pack', asin: 'B0BQ3DGXQP', note: 'Glue traps', desc: 'Twelve paper traps with food-bait glue. Target species listed as cockroach.' },
               { name: 'Pest Expert Cockroach Gel 10g', asin: 'B07ZZGKQ55', note: 'Formula IC', desc: 'Formula IC gel. Domino effect bait for cockroaches.' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
@@ -432,7 +432,7 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { name: 'Rentokil Wasp Foam 300ml', asin: 'B000TAY2EQ', note: '4m jet', desc: '4-meter jet spray. Professional strength formula.' },
-              { name: 'Zero In Ultra Power XL Wasp Trap', asin: 'B08BJ1LFNS', note: 'Dual chamber', desc: 'Dual chamber trap. Reusable, ready-baited.' },
+              { name: 'Pest-X Pro Vortex Wasp Trap, 2 Pack', asin: 'B0H8XRYM9R', note: 'Reusable', desc: '2-pack hanging trap with four attractant sachets. The maker says no poisons.' },
               { name: 'Zero In Wasp Killer 300ml', asin: 'B0082M8TU6', note: 'Expanding', desc: 'Expanding foam for nest treatment.' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">

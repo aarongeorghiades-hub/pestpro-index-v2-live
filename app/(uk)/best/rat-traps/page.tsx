@@ -29,6 +29,11 @@ import DecisionBox from '@/components/DecisionBox';
 // CLAUDE.md ALSO RECORDS a "four-categories sentence" on this route at line 164. It is
 // NOT here — 0 occurrences, measured at S67 R1 and again at S67 R6. It lives on
 // /best/cockroach-killers, and the correction of record is in CLAUDE.md's S67 R6 section.
+//
+// 2026-12-11: rank 1 ASIN B08V918HNB (Rat Reaper XXL) was currently unavailable on
+// amazon.co.uk. Replaced with B0BWQ61ZL2, BATUUTAH XXL 2-pack, which was in stock
+// that day. Award label and rank are unchanged. The bait-pod notes above describe
+// the removed listing, not the current card.
 export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Best Rat Traps UK 2026: Snap Traps & Bait Stations",
@@ -113,30 +118,25 @@ type ProductRecord = {
 const products: ProductRecord[] = [
   {
     anchorId: "best-overall",
-    asin: "B08V918HNB",
+    asin: "B0BWQ61ZL2",
     rank: 1,
-    cardName: "Rat Reaper XXL Snap Trap",
+    cardName: "BATUUTAH XXL Rat Traps, 2 Pack",
     cardLabel: "Best Overall",
     features: [
-      "Listed as a 2 pack — two traps, not one",
-      "Listed as metal, extra large, instant-kill snap design",
-      "Listed for indoor and outdoor use",
-      "Target species listed as Rat",
-      // S67 R10 — WAS "Comes with peanut butter bait — the most effective bait
-      // available". Two faults in one string. The superlative was unsourced own-voice
-      // (Law 193 put it in scope), and "comes with" was FALSE against the listing:
-      // this trap ships with a bait pod you fill yourself. The listing's own words are
-      // "Simple to Bait with Peanut Butter" and "Bait Pods: 1".
-      "Listed with one bait pod; the listing says simple to bait with peanut butter",
+      "Fetched title: XXL Rat Traps 2 Pack, Extra Large Heavy Duty Snap Traps",
+      "Number of pieces 2; target species listed as Mouse, Rat",
+      "The maker describes each trap as 21 cm; the dimensions row reads 20 x 10 x 10 cm",
+      "Item weight listed as 880 g; colour black",
+      "The maker says no poisons and no glue boards, for homes, gardens, garages and warehouses",
     ],
-    tableCells: ["Rat Reaper XXL", "Snap trap, metal, 2 pack", "Best Overall"],
+    tableCells: ["BATUUTAH XXL, 2 pack", "Snap trap; 2 pieces; Mouse and Rat, as listed", "Best Overall"],
     h2Label: "Best Overall",
-    h2Name: "Rat Reaper by Froboo",
+    h2Name: "BATUUTAH XXL Rat Traps",
     tocLabel: "Best Overall",
-    tocName: "Rat Reaper XXL Snap Trap",
-    pick: "For most homes, indoors or out: two extra-large metal snap traps in one pack.",
-    blurb: "A strong fit for most homes, indoors or out: you get two extra-large metal snap traps in the pack, with Rat as the target species. The listing states one bait pod and calls the trap simple to bait with peanut butter, one of the baits Nebraska Extension names further down this page. No bait is supplied, so have your own ready.",
-    pros: ["Two traps in the pack", "Extra-large metal snap design", "Listed for indoor and outdoor use", "Simple to bait with peanut butter, per the listing"],
+    tocName: "BATUUTAH XXL 2 Pack",
+    pick: "For most homes, indoors or out: two extra-large snap traps, listed for mice and rats.",
+    blurb: "A strong fit for most homes, indoors or out: the listing is a 2-pack of extra-large snap traps, with Mouse and Rat as the target species. The maker describes each trap as 21 cm; the dimensions row reads 20 by 10 by 10 cm, and the item weight is listed as 880 g. The maker says it uses no poisons and no glue boards.",
+    pros: ["Two traps in the pack", "Target species listed as Mouse and Rat", "Extra-large snap trap, per the title", "No poisons and no glue boards, the maker says"],
   },
   {
     anchorId: "best-safety",
@@ -272,8 +272,8 @@ export default function BestRatTrapsPage() {
 
       <p>
         Three rat traps, compared on what each listing states, with the law on
-        where you may set them. The Rat Reaper XXL gives you two extra-large
-        metal snap traps for indoors or out. If you have a dog or small children,
+        where you may set them. The BATUUTAH XXL gives you two extra-large
+        snap traps, listed for mice and rats. If you have a dog or small children,
         the Mastertrap box keeps the snap mechanism behind a lid, and the Roshield
         four-pack gives you the most traps to place.
       </p>
@@ -282,8 +282,9 @@ export default function BestRatTrapsPage() {
       <h2 id="compared">The Three Traps Compared</h2>
       <p>
         Every column below is what the Amazon listing itself states. Where a
-        listing does not state something, the cell says so rather than guessing —
-        none of the three states a trigger weight or a trap size.
+        listing does not state something, the cell says so rather than guessing.
+        The BATUUTAH listing states a size; the other two do not state a trigger
+        weight or a trap size.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">

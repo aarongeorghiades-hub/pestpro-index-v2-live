@@ -118,6 +118,7 @@ export default function Footer() {
             <summary className="mb-0 text-sm font-bold text-white md:mb-4">Resources</summary>
             <ul className="space-y-2.5 pb-3 pt-3 text-sm md:pt-0">
               <li><Link href="/guides" className="underline-offset-4 transition-colors hover:text-white hover:underline">Pest Control Guides &amp; Expert Advice</Link></li>
+              <li><Link href="/us" className="underline-offset-4 transition-colors hover:text-white hover:underline">US pest guides</Link></li>
               <li><Link href="/pest-library" className="underline-offset-4 transition-colors hover:text-white hover:underline">Pest Library</Link></li>
               <li><Link href="/blog" className="underline-offset-4 transition-colors hover:text-white hover:underline">Blog</Link></li>
               <li><Link href="/frequently-asked-questions" className="underline-offset-4 transition-colors hover:text-white hover:underline">Pest Control FAQ</Link></li>

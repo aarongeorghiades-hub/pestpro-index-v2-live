@@ -34,6 +34,7 @@ const pestProducts = [
 ];
 
 const startHere = [
+  { href: '/us', label: 'US pest guides' },
   { href: '/pest-library', label: 'Pest Guides' },
   { href: '/guides/pest-control-costs', label: 'Pest Control Costs' },
   { href: '/blog', label: 'Blog' },
