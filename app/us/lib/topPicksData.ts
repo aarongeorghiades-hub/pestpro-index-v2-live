@@ -48,18 +48,18 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "bed-bugs": {
     note: "Commercial steamers run well above 180°F and Purdue warns they can scald if used improperly.",
     picks: [
-      { asin: "B0033SC0LI", label: "Interceptor monitors, 4-pack", reason: "For checking a bed for activity: one pesticide-free interceptor under each leg, with a dual-well design." },
-      { asin: "B018USWJVQ", label: "Twin XL mattress encasement", reason: "For a Twin XL mattress up to 39 by 80 inches: zippered cover sealed on all six sides." },
-      { asin: "B01B6W09R4", label: "Bed bug steamer", reason: "For steaming mattresses and furniture: the listing states steam heated up to 356°F." },
+      { asin: "B0033SC0LI", label: "Best bed check", reason: "For checking a bed for activity: one pesticide-free interceptor under each leg, with a dual-well design." },
+      { asin: "B018USWJVQ", label: "Best mattress cover", reason: "For a Twin XL mattress up to 39 by 80 inches: zippered cover sealed on all six sides." },
+      { asin: "B01B6W09R4", label: "Best for steaming", reason: "For steaming mattresses and furniture: the listing states steam heated up to 356°F." },
     ],
     excluded: [],
   },
   "best-armadillo-traps": {
     note: "Check state rules first. Florida requires live-caught wildlife be released or euthanized within 24 hours.",
     picks: [
-      { asin: "B00ADSHU84", label: "Cage trap, rear release door", reason: "For anyone who wants to release from behind: a single-entry wire cage with a rear sliding door." },
-      { asin: "B000H6JJEA", label: "Cage trap, one-handed set", reason: "Suits a first-time trapper: a one-door wire cage with a set lever, so you never reach inside." },
-      { asin: "B00004RAMT", label: "Galvanized cage trap", reason: "For a sturdier frame: one-door galvanized mesh with steel reinforcement at the frame and door." },
+      { asin: "B00ADSHU84", label: "Best for rear release", reason: "For anyone who wants to release from behind: a single-entry wire cage with a rear sliding door." },
+      { asin: "B000H6JJEA", label: "Best overall", reason: "Suits a first-time trapper: a one-door wire cage with a set lever, so you never reach inside." },
+      { asin: "B00004RAMT", label: "Best sturdy frame", reason: "For a sturdier frame: one-door galvanized mesh with steel reinforcement at the frame and door." },
     ],
     excluded: [],
   },
@@ -79,7 +79,7 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "best-raccoon-traps": {
     note: "Raccoon feces can carry roundworm eggs. Wear the protective gear agencies specify to clean up.",
     picks: [
-      { asin: "B00004RAMT", label: "Havahart 1-door cage", reason: "A metal one-door live trap at 32.29 by 13.1 by 11.1 inches, over the Iowa State minimum." },
+      { asin: "B00004RAMT", label: "Best overall", reason: "A metal one-door live trap at 32.29 by 13.1 by 11.1 inches, over the Iowa State minimum." },
       { asin: "B07KB2QCZZ", label: "Steel 1-door cage", reason: "An alloy steel one-door cage at 32 by 12 by 12.5 inches, over the Iowa State minimum." },
       { asin: "B0C865FXRH", label: "32-inch cage, rear door", reason: "A 32 by 10 by 12 inch steel cage with a rear door held by fixing clips." },
       { asin: "B07KWYM922", label: "Spring-door cage", reason: "A 32 by 12 by 12.5 inch steel cage with a spring-loaded door." },
@@ -91,7 +91,7 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "best-stink-bug-traps": {
     note: null,
     picks: [
-      { asin: "B005X94R7U", label: "Pheromone lure trap", reason: "For indoor or outdoor use: a pheromone-lure trap listed for brown marmorated and green stink bugs." },
+      { asin: "B005X94R7U", label: "Best overall", reason: "For indoor or outdoor use: a pheromone-lure trap listed for brown marmorated and green stink bugs." },
     ],
     excluded: [],
   },
@@ -237,9 +237,9 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "german-cockroaches": {
     note: null,
     picks: [
-      { asin: "B000KL1LDE", label: "Fipronil bait stations, 18", reason: "For a kitchen with small roaches: eighteen ready-to-use fipronil stations, listed for up to 12 months." },
-      { asin: "B000FJRSMO", label: "Hydramethylnon bait stations, 12", reason: "A different active ingredient from the fipronil stations: twelve hydramethylnon stations, listed for 3 months." },
-      { asin: "B0CYJMJCQ9", label: "Gel bait with growth regulator", reason: "For cracks and crevices: four syringes of gel combining indoxacarb with the growth regulator pyriproxyfen." },
+      { asin: "B000KL1LDE", label: "Best overall", reason: "For a kitchen with small roaches: eighteen ready-to-use fipronil stations, listed for up to 12 months." },
+      { asin: "B000FJRSMO", label: "Best alternate bait", reason: "A different active ingredient from the fipronil stations: twelve hydramethylnon stations, listed for 3 months." },
+      { asin: "B0CYJMJCQ9", label: "Best for cracks", reason: "For cracks and crevices: four syringes of gel combining indoxacarb with the growth regulator pyriproxyfen." },
       { asin: "B0BY3PSWMB", label: "Hydroprene IGR discs, 20", reason: "For spots where sprays don't suit: 20 adhesive growth-regulator discs, each listed to cover 75 square feet." },
     ],
     excluded: [],
@@ -254,9 +254,9 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "house-mice": {
     note: "Store any rodenticide or pesticide out of reach of children and pets, as the sources instruct.",
     picks: [
-      { asin: "B0CQ8RSTC9", label: "Wooden snap traps, 12-pack", reason: "For setting several traps at once: twelve reusable metal-pedal wooden traps sized for mice." },
-      { asin: "B005F5U686", label: "Glue boards, case of 72", reason: "For lining baseboards and corners: 72 boards at 8 by 4 inches, listed for mice and insects." },
-      { asin: "B0GRNS3MXS", label: "1/4 inch hardware cloth", reason: "For sealing many gaps along a foundation: 1/4 inch galvanized mesh in a 36 inch by 50 ft roll." },
+      { asin: "B0CQ8RSTC9", label: "Best overall", reason: "For setting several traps at once: twelve reusable metal-pedal wooden traps sized for mice." },
+      { asin: "B005F5U686", label: "Best along baseboards", reason: "For lining baseboards and corners: 72 boards at 8 by 4 inches, listed for mice and insects." },
+      { asin: "B0GRNS3MXS", label: "Best for sealing gaps", reason: "For sealing many gaps along a foundation: 1/4 inch galvanized mesh in a 36 inch by 50 ft roll." },
     ],
     excluded: [],
   },
@@ -277,21 +277,21 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "are-joro-spiders-dangerous": {
     note: null,
     picks: [
-      { asin: "B073SDTNSX", label: "Cobweb duster, 20 ft reach", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
+      { asin: "B073SDTNSX", label: "Best for high webs", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
     ],
     excluded: [],
   },
   "joro-spider": {
     note: null,
     picks: [
-      { asin: "B073SDTNSX", label: "Cobweb duster, 20 ft reach", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
+      { asin: "B073SDTNSX", label: "Best for high webs", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
     ],
     excluded: [],
   },
   "joro-spider-range": {
     note: null,
     picks: [
-      { asin: "B073SDTNSX", label: "Cobweb duster, 20 ft reach", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
+      { asin: "B073SDTNSX", label: "Best for high webs", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
     ],
     excluded: [],
   },
@@ -299,7 +299,7 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
     note: null,
     picks: [
       { asin: "B075L7QWP4", label: "Cobweb duster and pole", reason: "For high webs on eaves: a pole extending from 5 to 12 feet with a head that winds up silk." },
-      { asin: "B073SDTNSX", label: "Cobweb duster, 20 ft reach", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
+      { asin: "B073SDTNSX", label: "Best for high webs", reason: "For webs on eaves and gutter lines: a three-stage aluminum pole with a listed reach of 20 feet." },
     ],
     excluded: [],
   },
@@ -342,7 +342,7 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "no-see-ums": {
     note: "Permethrin is for clothing and screens, not skin. Follow each repellent's label directions.",
     picks: [
-      { asin: "B0BS4KH2FH", label: "20x20 screen roll, 25 ft", reason: "For re-screening a few windows: a 36-inch by 25-foot roll of 20 x 20 mesh." },
+      { asin: "B0BS4KH2FH", label: "Best for a few windows", reason: "For re-screening a few windows: a 36-inch by 25-foot roll of 20 x 20 mesh." },
       { asin: "B01N3BAPJO", label: "20x20 screen roll, 100 ft", reason: "For a porch or many openings: the same 20 x 20 mesh in a 36-inch by 100-foot roll." },
       { asin: "B0DNNY2KJX", label: "Heavy-duty 20x20 screen", reason: "A heavy-duty 20 x 20 roll from a different maker, for windows, doors, porches and patios." },
       { asin: "B002CMQJYU", label: "Picaridin pump spray", reason: "For skin, in a pump: 20% picaridin, an EPA-registered ingredient named in the Arizona publication." },
@@ -354,7 +354,7 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "opossums": {
     note: null,
     picks: [
-      { asin: "B0832YDD5B", label: "1/4-inch mesh, 48 in x 50 ft", reason: "For closing off under a deck or shed: a 48-inch by 50-foot roll of quarter-inch hardware cloth." },
+      { asin: "B0832YDD5B", label: "Best under a deck", reason: "For closing off under a deck or shed: a 48-inch by 50-foot roll of quarter-inch hardware cloth." },
       { asin: "B08PPYX999", label: "1/4-inch mesh, 48 in x 100 ft", reason: "For a longer run of decking or vents: 100 feet of 23-gauge quarter-inch mesh." },
       { asin: "B0D1QXZFKJ", label: "PVC-coated mesh, 100 ft", reason: "For anyone who wants a coated finish: 100 feet of black PVC-coated quarter-inch mesh." },
       { asin: "B09W8XZDVS", label: "Narrow 19-gauge mesh, 24 in", reason: "For a buried trench and skirt: a 24-inch roll of 19-gauge, vinyl-coated quarter-inch mesh." },
@@ -385,10 +385,10 @@ export const US_TOP_PICKS: Record<string, UsBoxWords> = {
   "rats": {
     note: "Rat bait belongs in a locked, tamper-resistant station; the station here ships empty, with no poison.",
     picks: [
-      { asin: "B00DLKKT1Q", label: "Wooden rat snap traps, 12-pack", reason: "For a heavy infestation: twelve wooden rat traps with an expanded, adjustable trigger." },
-      { asin: "B0CTL12488", label: "Plastic pedal rat traps, 3-pack", reason: "For anyone who finds old traps hard to set: three easy-set plastic pedal traps, made in the USA." },
-      { asin: "B0725X2WHJ", label: "Locking bait station, 2-pack", reason: "Two weather-resistant outdoor stations with a key-locked lid. Bait is not included." },
-      { asin: "B009894CDU", label: "1/2 inch hardware cloth", reason: "For closing vents and gaps: 19 gauge galvanized mesh with 1/2 inch openings, 2 by 10 ft." },
+      { asin: "B00DLKKT1Q", label: "Best overall", reason: "For a heavy infestation: twelve wooden rat traps with an expanded, adjustable trigger." },
+      { asin: "B0CTL12488", label: "Best easy-set", reason: "For anyone who finds old traps hard to set: three easy-set plastic pedal traps, made in the USA." },
+      { asin: "B0725X2WHJ", label: "Best locking station", reason: "Two weather-resistant outdoor stations with a key-locked lid. Bait is not included." },
+      { asin: "B009894CDU", label: "Best for sealing gaps", reason: "For closing vents and gaps: 19 gauge galvanized mesh with 1/2 inch openings, 2 by 10 ft." },
     ],
     excluded: [],
   },

@@ -23,6 +23,7 @@
 // the type of the input lives. A route may still override with `affiliateTag=""`
 // or a different value if a future card is ever genuinely unpaid; none is today.
 
+import { amazonButtonClass } from '@/components/AmazonCta';
 import { pictogramFor, withSpecFigures } from '@/components/cardVocabulary';
 import { US_AMAZON_TAG } from '@/lib/externalUrl';
 
@@ -142,9 +143,9 @@ export default function UsToolCard({
                 ? 'sponsored nofollow noopener noreferrer'
                 : 'nofollow noopener noreferrer'
             }
-            className="mt-4 inline-block rounded-lg bg-[var(--color-ochre)] px-6 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-[var(--color-ochre-deep)]"
+            className={`mt-4 ${amazonButtonClass('lg')}`}
           >
-            View this tool on Amazon
+            Check Latest Price on Amazon →
           </a>
         </div>
       </div>

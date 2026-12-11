@@ -43,6 +43,21 @@ const startHere = [
   { href: '/guides', label: 'All Guides' },
 ];
 
+const winterGuides = [
+  { href: '/guides/how-to-get-rid-of-mice', label: 'Mice: traps to buy tonight' },
+  { href: '/best/mouse-traps', label: 'Best mouse traps' },
+  { href: '/guides/how-to-get-rid-of-rats', label: 'Rats: traps to buy tonight' },
+  { href: '/best/rat-traps', label: 'Best rat traps' },
+  { href: '/guides/how-to-get-rid-of-moths', label: 'Moths: killers and traps' },
+  { href: '/best/moth-killers', label: 'Best moth killers' },
+  { href: '/guides/how-to-get-rid-of-squirrels', label: 'Squirrels: deterrents to buy' },
+  { href: '/best/squirrel-deterrents', label: 'Best squirrel deterrents' },
+  { href: '/guides/how-to-get-rid-of-fleas', label: 'Fleas: sprays and powders' },
+  { href: '/best/flea-treatments', label: 'Best flea treatments' },
+  { href: '/guides/how-to-get-rid-of-silverfish', label: 'Silverfish: spray and traps' },
+  { href: '/best/silverfish-treatments', label: 'Best silverfish treatments' },
+];
+
 const pestGuides = [
   { href: '/guides/how-to-get-rid-of-rats', label: 'Rat Control Guide' },
   { href: '/best/rat-traps', label: 'Best Rat Traps' },
@@ -243,7 +258,9 @@ export default function Navigation() {
               <ul>{startHere.map((l) => <li key={l.href}><Link href={l.href} className={panelLink}>{l.label}</Link></li>)}</ul>
             </div>
             <div>
-              <p className={panelHead}>Pests</p>
+              <p className={panelHead}>This winter</p>
+              <ul className="mb-6 columns-2 gap-8 border-b border-[var(--color-rule)] pb-4">{winterGuides.map((l) => <li key={l.href} className="break-inside-avoid"><Link href={l.href} className="block py-1.5 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 hover:underline">{l.label}</Link></li>)}</ul>
+              <p className={panelHead}>All pests</p>
               <ul className="columns-3 gap-8">{pestGuides.map((l) => <li key={l.href} className="break-inside-avoid"><Link href={l.href} className={panelLink}>{l.label}</Link></li>)}</ul>
             </div>
             <div className="border-l border-[var(--color-rule)] pl-10">
@@ -280,6 +297,8 @@ export default function Navigation() {
                     Guides <ChevronDown aria-hidden="true" className="h-5 w-5 transition-transform group-open:rotate-180" />
                   </summary>
                   <ul className="pb-3">
+                    <li className="px-0 pt-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--color-primary)]">This winter</li>
+                    {winterGuides.map((l) => <li key={`winter-${l.href}`}><Link href={l.href} className="block py-1.5 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 hover:underline">{l.label}</Link></li>)}
                     {[...startHere, ...pestGuides, ...commercialGuides].map((l) => <li key={l.href}><Link href={l.href} className={panelLink}>{l.label}</Link></li>)}
                   </ul>
                 </details>

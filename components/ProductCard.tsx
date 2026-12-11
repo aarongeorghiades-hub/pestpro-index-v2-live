@@ -1,5 +1,6 @@
-import { UK_AMAZON_TAG } from "@/lib/externalUrl";
+import { amazonButtonClass, amazonProductUrl } from "@/components/AmazonCta";
 import { pictogramFor, withSpecFigures } from "@/components/cardVocabulary";
+import { SPONSORED_LINK_REL } from "@/lib/externalUrl";
 
 // Deliberately has no rating or price prop. Every figure the site previously
 // showed for these was hand-typed rather than sourced from Amazon, so the
@@ -26,10 +27,7 @@ export default function ProductCard({
   // no Amazon call to action at all rather than sending the reader somewhere
   // approximate. null is the whole of the else branch, so the component is
   // structurally unable to emit a search URL.
-  const amazonUrl =
-    asin && asin.startsWith("B0")
-      ? `https://www.amazon.co.uk/dp/${asin}?tag=${UK_AMAZON_TAG}`
-      : null;
+  const amazonUrl = amazonProductUrl(asin, "uk");
 
   // ── RANK TIERS — S72 PILOT ────────────────────────────────────────────────
   //
@@ -175,15 +173,10 @@ export default function ProductCard({
               <a
                 href={amazonUrl}
                 target="_blank"
-                rel="sponsored nofollow noopener noreferrer"
-                className={[
-                  "inline-block rounded-lg px-5 py-2.5 text-center text-sm font-semibold transition-colors",
-                  tier === "lead"
-                    ? "bg-[var(--color-ochre)] text-white hover:bg-[var(--color-ochre-deep)]"
-                    : "border border-[var(--color-ochre-edge)] bg-[var(--color-ochre-wash)] text-[var(--color-ochre-deep)] hover:bg-[var(--color-ochre-edge)]",
-                ].join(" ")}
+                rel={SPONSORED_LINK_REL}
+                className={`${amazonButtonClass(tier === "lead" ? "lg" : "md")} w-full sm:w-auto`}
               >
-                Check price on Amazon
+                {tier === "lead" ? "Check Latest Price on Amazon →" : "See It on Amazon →"}
               </a>
             )}
             <p className="text-[11px] leading-snug text-[var(--color-ink-mute)]">

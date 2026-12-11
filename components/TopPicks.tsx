@@ -1,22 +1,24 @@
-import { UK_AMAZON_TAG, US_AMAZON_TAG, SPONSORED_LINK_REL } from "@/lib/externalUrl";
+import AmazonCta from "@/components/AmazonCta";
 
-// S70 R1 — THE TOP-PICKS BOX. PM ruling (Law 195): on /best/* the selling layer
-// is restored, and the decision block carries a one-line safety/legal note that
-// satisfies Law 180 on these routes. This component IS that decision block: the
-// note sits above the picks, and the full legal/safety sections sit below them.
+// The above-the-fold decision block. The lead pick is the one a buyer should
+// click; the rest sit in a compact strip so the page still shows the choice
+// without pushing the button below the first screen.
 //
-// HARD LINES, STRUCTURAL: no price, rating, review count or image prop exists,
-// so the box cannot render one. Links are direct /dp/<ASIN> only, tagged, and
-// marked sponsored. The disclosure line renders inside the box, beside the links.
+// HARD LINES: no price, rating, review count or image prop exists, so the box
+// cannot render one. Links are direct /dp/<ASIN> only. The disclosure line
+// renders inside the box, beside the links.
 
 export type TopPick = {
   label: string;
   name: string;
   reason: string;
   asin: string;
-  // S70 R5: optional. UsToolCard emits no anchor id, so a US pick names its
-  // product as plain text rather than linking to an anchor that does not exist.
+  // Optional. UsToolCard emits no anchor id, so a US pick names its product as
+  // plain text rather than linking to an anchor that does not exist.
   anchorId?: string;
+  // Up to three lines already carried on the product record. Shown on the lead
+  // pick only, so the strip under it stays one row high.
+  bullets?: string[];
 };
 
 export default function TopPicks({
@@ -25,65 +27,107 @@ export default function TopPicks({
   market = "uk",
 }: {
   picks: TopPick[];
-  // S70 R5: the US estate reuses this box. "us" switches host and tag only; the
-  // UK render is unchanged because "uk" is the default.
   market?: "uk" | "us";
-  // S70 R2: optional. Carried only where the route's point is real safety or law
-  // (poison, trap, protected species, chemical, electrical). An efficacy-evidence
-  // point is never carried here; it sits in the body below the comparison table.
   note?: React.ReactNode;
 }) {
+  const [lead, ...rest] = picks;
+  if (!lead) return null;
+
   return (
-    <div className="not-prose mt-5 rounded-xl border border-[var(--color-ochre-edge)] bg-[var(--color-surface)] p-3 text-[var(--color-ink)] shadow-[0_8px_24px_-12px_rgba(26,36,51,.25)] sm:p-4">
-      <p className="m-0 text-base font-bold">Our top picks</p>
+    <div
+      id="quick-verdict"
+      className="not-prose mt-5 overflow-hidden rounded-xl border-2 border-[var(--color-primary)] bg-[var(--color-surface)] text-[var(--color-ink)] shadow-[0_16px_40px_-20px_rgba(14,59,46,0.55)]"
+    >
+      <div className="flex flex-wrap items-end justify-between gap-2 bg-[var(--color-primary)] px-4 py-3 text-white sm:px-5">
+        <div>
+          <p className="m-0 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--color-saffron)]">
+            Quick verdict
+          </p>
+          <p className="m-0 text-lg font-bold leading-tight sm:text-xl">Start with this</p>
+        </div>
+        <p className="m-0 max-w-[28ch] text-[12px] leading-snug text-white/80">
+          Direct Amazon {market === "us" ? "US" : "UK"} link. The price is on Amazon.
+        </p>
+      </div>
+
       {note ? (
-        <p className="m-0 mt-1 text-[12px] leading-snug text-[var(--color-ink-soft)]">
+        <p className="m-0 border-b border-[var(--color-primary-soft)] bg-[var(--color-primary-wash)] px-4 py-2 text-[12px] leading-snug text-[var(--color-ink-soft)] sm:px-5">
           <span aria-hidden="true">&#9888;&#xFE0E; </span>
           {note}
         </p>
       ) : null}
-      <ol className="m-0 mt-3 list-none space-y-2.5 p-0">
-        {picks.map((p) => (
-          <li
-            key={p.asin}
-            className="flex flex-col gap-2 border-t border-[var(--color-rule)] pt-2.5 sm:flex-row sm:items-center sm:gap-4"
+
+      <div className="bg-[var(--color-saffron-wash)] px-4 py-4 sm:px-5">
+        <p className="m-0 inline-block rounded-full bg-[var(--color-saffron)] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[var(--color-primary)]">
+          {lead.label}
+        </p>
+        {lead.anchorId ? (
+          <a
+            href={`#${lead.anchorId}`}
+            className="mt-2 block text-xl font-bold leading-snug text-[var(--color-ink)] hover:underline"
           >
-            <div className="min-w-0 flex-1">
-              <p className="m-0 text-[12px] font-semibold text-[var(--color-ochre-deep)]">
-                {p.label}
-              </p>
-              {p.anchorId ? (
-                <a
-                  href={`#${p.anchorId}`}
-                  className="block text-[15px] font-bold leading-snug text-[var(--color-ink)] hover:underline"
-                >
-                  {p.name}
-                </a>
-              ) : (
-                <p className="m-0 text-[15px] font-bold leading-snug text-[var(--color-ink)]">
-                  {p.name}
-                </p>
-              )}
-              <p className="m-0 text-[13px] leading-snug text-[var(--color-ink-soft)]">
-                {p.reason}
-              </p>
-            </div>
-            <a
-              href={
-                market === "us"
-                  ? `https://www.amazon.com/dp/${p.asin}?tag=${US_AMAZON_TAG}`
-                  : `https://www.amazon.co.uk/dp/${p.asin}?tag=${UK_AMAZON_TAG}`
-              }
-              target="_blank"
-              rel={SPONSORED_LINK_REL}
-              className="inline-block flex-shrink-0 rounded-lg bg-[var(--color-ochre)] px-4 py-2 text-center text-sm font-semibold text-white transition-colors hover:bg-[var(--color-ochre-deep)]"
-            >
-              Check price on Amazon
-            </a>
-          </li>
-        ))}
-      </ol>
-      <p className="m-0 mt-3 text-[11px] leading-snug text-[var(--color-ink-mute)]">
+            {lead.name}
+          </a>
+        ) : (
+          <p className="m-0 mt-2 text-xl font-bold leading-snug text-[var(--color-ink)]">{lead.name}</p>
+        )}
+        <p className="m-0 mt-1 text-[15px] leading-snug text-[var(--color-ink-soft)]">{lead.reason}</p>
+        {lead.bullets && lead.bullets.length > 0 ? (
+          <ul className="m-0 mt-3 list-none space-y-1.5 p-0">
+            {lead.bullets.slice(0, 3).map((bullet) => (
+              <li key={bullet} className="flex gap-2 text-[14px] leading-snug text-[var(--color-ink)]">
+                <span aria-hidden="true" className="mt-0.5 font-bold text-[var(--color-primary)]">
+                  ✓
+                </span>
+                <span>{bullet}</span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        <div className="mt-4">
+          <AmazonCta asin={lead.asin} market={market} size="lg">
+            Check Price on Amazon →
+          </AmazonCta>
+        </div>
+      </div>
+
+      {rest.length > 0 ? (
+        <div className="border-t border-[var(--color-rule)]">
+          <p className="m-0 px-4 pt-3 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--color-ink-mute)] sm:px-5">
+            Other strong options
+          </p>
+          <ul className="m-0 list-none p-0">
+            {rest.map((p) => (
+              <li
+                key={p.asin}
+                className="flex flex-col gap-3 border-t border-[var(--color-rule)] px-4 py-3 first:border-t-0 sm:flex-row sm:items-center sm:gap-4 sm:px-5"
+              >
+                <div className="min-w-0 flex-1">
+                  <p className="m-0 text-[11px] font-bold uppercase tracking-wide text-[var(--color-primary)]">
+                    {p.label}
+                  </p>
+                  {p.anchorId ? (
+                    <a
+                      href={`#${p.anchorId}`}
+                      className="block text-[15px] font-bold leading-snug text-[var(--color-ink)] hover:underline"
+                    >
+                      {p.name}
+                    </a>
+                  ) : (
+                    <p className="m-0 text-[15px] font-bold leading-snug text-[var(--color-ink)]">{p.name}</p>
+                  )}
+                  <p className="m-0 text-[13px] leading-snug text-[var(--color-ink-soft)]">{p.reason}</p>
+                </div>
+                <AmazonCta asin={p.asin} market={market} className="w-full sm:w-auto">
+                  Check Price on Amazon →
+                </AmazonCta>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+
+      <p className="m-0 border-t border-[var(--color-rule)] px-4 py-2.5 text-[11px] leading-snug text-[var(--color-ink-mute)] sm:px-5">
         As an Amazon Associate, PestPro Index earns from qualifying purchases.
       </p>
     </div>

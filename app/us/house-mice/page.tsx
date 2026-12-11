@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { HOUSE_MICE_NAV, HOUSE_MICE_HOME } from '../components/houseMiceNav';
 
 const URL = 'https://pestproindex.com/us/house-mice';
-const TITLE = 'House Mice: How to Trap Them and Seal Gaps';
+const TITLE = 'House Mice: Snap Traps to Buy and Gaps to Seal';
 const DESCRIPTION =
-  'How to tell a house mouse from a deer mouse, the quarter-inch entry gap five sources name independently, and where sources disagree on glue boards.';
+  'A 12-pack of wooden snap traps for several sets at once, glue boards for the baseboards, and quarter-inch mesh for the gaps. How to tell a house mouse from a deer mouse, and where sources disagree on glue boards.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -227,8 +228,8 @@ export default function HouseMicePage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="house-mice" />}
-      title="House Mice"
-      subtitle="Snap traps, glue boards and quarter-inch hardware cloth, for homes setting several traps at once or sealing gaps along a foundation."
+      title="House Mice: Traps to Buy Tonight"
+      subtitle="A 12-pack of wooden snap traps, glue boards for the baseboards, and quarter-inch mesh for the gaps."
       lastUpdated="August 2026"
       readingTime="13 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
@@ -320,6 +321,7 @@ export default function HouseMicePage() {
         </em>
       </p>
 
+      <UsShopCallout slug="house-mice" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="trapping">Trapping and Control Methods</h2>
       <p>
         <strong>UC IPM</strong> describes the plain wooden snap trap, sized for a mouse rather
@@ -728,6 +730,7 @@ export default function HouseMicePage() {
         carded.
       </p>
 
+      <UsShopCallout slug="house-mice" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

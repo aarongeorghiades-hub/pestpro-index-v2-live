@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { RACCOON_NAV, RACCOON_HOME } from '../components/raccoonNav';
 
 const URL = 'https://pestproindex.com/us/best-raccoon-traps';
-const TITLE = 'Raccoon Traps: What Size Cage to Use';
+const TITLE = 'Best Raccoon Traps: Cages That Meet the Size';
 const DESCRIPTION =
-  'Iowa State Extension publishes a minimum cage size for raccoons. Six listed cage traps measured against that one figure, and nothing else claimed about them.';
+  'Iowa State publishes a minimum cage size. Six live traps that clear it, starting with a Havahart one-door cage. Direct Amazon links. The price is on Amazon.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -112,8 +113,8 @@ export default function RaccoonCageTrapsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="best-raccoon-traps" />}
-      title="Raccoon Cage Traps"
-      subtitle="Six 32-inch cage traps for raccoons, compared on size, door and build, including a collapsible cage that stores flat."
+      title="Best Raccoon Traps to Buy"
+      subtitle="Six cage traps that clear the Iowa State minimum. Start with the Havahart one-door if you want a familiar live trap."
       lastUpdated="August 2026"
       readingTime="6 min"
       breadcrumbParent={{ label: 'Raccoons', href: '/us/raccoons' }}
@@ -237,6 +238,7 @@ export default function RaccoonCageTrapsPage() {
         asin="B0748JJL35"
       />
 
+      <UsShopCallout slug="best-raccoon-traps" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="scope">What This Page Does Not Cover</h2>
       <p>
         <strong>This page covers one thing: whether each cage meets a published size
@@ -253,6 +255,7 @@ export default function RaccoonCageTrapsPage() {
         <Link href="/us/raccoons">our raccoon page</Link>.
       </p>
 
+      <UsShopCallout slug="best-raccoon-traps" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

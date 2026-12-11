@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -23,14 +24,14 @@ import DecisionBox from '@/components/DecisionBox';
 // before they use it, not after.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Squirrel Deterrents UK 2026: Top 5",
+    title: "Best Squirrel Deterrents UK 2026: Feeder, Spray and Baffles",
     description:
-      "Our pick of the best squirrel deterrents for UK homes and gardens. From repellent sprays to squirrel-proof bird feeders and humane traps.",
+      "A feeder whose ports close under a squirrel's weight, a spray for lofts and patios, and baffles for the feeders you already own. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/squirrel-deterrents" },
     openGraph: {
-      title: "Best Squirrel Deterrents UK 2026: Top 5",
+      title: "Best Squirrel Deterrents UK 2026: Feeder, Spray and Baffles",
       description:
-        "Our pick of the best squirrel deterrents for UK homes and gardens. From repellent sprays to squirrel-proof bird feeders and humane traps.",
+        "A feeder whose ports close under a squirrel's weight, a spray for lofts and patios, and baffles for the feeders you already own. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/squirrel-deterrents",
       type: "article",
       siteName: "PestPro Index",
@@ -41,9 +42,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Squirrel Deterrents UK 2026: Top 5",
+  headline: "Best Squirrel Deterrents UK 2026: Feeder, Spray and Baffles",
   description:
-    "Our pick of the best squirrel deterrents for UK homes and gardens. From repellent sprays to squirrel-proof bird feeders and humane traps.",
+    "A feeder whose ports close under a squirrel's weight, a spray for lofts and patios, and baffles for the feeders you already own. Direct Amazon UK links.",
   datePublished: "2026-03-17",
   dateModified: "2026-09-08",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -63,7 +64,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Squirrel Deterrents UK 2026",
+      name: "Best Squirrel Deterrents UK 2026: Feeder, Spray and Baffles",
       item: "https://pestproindex.com/best/squirrel-deterrents",
     },
   ],
@@ -275,7 +276,7 @@ const tocItems = [
 export default function BestSquirrelDeterrentsPage() {
   return (
     <GuideLayout
-      title="Best Squirrel Deterrents UK 2026: Feeders, Baffles, Sprays & Traps"
+      title="Best Squirrel Deterrents UK 2026: Feeder, Spray and Baffles"
       subtitle="Five options for squirrels at your bird feeders, from a feeder with weight-closing ports and a pole baffle to two sprays and a cage trap"
       lastUpdated="September 2026"
       readingTime="8 min"
@@ -303,6 +304,7 @@ export default function BestSquirrelDeterrentsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -475,6 +477,19 @@ export default function BestSquirrelDeterrentsPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">The Legal Position: Trapping and Release</h2>
       <p>
         Trapping a grey squirrel is lawful. What you may do next is where
@@ -634,6 +649,18 @@ export default function BestSquirrelDeterrentsPage() {
       <FindProviderCTA
         heading="A squirrel in the loft rather than the garden?"
         subtext="Compare pest control providers near you — no fees, no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { GERMAN_ROACH_NAV, GERMAN_ROACH_HOME } from '../components/germanCockroachNav';
 
 const URL = 'https://pestproindex.com/us/german-cockroaches';
-const TITLE = 'German Cockroaches: Small Bait Stations and Gel Bait';
+const TITLE = 'German Cockroaches: Bait Stations and Gel to Buy';
 const DESCRIPTION =
-  'The cockroach that lives indoors and can\'t survive outside. The small bait stations UF/IFAS says it needs, and four positions on treating it yourself.';
+  'Eighteen fipronil bait stations for a kitchen, a hydramethylnon alternative, and gel for cracks. Why this roach lives indoors, and what the sources say about treating it yourself.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -225,8 +226,8 @@ export default function GermanCockroachesPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="german-cockroaches" />}
-      title="German Cockroaches"
-      subtitle="Bait stations, gel bait and growth-regulator discs for small German cockroaches, for kitchens and the cracks around them."
+      title="German Cockroaches: Bait Stations to Buy"
+      subtitle="Fipronil stations for the kitchen, a second active if you want a change, and gel for the cracks."
       lastUpdated="August 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
@@ -633,6 +634,7 @@ export default function GermanCockroachesPage() {
         source&rsquo;s own quotation marks, <em>&ldquo;aversion&rdquo;</em> to baits.
       </p>
 
+      <UsShopCallout slug="german-cockroaches" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="growth">Gel Bait and Growth Regulators</h2>
       <div className="not-prose my-8 rounded-xl border border-[var(--color-rule)] bg-[var(--color-paper-sunk)] p-6">
         <p className="m-0 text-base font-bold text-[var(--color-ink)]">
@@ -775,6 +777,7 @@ export default function GermanCockroachesPage() {
         </p>
       </div>
 
+      <UsShopCallout slug="german-cockroaches" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

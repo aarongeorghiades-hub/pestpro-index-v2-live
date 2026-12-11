@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -20,14 +21,14 @@ import DecisionBox from '@/components/DecisionBox';
 // trust" are gone — 10 unsourced sentences, all deleted, none softened.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Moth Killers UK 2026 — Top 5",
+    title: "Best Moth Killers UK 2026: Hangers, Traps and Spray",
     description:
-      "The best moth killers for UK homes in 2026. Hanging killers, pheromone traps, carpet sprays and sachets compared, with pros and buying advice.",
+      "Four hanging wardrobe units to start with, pheromone traps if you still need to confirm clothes moths, and a spray for carpets and curtains. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/moth-killers" },
     openGraph: {
-      title: "Best Moth Killers UK 2026 — Top 5",
+      title: "Best Moth Killers UK 2026: Hangers, Traps and Spray",
       description:
-        "The best moth killers for UK homes in 2026. Hanging killers, pheromone traps, carpet sprays and sachets compared, with pros and buying advice.",
+        "Four hanging wardrobe units to start with, pheromone traps if you still need to confirm clothes moths, and a spray for carpets and curtains. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/moth-killers",
       type: "article",
       siteName: "PestPro Index",
@@ -38,9 +39,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Moth Killers UK 2026 — Top 5",
+  headline: "Best Moth Killers UK 2026: Hangers, Traps and Spray",
   description:
-    "The best moth killers for UK homes in 2026. Hanging killers, pheromone traps, carpet sprays and sachets compared, with pros and buying advice.",
+    "Four hanging wardrobe units to start with, pheromone traps if you still need to confirm clothes moths, and a spray for carpets and curtains. Direct Amazon UK links.",
   datePublished: "2026-03-17",
   dateModified: "2026-09-07",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -57,7 +58,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Moth Killers UK 2026 — Top 5",
+      name: "Best Moth Killers UK 2026: Hangers, Traps and Spray",
       item: "https://pestproindex.com/best/moth-killers",
     },
   ],
@@ -229,7 +230,7 @@ const tocItems = [
 export default function BestMothKillersPage() {
   return (
     <GuideLayout
-      title="Best Moth Killers UK 2026 — Top 5"
+      title="Best Moth Killers UK 2026: Hangers, Traps and Spray"
       subtitle="Moth killers for wardrobes, drawers and carpets, plus pheromone traps that show whether clothes moths are about, matched to where the damage is."
       lastUpdated="September 2026"
       readingTime="8 min"
@@ -250,6 +251,7 @@ export default function BestMothKillersPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -411,6 +413,19 @@ export default function BestMothKillersPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">The Legal Position on Moth Products</h2>
       <p>
         Four of the five products are insecticidal by their makers&rsquo; own
@@ -566,6 +581,18 @@ export default function BestMothKillersPage() {
       <FindProviderCTA
         heading="Carpet still going bare after the clear-out?"
         subtext="Compare pest control providers near you, no fees and no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

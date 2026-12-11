@@ -1,15 +1,16 @@
 import { Metadata } from 'next';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, AsOf, type Source } from '../components/UsSources';
 import { OPOSSUM_NAV, OPOSSUM_HOME } from '../components/opossumNav';
 
 const URL = 'https://pestproindex.com/us/opossums';
-const TITLE = 'Opossums: Why They\'re Under the Deck';
+const TITLE = 'Opossums Under the Deck: Hardware Cloth to Buy';
 const DESCRIPTION =
-  'The Virginia opossum doesn\'t dig its own burrow, which changes what works. Hardware cloth specs, how to tell its damage from a skunk\'s or raccoon\'s, and disease notes.';
+  'Opossums do not dig their own burrow. Close the gap under a deck or shed with quarter-inch hardware cloth, and see how to tell the damage from a skunk or a raccoon.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -174,8 +175,8 @@ export default function OpossumsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="opossums" />}
-      title="Opossums"
-      subtitle="Quarter-inch hardware cloth in five roll sizes, for closing off the space under a deck, shed or vent."
+      title="Opossums: Hardware Cloth for the Deck"
+      subtitle="Quarter-inch hardware cloth to close the gap under a deck, shed or vent. Five roll sizes, starting with a 50-foot roll."
       lastUpdated="August 2026"
       readingTime="10 min"
       tocItems={tocItems}
@@ -558,6 +559,7 @@ export default function OpossumsPage() {
         crops, particularly corn.
       </p>
 
+      <UsShopCallout slug="opossums" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="trapping">Control: Trapping</h2>
       <p>
         Everything in this section comes from one source, Nebraska Extension, and that source
@@ -720,6 +722,7 @@ export default function OpossumsPage() {
         parasites such as fleas and ticks, and advises handling carcasses with thick leather gloves.
       </p>
 
+      <UsShopCallout slug="opossums" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

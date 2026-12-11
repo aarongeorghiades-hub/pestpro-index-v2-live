@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsToolCard from '../components/UsToolCard';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import { SourceList, AsOf, type Source } from '../components/UsSources';
 import { JORO_NAV, JORO_HOME } from '../components/joroNav';
 
 const URL = 'https://pestproindex.com/us/joro-spider';
-const TITLE = 'Joro Spider: What It Looks Like and Where It Came From';
+const TITLE = 'Joro Spider: What It Looks Like and a Pole for the Web';
 const DESCRIPTION =
-  'What a Joro spider looks like, where Trichonephila clavata came from, how to tell it from lookalikes, and how it travels — sourced to university research.';
+  'How to recognize a Joro spider, where it came from, and a cobweb duster with a listed reach of 20 feet for webs on eaves and gutters.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -139,8 +140,8 @@ export default function JoroSpiderPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="joro-spider" />}
-      title="Joro Spider: Identification, Origin, and How It Spreads"
-      subtitle="A large, unmistakably yellow orb-weaver that arrived in Georgia by accident and has been moving outward ever since. Here is what it is, how to recognize it, and where it came from."
+      title="Joro Spider: Identify It and Reach the Web"
+      subtitle="What the yellow orb-weaver looks like, and a 20-foot cobweb duster for webs on eaves and gutter lines."
       lastUpdated="August 2026"
       readingTime="7 min"
       tocItems={tocItems}
@@ -290,6 +291,7 @@ export default function JoroSpiderPage() {
         <Link href="/us/joro-spider-range">the current range map</Link> has outliers in it.
       </p>
 
+      <UsShopCallout slug="joro-spider" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="life-cycle">The Year in a Joro</h2>
       <p>
         One generation per year, and it runs roughly like this in the Southeast:
@@ -323,6 +325,7 @@ export default function JoroSpiderPage() {
         asin="B073SDTNSX"
       />
 
+      <UsShopCallout slug="joro-spider" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

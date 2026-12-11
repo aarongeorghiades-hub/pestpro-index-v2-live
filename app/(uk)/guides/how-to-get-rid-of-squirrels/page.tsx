@@ -1,21 +1,24 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import GuideLayout from '@/components/GuideLayout';
+import TopPicks from '@/components/TopPicks';
+import ShopCallout from '@/components/ShopCallout';
+import { UK_WINTER_PICKS } from '@/lib/ukWinterPicks';
 import FindProviderCTA from '@/components/FindProviderCTA';
 import Callout, { StatCallout } from '@/components/Callout';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'How to Get Rid of Squirrels: The Complete UK Guide (2026)',
+    title: 'How to Get Rid of Squirrels in the UK: Deterrents to Buy (2026)',
     description:
-      'Expert guide to squirrel control in UK homes and gardens. Learn about grey squirrel problems, humane deterrents, loft proofing, and when to call a professional.',
+      'Squirrels emptying the feeder or in the loft? A feeder whose ports close when a squirrel lands, a spray for lofts and patios, plus proofing and the legal limits.',
     alternates: {
       canonical: 'https://pestproindex.com/guides/how-to-get-rid-of-squirrels',
     },
     openGraph: {
-      title: 'How to Get Rid of Squirrels: The Complete UK Guide (2026)',
+      title: 'How to Get Rid of Squirrels in the UK: Deterrents to Buy (2026)',
       description:
-        'Expert guide to squirrel control in UK homes and gardens. Learn about grey squirrel problems, humane deterrents, loft proofing, and when to call a professional.',
+        'Squirrels emptying the feeder or in the loft? A feeder whose ports close when a squirrel lands, a spray for lofts and patios, plus proofing and the legal limits.',
       url: 'https://pestproindex.com/guides/how-to-get-rid-of-squirrels',
       type: 'article',
       siteName: 'PestPro Index',
@@ -26,9 +29,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Get Rid of Squirrels: The Complete UK Guide (2026)',
+  headline: 'How to Get Rid of Squirrels in the UK: Deterrents to Buy (2026)',
   description:
-    'Expert guide to squirrel control in UK homes and gardens. Learn about grey squirrel problems, humane deterrents, loft proofing, and when to call a professional.',
+    'Squirrels emptying the feeder or in the loft? A feeder whose ports close when a squirrel lands, a spray for lofts and patios, plus proofing and the legal limits.',
   datePublished: '2026-03-17',
   dateModified: '2026-03-17',
   author: {
@@ -143,6 +146,7 @@ const faqSchema = {
 };
 
 const tocItems = [
+  { id: 'quick-verdict', title: 'Quick verdict' },
   { id: 'identifying', title: 'Identifying a Squirrel Problem' },
   { id: 'dangers', title: 'Why Squirrels Are Dangerous' },
   { id: 'diy-methods', title: 'DIY Squirrel Deterrent Methods' },
@@ -157,8 +161,8 @@ const tocItems = [
 export default function HowToGetRidOfSquirrelsPage() {
   return (
     <GuideLayout
-      title="How to Get Rid of Squirrels: The Complete UK Guide (2026)"
-      subtitle="A practical guide to grey squirrel control in UK homes and gardens &mdash; identification, deterrents, loft proofing, legal requirements, and when to call a professional"
+      title="How to Get Rid of Squirrels in the UK: Deterrents to Buy (2026)"
+      subtitle="A feeder that closes under a squirrel's weight, a spray for the loft, and the proofing and legal limits."
       lastUpdated="March 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
@@ -193,6 +197,11 @@ export default function HowToGetRidOfSquirrelsPage() {
         { title: 'Best Commercial Fly Killers UK 2026', href: '/best/commercial-fly-killers' },
       ]}
       articleSchema={articleSchema}
+      topPicks={
+        <TopPicks
+          picks={UK_WINTER_PICKS.squirrels.picks} note={<>The lead pick is a feeder, not a trap. Read the legal section before you buy anything that catches a squirrel.</>}
+        />
+      }
       breadcrumbSchema={breadcrumbSchema}
     >
       {/* FAQ JSON-LD Schema */}
@@ -329,6 +338,13 @@ export default function HowToGetRidOfSquirrelsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: DIY Squirrel Deterrent Methods */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        picks={UK_WINTER_PICKS.squirrels.picks}
+        moreHref={UK_WINTER_PICKS.squirrels.roundup}
+        moreLabel={UK_WINTER_PICKS.squirrels.roundupLabel}
+      />
       <h2 id="diy-methods">DIY Squirrel Deterrent Methods</h2>
 
       <p>
@@ -740,6 +756,13 @@ export default function HowToGetRidOfSquirrelsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: FAQ */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        picks={UK_WINTER_PICKS.squirrels.picks}
+        moreHref={UK_WINTER_PICKS.squirrels.roundup}
+        moreLabel={UK_WINTER_PICKS.squirrels.roundupLabel}
+      />
       <h2 id="faq">Frequently Asked Questions</h2>
 
       <h3>Can I relocate a grey squirrel?</h3>

@@ -13,36 +13,38 @@ export interface RegionCount {
 }
 
 // Every guide and review the old homepage linked to, kept as a ruled index.
+// Winter pests lead both lists: that is when these pages earn, and the order
+// is the internal link.
 const guides: { href: string; kind: string; title: string }[] = [
-  { href: '/us', kind: 'Guide', title: 'US pest guides' },
   { href: '/guides/how-to-get-rid-of-rats', kind: 'Guide', title: 'How to Get Rid of Rats' },
   { href: '/guides/how-to-get-rid-of-mice', kind: 'Guide', title: 'How to Get Rid of Mice' },
+  { href: '/guides/how-to-get-rid-of-moths', kind: 'Guide', title: 'How to Get Rid of Moths' },
+  { href: '/guides/how-to-get-rid-of-squirrels', kind: 'Guide', title: 'How to Get Rid of Squirrels' },
+  { href: '/guides/how-to-get-rid-of-fleas', kind: 'Guide', title: 'How to Get Rid of Fleas' },
+  { href: '/guides/how-to-get-rid-of-silverfish', kind: 'Guide', title: 'How to Get Rid of Silverfish' },
+  { href: '/us', kind: 'Guide', title: 'US pest guides' },
   { href: '/best/rat-traps', kind: 'Product Review', title: 'Best Rat Traps UK 2026' },
   { href: '/best/mouse-traps', kind: 'Product Review', title: 'Best Mouse Traps UK 2026' },
+  { href: '/best/moth-killers', kind: 'Product Review', title: 'Best Moth Killers UK 2026' },
+  { href: '/best/squirrel-deterrents', kind: 'Product Review', title: 'Best Squirrel Deterrents UK 2026' },
+  { href: '/best/flea-treatments', kind: 'Product Review', title: 'Best Flea Treatments UK 2026' },
+  { href: '/best/silverfish-treatments', kind: 'Product Review', title: 'Best Silverfish Treatments UK 2026' },
   { href: '/guides/wasp-nest-removal', kind: 'Guide', title: 'Wasp Nest Removal' },
   { href: '/best/wasp-killers', kind: 'Product Review', title: 'Best Wasp Killers UK 2026' },
   { href: '/guides/how-to-get-rid-of-bed-bugs', kind: 'Guide', title: 'How to Get Rid of Bed Bugs' },
   { href: '/best/bed-bug-treatments', kind: 'Product Review', title: 'Best Bed Bug Treatments UK 2026' },
   { href: '/guides/how-to-get-rid-of-cockroaches', kind: 'Guide', title: 'How to Get Rid of Cockroaches' },
   { href: '/best/cockroach-killers', kind: 'Product Review', title: 'Best Cockroach Killers UK 2026' },
-  { href: '/guides/how-to-get-rid-of-fleas', kind: 'Guide', title: 'How to Get Rid of Fleas' },
-  { href: '/best/flea-treatments', kind: 'Product Review', title: 'Best Flea Treatments UK 2026' },
   { href: '/guides/how-to-get-rid-of-ants', kind: 'Guide', title: 'How to Get Rid of Ants' },
   { href: '/best/ant-killers', kind: 'Product Review', title: 'Best Ant Killers UK 2026' },
-  { href: '/guides/how-to-get-rid-of-squirrels', kind: 'Guide', title: 'How to Get Rid of Squirrels' },
-  { href: '/best/squirrel-deterrents', kind: 'Product Review', title: 'Best Squirrel Deterrents UK 2026' },
   { href: '/guides/how-to-get-rid-of-foxes', kind: 'Guide', title: 'How to Get Rid of Foxes' },
   { href: '/best/fox-deterrents', kind: 'Product Review', title: 'Best Fox Deterrents UK 2026' },
-  { href: '/guides/how-to-get-rid-of-silverfish', kind: 'Guide', title: 'How to Get Rid of Silverfish' },
-  { href: '/best/silverfish-treatments', kind: 'Product Review', title: 'Best Silverfish Treatments UK 2026' },
   { href: '/guides/woodworm-treatment', kind: 'Guide', title: 'Woodworm Treatment' },
   { href: '/best/woodworm-treatments', kind: 'Product Review', title: 'Best Woodworm Treatments UK 2026' },
   { href: '/guides/carpet-beetle-control', kind: 'Guide', title: 'Carpet Beetle Control' },
   { href: '/best/carpet-beetle-treatments', kind: 'Product Review', title: 'Best Carpet Beetle Treatments UK 2026' },
   { href: '/guides/pigeon-control', kind: 'Guide', title: 'Pigeon Control' },
   { href: '/best/bird-deterrents', kind: 'Product Review', title: 'Best Bird Deterrents UK 2026' },
-  { href: '/guides/how-to-get-rid-of-moths', kind: 'Guide', title: 'How to Get Rid of Moths' },
-  { href: '/best/moth-killers', kind: 'Product Review', title: 'Best Moth Killers UK 2026' },
   { href: '/guides/commercial-pest-control', kind: 'Commercial', title: 'Commercial Pest Control Hub' },
   { href: '/guides/restaurant-pest-control', kind: 'Commercial', title: 'Restaurant Pest Control' },
   { href: '/guides/warehouse-pest-management', kind: 'Commercial', title: 'Warehouse Pest Management' },
@@ -65,6 +67,15 @@ const citySpecialists: { href: string; label: string }[] = [
   { href: '/pest-control/leeds/cockroaches', label: 'Cockroach Control Leeds' },
   { href: '/pest-control/bristol/fleas', label: 'Flea Treatment Bristol' },
   { href: '/pest-control/edinburgh/pigeons', label: 'Pigeon Control Edinburgh' },
+];
+
+const winterKits: { pest: string; line: string; guide: string; shop: string }[] = [
+  { pest: 'Mice', line: 'Six snap traps to put down tonight', guide: '/guides/how-to-get-rid-of-mice', shop: '/best/mouse-traps' },
+  { pest: 'Rats', line: 'Extra-large snap traps for most homes', guide: '/guides/how-to-get-rid-of-rats', shop: '/best/rat-traps' },
+  { pest: 'Moths', line: 'Hanging killers for the wardrobe', guide: '/guides/how-to-get-rid-of-moths', shop: '/best/moth-killers' },
+  { pest: 'Squirrels', line: 'A feeder that closes under their weight', guide: '/guides/how-to-get-rid-of-squirrels', shop: '/best/squirrel-deterrents' },
+  { pest: 'Fleas', line: 'Spray the house, then powder the pet bed', guide: '/guides/how-to-get-rid-of-fleas', shop: '/best/flea-treatments' },
+  { pest: 'Silverfish', line: 'Spray the skirtings, then dry the room', guide: '/guides/how-to-get-rid-of-silverfish', shop: '/best/silverfish-treatments' },
 ];
 
 const GUIDE_GROUPS: { title: string; kinds: string[] }[] = [
@@ -270,13 +281,14 @@ export default function Home({
       </section>
 
       {/* DO IT YOURSELF */}
-      <section className="ground-drift">
+      <section id="sort-it-yourself" className="ground-drift">
         <div className="dir-wrap py-24 md:py-32">
-          <div className="grid gap-6 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
-            <div>
+          <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-x-20 lg:gap-y-12">
+            <div className="lg:col-span-2">
+              <p className="m-0 text-sm font-bold uppercase tracking-[0.16em] text-[var(--color-primary)]">This winter</p>
               <h2 className="dir-display text-[clamp(2.25rem,4.6vw,3.5rem)] text-[var(--color-ink)]">Sort it yourself</h2>
-              <p className="mt-4 max-w-[36ch] leading-relaxed text-[var(--color-ink-soft)]">
-                Guides, product reviews and costs for when a small problem doesn&apos;t need a call-out yet.
+              <p className="mt-4 max-w-[46ch] leading-relaxed text-[var(--color-ink-soft)]">
+                Mice, rats, moths, squirrels, fleas and silverfish. Buy the kit, or read the guide first.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link href="/products" className="dir-btn dir-btn-line">Home products</Link>
@@ -284,7 +296,23 @@ export default function Home({
                 <Link href="/us" className="dir-btn dir-btn-ink">US pest guides</Link>
               </div>
             </div>
-            <div className="grid gap-10 sm:grid-cols-2 xl:grid-cols-3">
+            <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 xl:grid-cols-3 lg:col-span-2">
+              {winterKits.map((kit) => (
+                <li key={kit.pest} className="rounded-xl border-2 border-[var(--color-primary)] bg-[var(--color-surface)] p-4">
+                  <p className="m-0 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--color-primary)]">{kit.pest}</p>
+                  <p className="m-0 mt-1 text-lg font-bold leading-snug text-[var(--color-ink)]">{kit.line}</p>
+                  <div className="mt-3 flex flex-wrap items-center gap-3">
+                    <Link href={kit.shop} className="inline-flex min-h-11 items-center rounded-lg bg-[var(--color-saffron)] px-4 py-2 text-sm font-bold text-[var(--color-primary)] transition-colors hover:bg-[var(--color-primary)] hover:text-[var(--color-saffron)]">
+                      Shop the kit →
+                    </Link>
+                    <Link href={kit.guide} className="text-sm font-semibold text-[var(--color-primary)] underline-offset-4 hover:underline">
+                      Read the guide
+                    </Link>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <div className="grid gap-10 sm:grid-cols-2 xl:grid-cols-3 lg:col-span-2">
               {GUIDE_GROUPS.map((group) => (
                 <div key={group.title}>
                   <h3 className="border-b-2 border-[var(--color-ink)] pb-2 text-base font-bold text-[var(--color-ink)]">{group.title}</h3>

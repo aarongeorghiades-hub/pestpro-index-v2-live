@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -36,14 +37,14 @@ import DecisionBox from '@/components/DecisionBox';
 // the removed listing, not the current card.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Rat Traps UK 2026: Snap Traps & Bait Stations",
+    title: "Best Rat Traps UK 2026: Extra-Large Snap Traps",
     description:
-      "Our pick of the best rat traps available in the UK for 2026. Snap traps and bait stations compared, with pros and buying advice.",
+      "Two extra-large snap traps for most homes, a covered trap where pets or children are about, and a four-pack for several runs. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/rat-traps" },
     openGraph: {
-      title: "Best Rat Traps UK 2026: Snap Traps & Bait Stations",
+      title: "Best Rat Traps UK 2026: Extra-Large Snap Traps",
       description:
-        "Our pick of the best rat traps available in the UK for 2026. Snap traps and bait stations compared, with pros and buying advice.",
+        "Two extra-large snap traps for most homes, a covered trap where pets or children are about, and a four-pack for several runs. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/rat-traps",
       type: "article",
       siteName: "PestPro Index",
@@ -54,9 +55,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Rat Traps UK 2026: Snap Traps & Bait Stations",
+  headline: "Best Rat Traps UK 2026: Extra-Large Snap Traps",
   description:
-    "Our pick of the best rat traps available in the UK for 2026. Snap traps and bait stations compared, with pros and buying advice.",
+    "Two extra-large snap traps for most homes, a covered trap where pets or children are about, and a four-pack for several runs. Direct Amazon UK links.",
   datePublished: "2026-03-30",
   dateModified: "2026-09-06",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -73,7 +74,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Rat Traps UK 2026",
+      name: "Best Rat Traps UK 2026: Extra-Large Snap Traps",
       item: "https://pestproindex.com/best/rat-traps",
     },
   ],
@@ -210,7 +211,7 @@ const tocItems = [
 export default function BestRatTrapsPage() {
   return (
     <GuideLayout
-      title="Best Rat Traps UK 2026"
+      title="Best Rat Traps UK 2026: Extra-Large Snap Traps"
       subtitle="Three rat traps for UK homes: a two-pack of extra-large snap traps, a lidded box trap for homes with pets, and a four-pack"
       lastUpdated="September 2026"
       readingTime="6 min"
@@ -253,6 +254,7 @@ export default function BestRatTrapsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -395,6 +397,19 @@ export default function BestRatTrapsPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">The Legal Position on Rat Traps</h2>
       <p>
         Spring traps generally need approval by order before they may be used.
@@ -539,6 +554,18 @@ export default function BestRatTrapsPage() {
       <FindProviderCTA
         heading="Still catching rats after a month?"
         subtext="Sustained catches mean a population and a way in, not a visitor. Compare pest control providers near you — no fees, no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );
