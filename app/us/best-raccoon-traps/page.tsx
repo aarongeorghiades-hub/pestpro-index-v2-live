@@ -118,6 +118,11 @@ export default function RaccoonCageTrapsPage() {
       readingTime="6 min"
       breadcrumbParent={{ label: 'Raccoons', href: '/us/raccoons' }}
       tocItems={tocItems}
+      relatedPages={[
+        { title: 'Raccoons', href: '/us/raccoons' },
+        { title: 'Armadillo traps', href: '/us/best-armadillo-traps' },
+        { title: 'All US pest guides', href: '/us' },
+      ]}
       homeHref={RACCOON_HOME}
       clusterNav={RACCOON_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}

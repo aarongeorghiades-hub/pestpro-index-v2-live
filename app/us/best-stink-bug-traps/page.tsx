@@ -179,6 +179,7 @@ const relatedPages = [
   { title: 'Stink bugs in the house: the hub', href: '/us/stink-bugs-in-house' },
   { title: 'How to get rid of stink bugs', href: '/us/how-to-get-rid-of-stink-bugs' },
   { title: 'Asian lady beetles, not ladybugs', href: '/us/asian-lady-beetles' },
+  { title: 'All US pest guides', href: '/us' },
 ];
 
 export default function BestStinkBugTrapsPage() {

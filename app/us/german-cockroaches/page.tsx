@@ -231,6 +231,11 @@ export default function GermanCockroachesPage() {
       readingTime="16 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
+      relatedPages={[
+        { title: 'Bed bugs', href: '/us/bed-bugs' },
+        { title: 'Palmetto bugs', href: '/us/palmetto-bugs' },
+        { title: 'All US pest guides', href: '/us' },
+      ]}
       homeHref={GERMAN_ROACH_HOME}
       clusterNav={GERMAN_ROACH_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}

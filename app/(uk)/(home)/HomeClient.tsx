@@ -14,6 +14,7 @@ export interface RegionCount {
 
 // Every guide and review the old homepage linked to, kept as a ruled index.
 const guides: { href: string; kind: string; title: string }[] = [
+  { href: '/us', kind: 'Guide', title: 'US pest guides' },
   { href: '/guides/how-to-get-rid-of-rats', kind: 'Guide', title: 'How to Get Rid of Rats' },
   { href: '/guides/how-to-get-rid-of-mice', kind: 'Guide', title: 'How to Get Rid of Mice' },
   { href: '/best/rat-traps', kind: 'Product Review', title: 'Best Rat Traps UK 2026' },
@@ -280,6 +281,7 @@ export default function Home({
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link href="/products" className="dir-btn dir-btn-line">Home products</Link>
                 <Link href="/commercial-products" className="dir-btn dir-btn-line">Commercial products</Link>
+                <Link href="/us" className="dir-btn dir-btn-ink">US pest guides</Link>
               </div>
             </div>
             <div className="grid gap-10 sm:grid-cols-2 xl:grid-cols-3">
