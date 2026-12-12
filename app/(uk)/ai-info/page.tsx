@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navigation from '@/components/Navigation';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 export const metadata: Metadata = {
   title: 'AI Info — Facts about PestPro Index',
@@ -143,6 +144,7 @@ export default function AiInfoPage() {
             ))}
           </ul>
         </section>
+        <CorrectionNotice />
       </article>
     </div>
   );

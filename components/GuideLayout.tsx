@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import ProgressRail from '@/components/ProgressRail';
 import FindProfessional from '@/components/listing/FindProfessional';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 interface TocItem {
   id: string;
@@ -210,6 +211,11 @@ export default function GuideLayout({
           <main className="order-2 lg:order-none flex-1 min-w-0">
             <article className="guide-content">
               {children}
+              {/* 50 /best/* roundups and 43 /guides share this layout. The
+                  line is only for the roundups, which all pass breadcrumb
+                  parent /best. Guides pass /guides and render nothing extra.
+                  The /best index does not use this layout. */}
+              {breadcrumbParent.href === '/best' ? <CorrectionNotice /> : null}
             </article>
           </main>
         </div>

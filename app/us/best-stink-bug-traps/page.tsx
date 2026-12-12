@@ -8,6 +8,7 @@ import UsToolCard from '../components/UsToolCard';
 import UsComparisonTable, { type ComparisonRow } from '../components/UsComparisonTable';
 import { SourceList, AsOf, type Source } from '../components/UsSources';
 import { OVERWINTERING_NAV, OVERWINTERING_HOME } from '../components/overwinteringNav';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 const URL = 'https://pestproindex.com/us/best-stink-bug-traps';
 const TITLE = 'Best Stink Bug Traps: The Pheromone Trap to Buy';
@@ -413,6 +414,7 @@ export default function BestStinkBugTrapsPage() {
 
       <h2 id="sources">Sources</h2>
       <SourceList sources={sources} />
+      <CorrectionNotice />
     </UsPageLayout>
   );
 }
