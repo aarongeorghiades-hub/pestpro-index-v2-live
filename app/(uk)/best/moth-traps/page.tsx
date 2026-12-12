@@ -2,19 +2,20 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import DecisionBox from '@/components/DecisionBox';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Moth Traps UK 2026 | Clothes Moth & Pantry Moth Traps",
+    title: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
     description:
-      "Stop moths ruining your clothes and food with the best moth traps in the UK. Pheromone traps for wardrobes, drawers and kitchens.",
+      "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/moth-traps" },
     openGraph: {
-      title: "Best Moth Traps UK 2026 | Clothes Moth & Pantry Moth Traps",
+      title: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
       description:
-        "Stop moths ruining your clothes and food with the best moth traps in the UK. Pheromone traps for wardrobes, drawers and kitchens.",
+        "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/moth-traps",
       type: "article",
       siteName: "PestPro Index",
@@ -25,9 +26,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Moth Traps UK 2026: Clothes Moth & Pantry Moth Traps",
+  headline: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
   description:
-    "Stop moths ruining your clothes and food with the best moth traps in the UK. Pheromone traps for wardrobes, drawers and kitchens.",
+    "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
   datePublished: "2026-03-31",
   dateModified: "2026-09-06",
   author: {
@@ -65,7 +66,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Moth Traps UK 2026",
+      name: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
       item: "https://pestproindex.com/best/moth-traps",
     },
   ],
@@ -322,7 +323,7 @@ const tocItems = [
 export default function BestMothTrapsPage() {
   return (
     <GuideLayout
-      title="Best Moth Traps UK 2026"
+      title="Best Moth Traps UK 2026: Clothes Moths and Pantry Moths"
       subtitle="Pheromone traps for wardrobes, drawers and kitchen cupboards, refill pads, and cedarwood balls for stored clothes, matched to the moth you have."
       lastUpdated="September 2026"
       readingTime="7 min"
@@ -390,6 +391,7 @@ export default function BestMothTrapsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -595,6 +597,19 @@ export default function BestMothTrapsPage() {
       </p>
 
       {/* [2] Limits */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="limits">What a Pheromone Trap Will Not Do</h2>
       <p>
         A pheromone lure imitates the female&rsquo;s scent, so it draws{" "}
@@ -692,6 +707,18 @@ export default function BestMothTrapsPage() {
       <FindProviderCTA
         heading="Moths beyond a wardrobe?"
         subtext="For a carpet infestation or a whole house, compare pest control providers near you — no fees, no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

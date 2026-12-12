@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import UsComparisonTable, { type ComparisonRow } from '../components/UsComparisonTable';
@@ -9,9 +10,9 @@ import { SourceList, AsOf, type Source } from '../components/UsSources';
 import { OVERWINTERING_NAV, OVERWINTERING_HOME } from '../components/overwinteringNav';
 
 const URL = 'https://pestproindex.com/us/best-stink-bug-traps';
-const TITLE = 'Stink Bug Traps: DIY and Store-Bought';
+const TITLE = 'Best Stink Bug Traps: The Pheromone Trap to Buy';
 const DESCRIPTION =
-  'The only controlled test found compared a homemade light-and-water trap to store-bought models. What it measured, how to build the trap, and commercial options.';
+  'A pheromone lure trap listed for brown marmorated and green stink bugs, plus what the controlled test found about a homemade light-and-water trap.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -186,8 +187,8 @@ export default function BestStinkBugTrapsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="best-stink-bug-traps" />}
-      title="Stink Bug Traps"
-      subtitle="One ready-made trap for brown marmorated and green stink bugs, and a homemade light trap built from a roasting pan."
+      title="Best Stink Bug Traps to Buy"
+      subtitle="Buy the pheromone lure trap listed for brown marmorated and green stink bugs, or build the light-and-water trap the study used."
       lastUpdated="August 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: 'Stink Bugs in the House', href: '/us/stink-bugs-in-house' }}
@@ -294,6 +295,7 @@ export default function BestStinkBugTrapsPage() {
         rows={comparisonRows}
       />
 
+      <UsShopCallout slug="best-stink-bug-traps" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="commercial">The Commercial Option</h2>
       <p>
         Commercial stink bug traps exist and some people would rather buy one than assemble a
@@ -375,6 +377,7 @@ export default function BestStinkBugTrapsPage() {
         The trap is the symptom relief. The caulk is the treatment.
       </p>
 
+      <UsShopCallout slug="best-stink-bug-traps" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

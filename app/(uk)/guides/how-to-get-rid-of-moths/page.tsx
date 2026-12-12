@@ -1,21 +1,24 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import GuideLayout from '@/components/GuideLayout';
+import TopPicks from '@/components/TopPicks';
+import ShopCallout from '@/components/ShopCallout';
+import { UK_WINTER_PICKS } from '@/lib/ukWinterPicks';
 import FindProviderCTA from '@/components/FindProviderCTA';
 import Callout, { StatCallout } from '@/components/Callout';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'How to Get Rid of Moths: The Complete UK Guide (2026)',
+    title: 'How to Get Rid of Moths in the UK: Killers and Traps to Buy (2026)',
     description:
-      'A comprehensive UK guide to getting rid of clothes moths, carpet moths, and pantry moths. Identification, DIY treatments, pheromone traps, professional fumigation, prevention tips, and costs.',
+      'Clothes moths in the wardrobe? Four hanging killers to start with, pheromone traps if you still need to confirm the species, and a spray for carpets. UK treatment steps included.',
     alternates: {
       canonical: 'https://pestproindex.com/guides/how-to-get-rid-of-moths',
     },
     openGraph: {
-      title: 'How to Get Rid of Moths: The Complete UK Guide (2026)',
+      title: 'How to Get Rid of Moths in the UK: Killers and Traps to Buy (2026)',
       description:
-        'A comprehensive UK guide to getting rid of clothes moths, carpet moths, and pantry moths. Identification, DIY treatments, pheromone traps, professional fumigation, prevention tips, and costs.',
+        'Clothes moths in the wardrobe? Four hanging killers to start with, pheromone traps if you still need to confirm the species, and a spray for carpets. UK treatment steps included.',
       url: 'https://pestproindex.com/guides/how-to-get-rid-of-moths',
       type: 'article',
       siteName: 'PestPro Index',
@@ -26,9 +29,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Get Rid of Moths: The Complete UK Guide (2026)',
+  headline: 'How to Get Rid of Moths in the UK: Killers and Traps to Buy (2026)',
   description:
-    'A comprehensive UK guide to getting rid of clothes moths, carpet moths, and pantry moths. Identification, DIY treatments, pheromone traps, professional fumigation, prevention tips, and costs.',
+    'Clothes moths in the wardrobe? Four hanging killers to start with, pheromone traps if you still need to confirm the species, and a spray for carpets. UK treatment steps included.',
   datePublished: '2026-03-17',
   dateModified: '2026-03-17',
   author: {
@@ -143,6 +146,7 @@ const faqSchema = {
 };
 
 const tocItems = [
+  { id: 'quick-verdict', title: 'Quick verdict' },
   { id: 'signs', title: 'How to Tell If You Have Moths' },
   { id: 'types', title: 'Clothes Moths vs Carpet Moths vs Pantry Moths' },
   { id: 'why-problem', title: 'Why Moths Are a Problem' },
@@ -159,8 +163,8 @@ const tocItems = [
 export default function HowToGetRidOfMothsPage() {
   return (
     <GuideLayout
-      title="How to Get Rid of Moths: The Complete UK Guide (2026)"
-      subtitle="A practical guide to identifying clothes moths, carpet moths, and pantry moths, eliminating infestations with DIY methods, and knowing when to call a professional"
+      title="How to Get Rid of Moths in the UK: Killers and Traps to Buy (2026)"
+      subtitle="Hanging killers for the wardrobe, pheromone traps to confirm clothes moths, and what to do in the kitchen cupboard."
       lastUpdated="March 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
@@ -198,6 +202,11 @@ export default function HowToGetRidOfMothsPage() {
         { title: 'Best Commercial Fly Killers UK 2026', href: '/best/commercial-fly-killers' },
       ]}
       articleSchema={articleSchema}
+      topPicks={
+        <TopPicks
+          picks={UK_WINTER_PICKS.moths.picks}
+        />
+      }
       breadcrumbSchema={breadcrumbSchema}
     >
       {/* FAQ JSON-LD Schema */}
@@ -327,6 +336,13 @@ export default function HowToGetRidOfMothsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: DIY Moth Control Methods */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        picks={UK_WINTER_PICKS.moths.picks}
+        moreHref={UK_WINTER_PICKS.moths.roundup}
+        moreLabel={UK_WINTER_PICKS.moths.roundupLabel}
+      />
       <h2 id="diy-methods">DIY Moth Control Methods</h2>
 
       <p>
@@ -777,6 +793,13 @@ export default function HowToGetRidOfMothsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: FAQ */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        picks={UK_WINTER_PICKS.moths.picks}
+        moreHref={UK_WINTER_PICKS.moths.roundup}
+        moreLabel={UK_WINTER_PICKS.moths.roundupLabel}
+      />
       <h2 id="faq">Frequently Asked Questions</h2>
 
       <h3>What causes moths in the house?</h3>

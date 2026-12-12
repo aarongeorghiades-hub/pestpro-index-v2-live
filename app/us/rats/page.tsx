@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { RATS_NAV, RATS_HOME } from '../components/ratsNav';
 
 const URL = 'https://pestproindex.com/us/rats';
-const TITLE = 'Rats in the House: Norway or Roof Rat, Traps and Sealing';
+const TITLE = 'Rats in the House: Snap Traps and Sealing to Buy';
 const DESCRIPTION =
-  'Norway rat vs. roof rat, and both vs. a mouse. The half-inch a rat can squeeze through against the quarter-inch sources say to seal to, from eight sources.';
+  'Twelve wooden rat snap traps for a heavy infestation, easy-set plastic traps, and a locking station that ships empty. Norway rat, roof rat, and the gaps to close.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -272,8 +273,8 @@ export default function RatsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="rats" />}
-      title="Rats"
-      subtitle="Rat snap traps, a locking bait station and half-inch hardware cloth, for homes with a heavy infestation or gaps to close."
+      title="Rats in the House: Traps to Buy Tonight"
+      subtitle="Twelve wooden rat snap traps, easy-set plastic traps, and a locking station that ships empty."
       lastUpdated="August 2026"
       readingTime="15 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
@@ -376,6 +377,7 @@ export default function RatsPage() {
         </em>
       </p>
 
+      <UsShopCallout slug="rats" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="trapping">Trapping and Control Methods</h2>
       <p>
         <strong>UC IPM</strong> describes what is available and the tradeoff against poison
@@ -897,6 +899,7 @@ export default function RatsPage() {
         &mdash; now has one card, below.
       </p>
 
+      <UsShopCallout slug="rats" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

@@ -476,11 +476,11 @@ const PAGE_COUNT_WORD =
 // two-word label. It is still a module-scope const evaluated once, before
 // generateMetadata() is ever called, so nothing about its behavior changes —
 // only where it sits.
-const TITLE = `US Pest Guides: ${PAGE_COUNT} Pages, Sourced and Cited`;
+const TITLE = `US Pest Guides: Traps and Kits to Buy (${PAGE_COUNT} Pages)`;
 
-const DESCRIPTION = `${PAGE_COUNT_WORD} US pest pages, grouped by the problem you have rather than by insect order. Every claim traces to a named extension or public health source.`;
+const DESCRIPTION = `${PAGE_COUNT_WORD} US pest pages, grouped by the problem you have. The winter and wildlife pages name a trap or kit you can buy, and every claim still traces to a named extension or public health source.`;
 
-const SUBTITLE = `${PAGE_COUNT_WORD} pages on pests in the United States, grouped by the problem rather than by the taxonomy. Every page is written from university extension and public health sources, and cites them.`;
+const SUBTITLE = `Buy the trap or the kit on the page, or read the sources first. ${PAGE_COUNT_WORD} pages, grouped by the problem rather than by the taxonomy.`;
 
 const collectionSchema = {
   '@context': 'https://schema.org',
@@ -516,7 +516,7 @@ const tocItems = groups.map((group) => ({
 export default function UsHubPage() {
   return (
     <UsPageLayout
-      title="US Pest Guides"
+      title="US Pest Guides: Traps and Kits to Buy"
       subtitle={SUBTITLE}
       lastUpdated="August 2026"
       readingTime="3 min"
@@ -536,6 +536,32 @@ export default function UsHubPage() {
         with one another, the pages say so rather than picking a side, and where a product
         category has no support behind it, the pages leave it out and explain why.
       </p>
+
+      <div className="not-prose my-8 rounded-xl border-2 border-[var(--color-primary)] bg-[var(--color-primary)] p-4 text-white sm:p-5">
+        <p className="m-0 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--color-saffron)]">Buy these first</p>
+        <p className="m-0 mt-1 text-xl font-bold">Winter pests and the pages that already earn the click</p>
+        <ul className="m-0 mt-4 grid list-none gap-2 p-0 sm:grid-cols-2">
+          {[
+            ['House mice', '/us/house-mice'],
+            ['Rats', '/us/rats'],
+            ['Bed bugs', '/us/bed-bugs'],
+            ['German cockroaches', '/us/german-cockroaches'],
+            ['Armadillo traps', '/us/best-armadillo-traps'],
+            ['Raccoon traps', '/us/best-raccoon-traps'],
+            ['Stink bug traps', '/us/best-stink-bug-traps'],
+            ['No-see-ums', '/us/no-see-ums'],
+            ['Opossums', '/us/opossums'],
+            ['Joro spider', '/us/joro-spider'],
+          ].map(([label, href]) => (
+            <li key={href}>
+              <Link href={href} className="flex items-center justify-between rounded-lg bg-white px-3 py-2 text-sm font-bold text-[var(--color-primary)] hover:bg-[var(--color-saffron)]">
+                {label}
+                <span aria-hidden="true">→</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       {groups.map((group) => (
         <section key={group.heading}>

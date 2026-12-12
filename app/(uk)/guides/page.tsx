@@ -405,6 +405,15 @@ const reviews = [
   },
 ];
 
+const winterKits = [
+  { pest: 'Mice', line: 'Six snap traps to put down tonight', guide: '/guides/how-to-get-rid-of-mice', shop: '/best/mouse-traps' },
+  { pest: 'Rats', line: 'Extra-large snap traps for most homes', guide: '/guides/how-to-get-rid-of-rats', shop: '/best/rat-traps' },
+  { pest: 'Moths', line: 'Hanging killers for the wardrobe', guide: '/guides/how-to-get-rid-of-moths', shop: '/best/moth-killers' },
+  { pest: 'Squirrels', line: 'A feeder that closes under their weight', guide: '/guides/how-to-get-rid-of-squirrels', shop: '/best/squirrel-deterrents' },
+  { pest: 'Fleas', line: 'Spray the house, then powder the pet bed', guide: '/guides/how-to-get-rid-of-fleas', shop: '/best/flea-treatments' },
+  { pest: 'Silverfish', line: 'Spray the skirtings, then dry the room', guide: '/guides/how-to-get-rid-of-silverfish', shop: '/best/silverfish-treatments' },
+];
+
 export default function GuidesIndexPage() {
   return (
     <div className="min-h-screen bg-white">
@@ -425,6 +434,29 @@ export default function GuidesIndexPage() {
           <p className="text-lg md:text-xl text-[var(--color-paper)]/75 max-w-3xl">
             Our in-depth guides cover everything from identifying pests to choosing the right treatment. Written by pest control experts, updated for 2026.
           </p>
+        </div>
+      </section>
+
+      <section className="border-b border-[var(--color-rule)] bg-[var(--color-primary-wash)]">
+        <div className="max-w-7xl mx-auto px-4 py-12">
+          <p className="m-0 text-sm font-bold uppercase tracking-[0.16em] text-[var(--color-primary)]">This winter</p>
+          <h2 className="mt-2 text-2xl font-bold text-[var(--color-ink)] md:text-3xl">Buy the kit, or read the guide</h2>
+          <ul className="m-0 mt-6 grid list-none gap-3 p-0 sm:grid-cols-2 xl:grid-cols-3">
+            {winterKits.map((kit) => (
+              <li key={kit.pest} className="rounded-xl border-2 border-[var(--color-primary)] bg-white p-4">
+                <p className="m-0 text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--color-primary)]">{kit.pest}</p>
+                <p className="m-0 mt-1 text-lg font-bold leading-snug text-[var(--color-ink)]">{kit.line}</p>
+                <div className="mt-3 flex flex-wrap items-center gap-3">
+                  <Link href={kit.shop} className="inline-flex min-h-11 items-center rounded-lg bg-[var(--color-saffron)] px-4 py-2 text-sm font-bold text-[var(--color-primary)] transition-colors hover:bg-[var(--color-primary)] hover:text-[var(--color-saffron)]">
+                    Shop the kit →
+                  </Link>
+                  <Link href={kit.guide} className="text-sm font-semibold text-[var(--color-primary)] underline-offset-4 hover:underline">
+                    Read the guide
+                  </Link>
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

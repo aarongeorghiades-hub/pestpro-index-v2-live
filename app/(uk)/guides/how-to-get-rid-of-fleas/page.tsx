@@ -1,21 +1,24 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import GuideLayout from '@/components/GuideLayout';
+import TopPicks from '@/components/TopPicks';
+import ShopCallout from '@/components/ShopCallout';
+import { UK_WINTER_PICKS } from '@/lib/ukWinterPicks';
 import FindProviderCTA from '@/components/FindProviderCTA';
 import Callout, { StatCallout } from '@/components/Callout';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'How to Get Rid of Fleas: The Complete UK Guide (2026)',
+    title: 'How to Get Rid of Fleas in the UK: Sprays and Powders to Buy (2026)',
     description:
-      'A comprehensive UK guide to identifying, treating, and preventing fleas in your home and on your pets. DIY methods, professional treatment options, costs, and prevention advice.',
+      'Fleas in the carpet? A household spray that lists a growth regulator for the whole house, then a powder for the pet bed. Treatment order, pets, and when to call a firm.',
     alternates: {
       canonical: 'https://pestproindex.com/guides/how-to-get-rid-of-fleas',
     },
     openGraph: {
-      title: 'How to Get Rid of Fleas: The Complete UK Guide (2026)',
+      title: 'How to Get Rid of Fleas in the UK: Sprays and Powders to Buy (2026)',
       description:
-        'A comprehensive UK guide to identifying, treating, and preventing fleas in your home and on your pets. DIY methods, professional treatment options, costs, and prevention advice.',
+        'Fleas in the carpet? A household spray that lists a growth regulator for the whole house, then a powder for the pet bed. Treatment order, pets, and when to call a firm.',
       url: 'https://pestproindex.com/guides/how-to-get-rid-of-fleas',
       type: 'article',
       siteName: 'PestPro Index',
@@ -26,9 +29,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Get Rid of Fleas: The Complete UK Guide (2026)',
+  headline: 'How to Get Rid of Fleas in the UK: Sprays and Powders to Buy (2026)',
   description:
-    'A comprehensive UK guide to identifying, treating, and preventing fleas in your home and on your pets. DIY methods, professional treatment options, costs, and prevention advice.',
+    'Fleas in the carpet? A household spray that lists a growth regulator for the whole house, then a powder for the pet bed. Treatment order, pets, and when to call a firm.',
   datePublished: '2026-03-16',
   dateModified: '2026-03-16',
   author: {
@@ -127,6 +130,7 @@ const faqSchema = {
 };
 
 const tocItems = [
+  { id: 'quick-verdict', title: 'Quick verdict' },
   { id: 'signs', title: 'How to Tell If You Have Fleas' },
   { id: 'no-pets', title: 'Fleas in a House with No Pets' },
   { id: 'lifecycle', title: 'The Flea Life Cycle' },
@@ -142,8 +146,8 @@ const tocItems = [
 export default function HowToGetRidOfFleasPage() {
   return (
     <GuideLayout
-      title="How to Get Rid of Fleas: The Complete UK Guide (2026)"
-      subtitle="A step-by-step guide to identifying, treating, and preventing flea infestations in UK homes and on pets"
+      title="How to Get Rid of Fleas in the UK: Sprays and Powders to Buy (2026)"
+      subtitle="A whole-house spray first, powder for the pet bed, then how to stop the next generation."
       lastUpdated="March 2026"
       readingTime="12 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
@@ -176,6 +180,11 @@ export default function HowToGetRidOfFleasPage() {
         { title: 'Best Commercial Fly Killers UK 2026', href: '/best/commercial-fly-killers' },
       ]}
       articleSchema={articleSchema}
+      topPicks={
+        <TopPicks
+          picks={UK_WINTER_PICKS.fleas.picks} note={<>Follow the label, including any pet and ventilation directions on the listing.</>}
+        />
+      }
       breadcrumbSchema={breadcrumbSchema}
     >
       {/* FAQ JSON-LD Schema */}
@@ -379,6 +388,13 @@ export default function HowToGetRidOfFleasPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: Treating Your Home */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        picks={UK_WINTER_PICKS.fleas.picks}
+        moreHref={UK_WINTER_PICKS.fleas.roundup}
+        moreLabel={UK_WINTER_PICKS.fleas.roundupLabel}
+      />
       <h2 id="home-treatment">Treating Your Home</h2>
 
       <p>
@@ -728,6 +744,13 @@ export default function HowToGetRidOfFleasPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: FAQ */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        picks={UK_WINTER_PICKS.fleas.picks}
+        moreHref={UK_WINTER_PICKS.fleas.roundup}
+        moreLabel={UK_WINTER_PICKS.fleas.roundupLabel}
+      />
       <h2 id="faq">Frequently Asked Questions</h2>
 
       <h3>Can fleas live in a house with no pets?</h3>

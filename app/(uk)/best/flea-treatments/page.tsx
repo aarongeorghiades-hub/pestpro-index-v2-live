@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -21,14 +22,14 @@ import DecisionBox from '@/components/DecisionBox';
 // the classifier found on the served page are all deleted, not softened.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Flea Treatments UK 2026: Sprays & Powders",
+    title: "Best Flea Treatments UK 2026: Spray the House First",
     description:
-      "The best flea treatment products for UK homes in 2026. Household sprays and powders, with buying advice to help you clear fleas fast.",
+      "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
     alternates: { canonical: "https://pestproindex.com/best/flea-treatments" },
     openGraph: {
-      title: "Best Flea Treatments UK 2026: Sprays & Powders",
+      title: "Best Flea Treatments UK 2026: Spray the House First",
       description:
-        "The best flea treatment products for UK homes in 2026. Household sprays and powders, with buying advice to help you clear fleas fast.",
+        "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
       url: "https://pestproindex.com/best/flea-treatments",
       type: "article",
       siteName: "PestPro Index",
@@ -39,9 +40,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Flea Treatments UK 2026: Sprays & Powders",
+  headline: "Best Flea Treatments UK 2026: Spray the House First",
   description:
-    "The best flea treatment products for UK homes in 2026. Household sprays and powders, with buying advice to help you clear fleas fast.",
+    "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
   datePublished: "2026-03-16",
   dateModified: "2026-09-07",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -58,7 +59,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Flea Treatments UK 2026: Sprays, Powders & Foggers",
+      name: "Best Flea Treatments UK 2026: Spray the House First",
       item: "https://pestproindex.com/best/flea-treatments",
     },
   ],
@@ -214,7 +215,7 @@ const tocItems = [
 export default function BestFleaTreatmentsPage() {
   return (
     <GuideLayout
-      title="Best Flea Treatments UK 2026: Sprays, Powders & Foggers"
+      title="Best Flea Treatments UK 2026: Spray the House First"
       subtitle="Four flea products for carpets, bedding and furnishings, from a whole-house spray to a one-room fogger, matched to the size of your problem."
       lastUpdated="September 2026"
       readingTime="7 min"
@@ -236,6 +237,7 @@ export default function BestFleaTreatmentsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -401,6 +403,19 @@ export default function BestFleaTreatmentsPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">The Legal Position on Home Insecticides</h2>
       <p>
         All four products are sold to householders. HSE&rsquo;s guidance on
@@ -553,6 +568,18 @@ export default function BestFleaTreatmentsPage() {
       <FindProviderCTA
         heading="Fleas still emerging after the house and the pet are treated?"
         subtext="Compare pest control providers near you, no fees and no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

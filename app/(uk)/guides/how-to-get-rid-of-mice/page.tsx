@@ -1,21 +1,24 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import GuideLayout from '@/components/GuideLayout';
+import TopPicks from '@/components/TopPicks';
+import ShopCallout from '@/components/ShopCallout';
+import { UK_WINTER_PICKS } from '@/lib/ukWinterPicks';
 import FindProviderCTA from '@/components/FindProviderCTA';
 import Callout, { StatCallout } from '@/components/Callout';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'How to Get Rid of Mice: The Complete UK Guide (2026)',
+    title: 'How to Get Rid of Mice in the UK: Traps to Buy Tonight (2026)',
     description:
-      'A comprehensive UK guide to getting rid of mice in your home. How to spot them, DIY control methods, the best mouse traps, when to call a professional, and how to keep them out for good.',
+      'Mice in the kitchen? Start with a six-pack of snap traps, then seal the gaps they use. Signs, placement, and when to call a local firm. Direct Amazon UK links.',
     alternates: {
       canonical: 'https://pestproindex.com/guides/how-to-get-rid-of-mice',
     },
     openGraph: {
-      title: 'How to Get Rid of Mice: The Complete UK Guide (2026)',
+      title: 'How to Get Rid of Mice in the UK: Traps to Buy Tonight (2026)',
       description:
-        'A comprehensive UK guide to getting rid of mice in your home. How to spot them, DIY control methods, the best mouse traps, when to call a professional, and how to keep them out for good.',
+        'Mice in the kitchen? Start with a six-pack of snap traps, then seal the gaps they use. Signs, placement, and when to call a local firm. Direct Amazon UK links.',
       url: 'https://pestproindex.com/guides/how-to-get-rid-of-mice',
       type: 'article',
       siteName: 'PestPro Index',
@@ -26,9 +29,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Get Rid of Mice: The Complete UK Guide (2026)',
+  headline: 'How to Get Rid of Mice in the UK: Traps to Buy Tonight (2026)',
   description:
-    'A comprehensive UK guide to getting rid of mice in your home. How to spot them, DIY control methods, the best mouse traps, when to call a professional, and how to keep them out for good.',
+    'Mice in the kitchen? Start with a six-pack of snap traps, then seal the gaps they use. Signs, placement, and when to call a local firm. Direct Amazon UK links.',
   datePublished: '2026-03-14',
   dateModified: '2026-03-14',
   author: {
@@ -127,6 +130,7 @@ const faqSchema = {
 };
 
 const tocItems = [
+  { id: 'quick-verdict', title: 'Quick verdict' },
   { id: 'signs', title: 'Signs You Have Mice' },
   { id: 'mouse-vs-rat', title: 'Mouse vs Rat' },
   { id: 'dangers', title: 'Why Mice Are a Serious Problem' },
@@ -141,8 +145,8 @@ const tocItems = [
 export default function HowToGetRidOfMicePage() {
   return (
     <GuideLayout
-      title="How to Get Rid of Mice: The Complete UK Guide (2026)"
-      subtitle="Everything you need to know about identifying, treating, and preventing mouse infestations in UK homes"
+      title="How to Get Rid of Mice in the UK: Traps to Buy Tonight (2026)"
+      subtitle="Six snap traps to put down tonight, where to place them, and when a local firm should take over."
       lastUpdated="March 2026"
       readingTime="12 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
@@ -150,6 +154,11 @@ export default function HowToGetRidOfMicePage() {
       relatedGuides={[{ title: 'How to Get Rid of Rats: Complete UK Guide', href: '/guides/how-to-get-rid-of-rats' }, { title: 'Wasp Nest Removal: Complete UK Guide', href: '/guides/wasp-nest-removal' }, { title: 'How to Get Rid of Bed Bugs: Complete UK Guide', href: '/guides/how-to-get-rid-of-bed-bugs' }, { title: 'How to Get Rid of Cockroaches: Complete UK Guide', href: '/guides/how-to-get-rid-of-cockroaches' }, { title: 'How to Get Rid of Fleas: Complete UK Guide', href: '/guides/how-to-get-rid-of-fleas' }, { title: 'How to Get Rid of Ants: Complete UK Guide', href: '/guides/how-to-get-rid-of-ants' }, { title: 'Pest Control Costs UK 2026', href: '/guides/pest-control-costs' }, { title: 'How to Get Rid of Squirrels: Complete UK Guide', href: '/guides/how-to-get-rid-of-squirrels' }, { title: 'Pigeon Control: Complete UK Guide', href: '/guides/pigeon-control' }, { title: 'How to Get Rid of Moths', href: '/guides/how-to-get-rid-of-moths' }, { title: 'Restaurant Pest Control: UK Compliance Guide', href: '/guides/restaurant-pest-control' }, { title: 'Carpet Beetle Control: Complete UK Guide', href: '/guides/carpet-beetle-control' }]}
       relatedProducts={[{ title: 'Best Mouse Traps UK 2026', href: '/best/mouse-traps' }, { title: 'Best Carpet Beetle Treatments UK 2026', href: '/best/carpet-beetle-treatments' }, { title: 'Best Wasp Killers UK 2026', href: '/best/wasp-killers' }, { title: 'Best Bed Bug Treatments UK 2026', href: '/best/bed-bug-treatments' }, { title: 'Best Flea Treatments UK 2026', href: '/best/flea-treatments' }, { title: 'Best Cockroach Killers UK 2026', href: '/best/cockroach-killers' }, { title: 'Best Ant Killers UK 2026', href: '/best/ant-killers' }, { title: 'Best Squirrel Deterrents UK 2026', href: '/best/squirrel-deterrents' }, { title: 'Best Bird Deterrents UK 2026', href: '/best/bird-deterrents' }, { title: 'Best Moth Killers UK', href: '/best/moth-killers' }, { title: 'Best Commercial Fly Killers UK 2026', href: '/best/commercial-fly-killers' }]}
       articleSchema={articleSchema}
+      topPicks={
+        <TopPicks
+          picks={UK_WINTER_PICKS.mice.picks} note={<>Break-back traps are exempt from approval. Near pets or children, set them inside a station.</>}
+        />
+      }
       breadcrumbSchema={breadcrumbSchema}
     >
       {/* FAQ JSON-LD Schema */}
@@ -307,6 +316,13 @@ export default function HowToGetRidOfMicePage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: DIY Methods */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        picks={UK_WINTER_PICKS.mice.picks}
+        moreHref={UK_WINTER_PICKS.mice.roundup}
+        moreLabel={UK_WINTER_PICKS.mice.roundupLabel}
+      />
       <h2 id="diy-methods">How to Get Rid of Mice &mdash; DIY Methods</h2>
 
       <p>
@@ -655,6 +671,13 @@ export default function HowToGetRidOfMicePage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: FAQ */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        picks={UK_WINTER_PICKS.mice.picks}
+        moreHref={UK_WINTER_PICKS.mice.roundup}
+        moreLabel={UK_WINTER_PICKS.mice.roundupLabel}
+      />
       <h2 id="faq">Frequently Asked Questions</h2>
 
       <h3>How quickly can mice multiply?</h3>

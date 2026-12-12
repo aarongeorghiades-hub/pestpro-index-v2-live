@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -18,14 +19,14 @@ import DecisionBox from '@/components/DecisionBox';
 // cleared.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Mouse Traps UK 2026",
+    title: "Best Mouse Traps UK 2026: Snap Traps to Order Tonight",
     description:
-      "The best mouse traps you can buy in the UK for 2026. Snap traps, electronic traps, humane live-catch options and bait stations.",
+      "A six-pack of snap traps to start with, a heavy-duty pair, a budget six-pack and live-catch cages. Direct Amazon UK links. The price is on Amazon.",
     alternates: { canonical: "https://pestproindex.com/best/mouse-traps" },
     openGraph: {
-      title: "Best Mouse Traps UK 2026",
+      title: "Best Mouse Traps UK 2026: Snap Traps to Order Tonight",
       description:
-        "The best mouse traps you can buy in the UK for 2026. Snap traps, electronic traps, humane live-catch options and bait stations.",
+        "A six-pack of snap traps to start with, a heavy-duty pair, a budget six-pack and live-catch cages. Direct Amazon UK links. The price is on Amazon.",
       url: "https://pestproindex.com/best/mouse-traps",
       type: "article",
       siteName: "PestPro Index",
@@ -36,9 +37,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Mouse Traps UK 2026",
+  headline: "Best Mouse Traps UK 2026: Snap Traps to Order Tonight",
   description:
-    "The best mouse traps you can buy in the UK for 2026. Snap traps, electronic traps, humane live-catch options and bait stations.",
+    "A six-pack of snap traps to start with, a heavy-duty pair, a budget six-pack and live-catch cages. Direct Amazon UK links. The price is on Amazon.",
   datePublished: "2026-03-14",
   dateModified: "2026-09-07",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -55,7 +56,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Mouse Traps UK 2026",
+      name: "Best Mouse Traps UK 2026: Snap Traps to Order Tonight",
       item: "https://pestproindex.com/best/mouse-traps",
     },
   ],
@@ -230,7 +231,7 @@ const tocItems = [
 export default function BestMouseTrapsPage() {
   return (
     <GuideLayout
-      title="Best Mouse Traps UK 2026"
+      title="Best Mouse Traps UK 2026: Snap Traps to Order Tonight"
       subtitle="Snap traps and humane live-catch traps for mice, from a six-pack that fits bait stations to wooden cages for indoors or out."
       lastUpdated="September 2026"
       readingTime="7 min"
@@ -251,6 +252,7 @@ export default function BestMouseTrapsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -407,6 +409,19 @@ export default function BestMouseTrapsPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">The Legal Position on Mouse Traps</h2>
       <p>
         Spring traps generally need approval by order before use, and Defra
@@ -538,6 +553,18 @@ export default function BestMouseTrapsPage() {
       <FindProviderCTA
         heading="Still catching mice every week?"
         subtext="An entry you cannot find is a survey job. Compare pest control providers near you, no fees and no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

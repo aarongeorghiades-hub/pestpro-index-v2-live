@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { BED_BUGS_NAV, BED_BUGS_HOME } from '../components/bedBugsNav';
 
 const URL = 'https://pestproindex.com/us/bed-bugs';
-const TITLE = 'Bed Bugs: Identification and What Kills Them';
+const TITLE = 'Bed Bugs: Monitors, Encasements and a Steamer to Buy';
 const DESCRIPTION =
-  'How to identify bed bugs, where they hide, and the detection rates and kill temperatures nine EPA, Penn State and Purdue publications measure. Disease is out of scope.';
+  'Interceptor monitors for the bed legs, a zippered Twin XL encasement, and a steamer the listing states heats up to 356°F. Identification and the kill temperatures the sources publish.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -247,8 +248,8 @@ export default function BedBugsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="bed-bugs" />}
-      title="Bed Bugs"
-      subtitle="Bed bug monitors, a mattress encasement and a steamer, for anyone checking a bed, sealing a mattress or steaming furniture."
+      title="Bed Bugs: What to Buy First"
+      subtitle="Monitors under the bed legs, a Twin XL encasement, and a steamer for mattresses and furniture."
       lastUpdated="August 2026"
       readingTime="15 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
@@ -555,6 +556,7 @@ export default function BedBugsPage() {
         <em>&ldquo;are trained in pest control and know your local area.&rdquo;</em>
       </p>
 
+      <UsShopCallout slug="bed-bugs" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="mattress-furniture">Treating the Mattress and Furniture</h2>
       <p>
         <strong>Purdue Extension Entomology</strong> explains why sealing works mechanically
@@ -866,6 +868,7 @@ export default function BedBugsPage() {
         so none is ranked here.
       </p>
 
+      <UsShopCallout slug="bed-bugs" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

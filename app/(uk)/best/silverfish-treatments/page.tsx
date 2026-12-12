@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import GuideLayout from "@/components/GuideLayout";
 import ProductCard from "@/components/ProductCard";
 import TopPicks, { ProsList } from "@/components/TopPicks";
+import ShopCallout from "@/components/ShopCallout";
 import FindProviderCTA from "@/components/FindProviderCTA";
 import Callout from "@/components/Callout";
 import DecisionBox from '@/components/DecisionBox';
@@ -38,16 +39,16 @@ import DecisionBox from '@/components/DecisionBox';
 // none of. Replaced with what it does card. Head keyword kept byte-identical.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Silverfish Treatments UK 2026 — Sprays & Traps",
+    title: "Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier",
     description:
-      "Our pick of the best silverfish treatments available in the UK. Compare insecticidal sprays, powder, sticky traps, and prevention products.",
+      "A ready-to-use spray for skirtings, glue traps with no insecticide, and a dehumidifier for a damp room. Direct Amazon UK links.",
     alternates: {
       canonical: "https://pestproindex.com/best/silverfish-treatments",
     },
     openGraph: {
-      title: "Best Silverfish Treatments UK 2026 — Sprays & Traps",
+      title: "Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier",
       description:
-        "Our pick of the best silverfish treatments available in the UK. Compare insecticidal sprays, powder, sticky traps, and prevention products.",
+        "A ready-to-use spray for skirtings, glue traps with no insecticide, and a dehumidifier for a damp room. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/silverfish-treatments",
       type: "article",
       siteName: "PestPro Index",
@@ -58,9 +59,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Silverfish Treatments UK 2026 — Sprays & Traps",
+  headline: "Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier",
   description:
-    "Our pick of the best silverfish treatments available in the UK. Compare insecticidal sprays, powder, sticky traps, and prevention products.",
+    "A ready-to-use spray for skirtings, glue traps with no insecticide, and a dehumidifier for a damp room. Direct Amazon UK links.",
   datePublished: "2026-03-18",
   dateModified: "2026-09-09",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -80,7 +81,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Best Silverfish Treatments UK 2026",
+      name: "Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier",
       item: "https://pestproindex.com/best/silverfish-treatments",
     },
   ],
@@ -305,7 +306,7 @@ const tocItems = [
 export default function BestSilverfishTreatmentsPage() {
   return (
     <GuideLayout
-      title="Best Silverfish Treatments UK 2026 &mdash; Sprays, Traps, Powder &amp; Dehumidifiers"
+      title="Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier"
       subtitle="Four ways to tackle silverfish: a residual spray, glue traps to find them, a dehumidifier for the damp and a permethrin powder"
       lastUpdated="September 2026"
       readingTime="8 min"
@@ -331,6 +332,7 @@ export default function BestSilverfishTreatmentsPage() {
             label: p.cardLabel,
             name: p.cardName,
             reason: p.pick,
+            bullets: p.pros.slice(0, 3),
             asin: p.asin,
             anchorId: p.anchorId,
           }))}
@@ -487,6 +489,19 @@ export default function BestSilverfishTreatmentsPage() {
       </p>
 
       {/* [1] Legal */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
+      />
+
       <h2 id="legal">What the Label Governs</h2>
       <p>
         The spray and the powder are insecticides and each carries a label
@@ -639,6 +654,18 @@ export default function BestSilverfishTreatmentsPage() {
       <FindProviderCTA
         heading="A silverfish problem that outlasts the damp work"
         subtext="Compare pest control providers near you — no fees, no commissions."
+      />
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        body="The lead pick is the one to order. The price is on Amazon."
+        moreHref="#quick-verdict"
+        moreLabel="Back to the quick verdict"
+        picks={products.slice(0, 3).map((p) => ({
+          label: p.cardLabel,
+          name: p.cardName,
+          asin: p.asin,
+        }))}
       />
     </GuideLayout>
   );

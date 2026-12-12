@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { ARMADILLO_NAV, ARMADILLO_HOME } from '../components/armadilloNav';
 
 const URL = 'https://pestproindex.com/us/best-armadillo-traps';
-const TITLE = 'Armadillo Traps: Choosing the Right Size and Placement';
+const TITLE = 'Best Armadillo Traps: Which Cage to Buy';
 const DESCRIPTION =
-  'A University of Georgia study tested 11 baits and a lure and found none improved capture — placement, wings and trap size did. The spec, and the traps that meet it.';
+  'Three cage traps that meet the University of Georgia size. Start with the Havahart 1085 if you have never set a trap, or the Tomahawk if you want to release from behind.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -152,8 +153,8 @@ export default function BestArmadilloTrapsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="best-armadillo-traps" />}
-      title="Armadillo Traps"
-      subtitle="Three one-door cage traps sized for armadillos, for first-time trappers and anyone who wants to release the animal from behind."
+      title="Best Armadillo Traps to Buy"
+      subtitle="Start with the Havahart 1085 if you have never set a cage trap. Choose the Tomahawk if you want to release from behind."
       lastUpdated="August 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: 'Armadillos', href: '/us/armadillos' }}
@@ -200,25 +201,12 @@ export default function BestArmadilloTrapsPage() {
       <p>
         Each of the three below was checked against the 10 by 12 by 32 inch figure before it was
         listed, and each meets or exceeds it on all three axes. They are described by what they
-        mechanically are. No source compares one manufacturer against another, so none is ranked
-        here, and no bait, lure or repellent appears on this page at all.
+        mechanically are. If you have never set a cage trap, start with the Havahart 1085: it has a one-handed set lever, so you do not reach inside. If you want to release the animal from behind, take the Tomahawk 608SS. No bait, lure or repellent appears on this page at all.
       </p>
 
       <p>
         The traps below are named because each listing&rsquo;s own text meets the published size specification set out above, on all three axes.
       </p>
-
-      <UsToolCard
-        name="Tomahawk Live Trap Model 608SS — Professional Series, rear sliding door"
-        whatItDoes={[
-          SOURCED_MINIMUM,
-          'A single-entry wire cage trap with a treadle plate that releases a spring-loaded front door.',
-          'A rear sliding door lets the animal be released from behind the trap rather than from the entrance end.',
-          'Tomahawk is the manufacturer whose wire cage traps University of Georgia used in its field study.',
-          'Wings of 1 x 6 or 2 x 6 inch lumber, six feet long, are added separately and are not part of the trap.',
-        ]}
-        asin="B00ADSHU84"
-      />
 
       <UsToolCard
         name="Havahart 1085 Large 1-Door Easy Set live animal trap"
@@ -233,6 +221,18 @@ export default function BestArmadilloTrapsPage() {
       />
 
       <UsToolCard
+        name="Tomahawk Live Trap Model 608SS — Professional Series, rear sliding door"
+        whatItDoes={[
+          SOURCED_MINIMUM,
+          'A single-entry wire cage trap with a treadle plate that releases a spring-loaded front door.',
+          'A rear sliding door lets the animal be released from behind the trap rather than from the entrance end.',
+          'Tomahawk is the manufacturer whose wire cage traps University of Georgia used in its field study.',
+          'Wings of 1 x 6 or 2 x 6 inch lumber, six feet long, are added separately and are not part of the trap.',
+        ]}
+        asin="B00ADSHU84"
+      />
+
+      <UsToolCard
         name="Havahart Large 1-Door live animal trap, model 1079SR"
         whatItDoes={[
           SOURCED_MINIMUM,
@@ -244,6 +244,7 @@ export default function BestArmadilloTrapsPage() {
         asin="B00004RAMT"
       />
 
+      <UsShopCallout slug="best-armadillo-traps" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="placement">Placement and Timing</h2>
       <ul>
         <li>
@@ -356,6 +357,7 @@ export default function BestArmadilloTrapsPage() {
         </li>
       </ul>
 
+      <UsShopCallout slug="best-armadillo-traps" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

@@ -2,15 +2,16 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import UsPageLayout from '../components/UsPageLayout';
 import UsTopPicks from '../components/UsTopPicks';
+import UsShopCallout from '../components/UsShopCallout';
 import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { NOSEEUMS_NAV, NOSEEUMS_HOME } from '../components/noSeeUmsNav';
 
 const URL = 'https://pestproindex.com/us/no-see-ums';
-const TITLE = 'No-See-Ums: How They Get Through Window Screens';
+const TITLE = 'No-See-Ums: The Screen Mesh and Repellent to Buy';
 const DESCRIPTION =
-  'Three extension services say ordinary window screening doesn\'t keep biting midges out. The mesh number that does, from the University of Arizona.';
+  'Ordinary window screen does not stop biting midges. 20 by 20 mesh for the openings, and picaridin for skin. Permethrin is for clothing and screens, not skin.';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -174,8 +175,8 @@ export default function NoSeeUmsPage() {
   return (
     <UsPageLayout
       topPicks={<UsTopPicks slug="no-see-ums" />}
-      title="No-See-Ums"
-      subtitle="20 x 20 mesh screen plus picaridin and permethrin repellents, for re-screening windows and porches and for time spent outdoors."
+      title="No-See-Ums: Screen and Repellent to Buy"
+      subtitle="20 by 20 mesh for the windows, picaridin for skin, and permethrin for clothing and screens only."
       lastUpdated="August 2026"
       readingTime="12 min"
       tocItems={tocItems}
@@ -421,6 +422,7 @@ export default function NoSeeUmsPage() {
         fans to keep them from flying in your general vicinity.&rdquo;
       </p>
 
+      <UsShopCallout slug="no-see-ums" id="ready-tonight" heading="Ready to sort it tonight?" />
       <h2 id="screen-products">Screening: What Is Actually Available</h2>
 
       <div className="not-prose my-8 rounded-lg border-l-4 border-[var(--color-ochre)] bg-[var(--color-ochre-wash)] px-6 py-5">
@@ -677,6 +679,7 @@ export default function NoSeeUmsPage() {
         </p>
       </div>
 
+      <UsShopCallout slug="no-see-ums" id="top-kit" heading="Top recommended kit" />
       <h2 id="faq">Questions</h2>
       <UsFaq faqs={faqs} />
 

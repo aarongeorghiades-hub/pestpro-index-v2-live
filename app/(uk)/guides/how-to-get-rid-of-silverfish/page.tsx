@@ -1,22 +1,25 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import GuideLayout from '@/components/GuideLayout';
+import TopPicks from '@/components/TopPicks';
+import ShopCallout from '@/components/ShopCallout';
+import { UK_WINTER_PICKS } from '@/lib/ukWinterPicks';
 import FindProviderCTA from '@/components/FindProviderCTA';
 import Callout, { StatCallout } from '@/components/Callout';
 import ProductCard from '@/components/ProductCard';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'How to Get Rid of Silverfish UK — Causes, Prevention & Treatment',
+    title: 'How to Get Rid of Silverfish in the UK: Sprays and Traps to Buy (2026)',
     description:
-      'Complete guide to silverfish control in the UK. Learn what causes silverfish, how to prevent infestations, effective treatments, and when to call a professional pest controller.',
+      'Silverfish in the bathroom or loft? A ready-to-use spray for the skirtings, glue traps if you want to see where they travel, and a dehumidifier when the room stays damp.',
     alternates: {
       canonical: 'https://pestproindex.com/guides/how-to-get-rid-of-silverfish',
     },
     openGraph: {
-      title: 'How to Get Rid of Silverfish UK — Causes, Prevention & Treatment',
+      title: 'How to Get Rid of Silverfish in the UK: Sprays and Traps to Buy (2026)',
       description:
-        'Complete guide to silverfish control in the UK. Learn what causes silverfish, how to prevent infestations, effective treatments, and when to call a professional pest controller.',
+        'Silverfish in the bathroom or loft? A ready-to-use spray for the skirtings, glue traps if you want to see where they travel, and a dehumidifier when the room stays damp.',
       url: 'https://pestproindex.com/guides/how-to-get-rid-of-silverfish',
       type: 'article',
       siteName: 'PestPro Index',
@@ -27,9 +30,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Get Rid of Silverfish UK — Causes, Prevention & Treatment',
+  headline: 'How to Get Rid of Silverfish in the UK: Sprays and Traps to Buy (2026)',
   description:
-    'Complete guide to silverfish control in the UK. Learn what causes silverfish, how to prevent infestations, effective treatments, and when to call a professional pest controller.',
+    'Silverfish in the bathroom or loft? A ready-to-use spray for the skirtings, glue traps if you want to see where they travel, and a dehumidifier when the room stays damp.',
   datePublished: '2026-03-18',
   dateModified: '2026-03-18',
   author: {
@@ -128,6 +131,7 @@ const faqSchema = {
 };
 
 const tocItems = [
+  { id: 'quick-verdict', title: 'Quick verdict' },
   { id: 'what-are-silverfish', title: 'What Are Silverfish?' },
   { id: 'causes', title: 'What Causes Silverfish Infestations?' },
   { id: 'where-to-find', title: 'Where to Find Silverfish' },
@@ -143,8 +147,8 @@ const tocItems = [
 export default function HowToGetRidOfSilverfishPage() {
   return (
     <GuideLayout
-      title="How to Get Rid of Silverfish: The Complete UK Guide (2026)"
-      subtitle="A practical guide to silverfish control in UK homes &mdash; identification, causes, DIY treatments, professional solutions, and prevention strategies"
+      title="How to Get Rid of Silverfish in the UK: Sprays and Traps to Buy (2026)"
+      subtitle="Spray the skirtings, set glue traps to see the route, and dry the room if it stays damp."
       lastUpdated="March 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
@@ -181,6 +185,11 @@ export default function HowToGetRidOfSilverfishPage() {
         { title: 'Best Squirrel Deterrents UK 2026', href: '/best/squirrel-deterrents' },
       ]}
       articleSchema={articleSchema}
+      topPicks={
+        <TopPicks
+          picks={UK_WINTER_PICKS.silverfish.picks} note={<>Follow the spray label. The glue traps contain no insecticide.</>}
+        />
+      }
       breadcrumbSchema={breadcrumbSchema}
     >
       {/* FAQ JSON-LD Schema */}
@@ -367,6 +376,13 @@ export default function HowToGetRidOfSilverfishPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: DIY Silverfish Treatment Methods */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="ready-tonight"
+        heading="Ready to sort it tonight?"
+        picks={UK_WINTER_PICKS.silverfish.picks}
+        moreHref={UK_WINTER_PICKS.silverfish.roundup}
+        moreLabel={UK_WINTER_PICKS.silverfish.roundupLabel}
+      />
       <h2 id="diy-treatment">DIY Silverfish Treatment Methods</h2>
 
       <p>
@@ -708,6 +724,13 @@ export default function HowToGetRidOfSilverfishPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: FAQ */}
       {/* ------------------------------------------------------------------ */}
+      <ShopCallout
+        id="top-kit"
+        heading="Top recommended kit"
+        picks={UK_WINTER_PICKS.silverfish.picks}
+        moreHref={UK_WINTER_PICKS.silverfish.roundup}
+        moreLabel={UK_WINTER_PICKS.silverfish.roundupLabel}
+      />
       <h2 id="faq">Frequently Asked Questions</h2>
 
       <h3>Are silverfish harmful to humans?</h3>
