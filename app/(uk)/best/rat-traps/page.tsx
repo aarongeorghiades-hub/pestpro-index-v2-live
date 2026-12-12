@@ -59,7 +59,7 @@ const articleSchema = {
   description:
     "Two extra-large snap traps for most homes, a covered trap where pets or children are about, and a four-pack for several runs. Direct Amazon UK links.",
   datePublished: "2026-03-30",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://pestproindex.com/best/rat-traps" },
@@ -206,14 +206,40 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If Trapping Is Not the Answer" },
   { id: "using", title: "Setting and Placing Them" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B0BWQ61ZL2": "A dog or small children can reach an open snap. The Mastertrap box on this page puts the mechanism behind a lid.",
+  "B07W9FMLWF": "You need several traps for several runs. The ROSHIELD pack on this page is four snap traps.",
+  "B071DJVBT4": "The snap needs to sit behind a lid. That is the Mastertrap box on this page.",
+};
+
+
+const faqs = [
+  { q: "What are the best rat traps for a UK home in 2026?", a: "On this page the BATUUTAH XXL Rat Traps, 2 Pack are the overall pick for most homes, indoors or out, and are listed for mice and rats. The Mastertrap Rat Bait Station Box is the pick where a dog or small children are about, because the snap sits behind a lid. The ROSHIELD 4-Pack Rat Trap is the pack for several runs." },
+  { q: "Which rat trap is safer around pets and children?", a: "The Mastertrap Rat Bait Station Box. The page describes it as a snap trap behind a lid, for a house with a dog or small children." },
+  { q: "How long should I leave a new rat trap before deciding it has failed?", a: "The page applies Defra’s guidance on bait boxes to any new object in a rat’s territory: allow two to three weeks before deciding the method is not working. A trap moved on day three was never given a chance." },
+  { q: "Do I need more than one rat trap?", a: "The page says too few traps is the usual fault, and the ROSHIELD listing is a four-pack for covering several runs at once. The BATUUTAH listing is a 2-pack." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestRatTrapsPage() {
   return (
     <GuideLayout
       title="Best Rat Traps UK 2026: Extra-Large Snap Traps"
       subtitle="Three rat traps for UK homes: a two-pack of extra-large snap traps, a lidded box trap for homes with pets, and a four-pack"
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="6 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -272,7 +298,12 @@ export default function BestRatTrapsPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the best rat traps are the BATUUTAH XXL Rat Traps, 2 Pack for most homes indoors or out, and the Mastertrap Rat Bait Station Box where a dog or small children are about.
+      </p>
+
+<p>
         Three rat traps, compared on what each listing states, with the law on
         where you may set them. The BATUUTAH XXL gives you two extra-large
         snap traps, listed for mice and rats. If you have a dog or small children,
@@ -283,10 +314,10 @@ export default function BestRatTrapsPage() {
       {/* [16] Comparison table */}
       <h2 id="compared">The Three Traps Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
         The BATUUTAH listing states a size; the other two do not state a trigger
-        weight or a trap size.
+        weight or a trap size. Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -297,6 +328,8 @@ export default function BestRatTrapsPage() {
                 Type, material and pack, as listed
               </th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -307,6 +340,8 @@ export default function BestRatTrapsPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -550,6 +585,18 @@ export default function BestRatTrapsPage() {
         </li>
       </ol>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Still catching rats after a month?"

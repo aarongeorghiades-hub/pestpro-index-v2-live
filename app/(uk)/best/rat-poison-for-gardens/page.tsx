@@ -41,7 +41,7 @@ const articleSchema = {
   description:
     "Tackle garden rats with the best outdoor rat poisons for UK gardens. Weather-proof bait stations and rodenticides.",
   datePublished: "2026-03-31",
-  dateModified: "2026-09-07",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://pestproindex.com/best/rat-poison-for-gardens" },
@@ -227,14 +227,42 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If Poison Is Not the Answer" },
   { id: "using", title: "Using It" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B07Z6CQ5HT": "You already own stations and only need bait. The 1.5kg bulk pack on this page is that order.",
+  "B07B51YZC6": "You have no bait station. This pack is bait only, and the page says bait with no station is exposed.",
+  "B07B73Y2LW": "You want the larger brodifacoum grain pack. This kit is one station and 300g of bromadiolone blocks.",
+  "B07B7CH7W6": "You only have one baiting spot. This kit is two stations.",
+  "B071GNVKTK": "The bait would sit out with no station. The page says a sachet under a shed is exposed, and this listing is outdoor sachets.",
+};
+
+
+const faqs = [
+  { q: "What is the best rat poison for a UK garden in 2026?", a: "On this page the Pest Expert Formula B+ and Outdoor Bait Box Combo is the overall pick: 900g of brodifacoum grain bait and a bait box in one order. The 1.5kg Pest Expert pack is the bulk option if you already own stations. The Roshield starter kit is one station and 300g of bromadiolone blocks if you have never baited before." },
+  { q: "Can I put rat bait out in the garden without a bait box?", a: "The page says no. It quotes the CRRU Code that bait should be sufficiently protected to avoid accidentally poisoning other mammals and birds, and it says a sachet under a shed is exposed. Two of the five listings are bait with no station." },
+  { q: "How long before garden rat bait shows whether it is working?", a: "The page quotes Defra: allow at least two to three weeks for rats to get used to feeding in bait boxes before deciding whether the method is working." },
+  { q: "Which garden rat bait comes with a station?", a: "Three of the five products on this page come with a tamper-resistant station: the Pest Expert combo, the Roshield starter kit, and the Roshield two-station kit. The 1.5kg bulk pack and the Elixir Gardens sachets are bait without a station." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestRatPoisonForGardensPage() {
   return (
     <GuideLayout
       title="Best Rat Poison for Gardens UK 2026"
       subtitle="Five outdoor rat baits and bait-box kits for gardens, from a grain-and-box combo to bulk sachets for stations you already own"
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -270,15 +298,21 @@ export default function BestRatPoisonForGardensPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK gardens in 2026, the best rat bait on this page is the Pest Expert Formula B+ and Outdoor Bait Box Combo 900g for most gardens, and the 1.5kg Pest Expert bulk pack if you already own stations.
+      </p>
+
+<p>
         These five products put rat bait out in a garden, and three of them come with a tamper-resistant station. The Pest Expert combo suits most gardens, with 900g of brodifacoum grain and a bait box in one order. Choose the 1.5kg bulk pack if you already own stations, or the Roshield starter kit if you have never baited before.
       </p>
 
       {/* [16] Comparison table */}
       <h2 id="compared">The Five Products Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -289,6 +323,8 @@ export default function BestRatPoisonForGardensPage() {
                 Form, station and active, as listed
               </th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -299,6 +335,8 @@ export default function BestRatPoisonForGardensPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -566,6 +604,18 @@ export default function BestRatPoisonForGardensPage() {
         </Callout>
       </div>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Burrows you cannot find, or a garden next to a watercourse?"

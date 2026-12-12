@@ -157,6 +157,7 @@ export default function Footer() {
             <ul className="space-y-2.5 pb-3 pt-3 text-sm md:pt-0">
               <li><Link href="/" className="underline-offset-4 transition-colors hover:text-white hover:underline">Home</Link></li>
               <li><Link href="/about" className="underline-offset-4 transition-colors hover:text-white hover:underline">About</Link></li>
+              <li><Link href="/ai-info" className="underline-offset-4 transition-colors hover:text-white hover:underline">AI Info</Link></li>
               <li><Link href="/contact" className="underline-offset-4 transition-colors hover:text-white hover:underline">Contact</Link></li>
             </ul>
           </details>

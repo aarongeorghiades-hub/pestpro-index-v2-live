@@ -29,7 +29,7 @@ const webPageSchema = {
   description: DESCRIPTION,
   url: URL,
   datePublished: '2026-08-31',
-  dateModified: '2026-08-31',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   isPartOf: { '@type': 'WebSite', name: 'PestPro Index', url: 'https://pestproindex.com' },
@@ -250,7 +250,7 @@ export default function BedBugsPage() {
       topPicks={<UsTopPicks slug="bed-bugs" />}
       title="Bed Bugs: What to Buy First"
       subtitle="Monitors under the bed legs, a Twin XL encasement, and a steamer for mattresses and furniture."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="15 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
@@ -263,7 +263,12 @@ export default function BedBugsPage() {
       clusterNav={BED_BUGS_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US homes in 2026, Climbup interceptors go under each bed leg to check for activity, and the Guardmax encasement fits a Twin XL mattress up to 39 by 80 inches.
+      </p>
+
+<p>
         Climbup interceptors go under each bed leg to check for activity, with no pesticide. The Guardmax encasement fits a Twin XL mattress up to 39 by 80 inches and zips shut on all six sides. The Polti steamer is listed at up to 356&deg;F, for mattresses and furniture.
       </p>
 

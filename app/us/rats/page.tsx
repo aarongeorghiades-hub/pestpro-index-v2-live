@@ -29,7 +29,7 @@ const webPageSchema = {
   description: DESCRIPTION,
   url: URL,
   datePublished: '2026-08-31',
-  dateModified: '2026-08-31',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   isPartOf: { '@type': 'WebSite', name: 'PestPro Index', url: 'https://pestproindex.com' },
@@ -275,7 +275,7 @@ export default function RatsPage() {
       topPicks={<UsTopPicks slug="rats" />}
       title="Rats in the House: Traps to Buy Tonight"
       subtitle="Twelve wooden rat snap traps, easy-set plastic traps, and a locking station that ships empty."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="15 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
@@ -288,7 +288,12 @@ export default function RatsPage() {
       clusterNav={RATS_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US homes in 2026, JT Eaton’s 12-pack of wooden rat traps suits a heavy infestation, and Victor’s three easy-set plastic traps are for anyone who finds old traps hard to set.
+      </p>
+
+<p>
         JT Eaton&rsquo;s 12-pack of wooden traps, with an expanded trigger, suits a heavy infestation. Victor&rsquo;s three easy-set plastic traps are for anyone who finds old traps hard to set. The locking outdoor station ships with a key and no bait, and the half-inch galvanized hardware cloth is for closing vents and gaps.
       </p>
 

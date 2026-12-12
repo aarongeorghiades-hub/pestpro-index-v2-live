@@ -34,7 +34,7 @@ const articleSchema = {
   headline: TITLE,
   description: DESCRIPTION,
   datePublished: '2026-08-22',
-  dateModified: '2026-08-22',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
@@ -115,7 +115,7 @@ export default function RaccoonCageTrapsPage() {
       topPicks={<UsTopPicks slug="best-raccoon-traps" />}
       title="Best Raccoon Traps to Buy"
       subtitle="Six cage traps that clear the Iowa State minimum. Start with the Havahart one-door if you want a familiar live trap."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="6 min"
       breadcrumbParent={{ label: 'Raccoons', href: '/us/raccoons' }}
       tocItems={tocItems}
@@ -128,7 +128,12 @@ export default function RaccoonCageTrapsPage() {
       clusterNav={RACCOON_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US homes in 2026, six cage traps on this page meet the Iowa State minimum of at least 10 x 12 x 32 inches, and the Havahart one-door is the familiar live trap to start with.
+      </p>
+
+<p>
         All six are 32-inch cages. The Havahart 1-door cage and the steel 1-door cage both measure over the Iowa State minimum. There is a stainless steel build if you want one, and the Faicuk cage collapses flat between uses.
       </p>
 
@@ -177,6 +182,28 @@ export default function RaccoonCageTrapsPage() {
       <p>
         The traps below are named because each listing states dimensions meeting or exceeding the published minimum set out above.
       </p>
+
+
+      <div className="not-prose my-6 overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <caption className="mb-2 text-left text-sm text-[var(--color-ink-soft)]">Each cage meets the Iowa State minimum. The Best for column is the listing difference, not a ranking.</caption>
+          <thead>
+            <tr className="bg-[var(--color-paper-sunk)]">
+              <th className="border-b p-2 text-left font-semibold">Product</th>
+              <th className="border-b p-2 text-left font-semibold">Best for</th>
+              <th className="border-b p-2 text-left font-semibold">Not ideal if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="align-top"><td className="border-b p-2">Havahart Large 1-Door</td><td className="border-b p-2">A metal one-door live trap at 32.29 by 13.1 by 11.1 inches.</td><td className="border-b p-2">You want the cage to store flat, or you want stainless steel. Those are other cages on this page.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Live Animal Trap Cage, 1-Door</td><td className="border-b p-2">An alloy steel one-door cage at 32 by 12 by 12.5 inches.</td><td className="border-b p-2">You specifically want stainless steel or a rear door.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">SZHLUX 32-inch cage</td><td className="border-b p-2">A rear door held by fixing clips, at 32 by 10 by 12 inches.</td><td className="border-b p-2">You want a cage that collapses flat.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">HomGarden spring-door cage</td><td className="border-b p-2">A spring-loaded door, at 32 by 12 by 12.5 inches.</td><td className="border-b p-2">You want to release from a rear door. The SZHLUX cage has one.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Large one-door solid steel</td><td className="border-b p-2">A stainless steel build at 32 by 12 by 12.5 inches.</td><td className="border-b p-2">You want the cage to collapse for storage.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Faicuk collapsible cage</td><td className="border-b p-2">Storing the cage flat between uses, at 32 by 11 by 13 inches.</td><td className="border-b p-2">You want a rigid cage with a rear door.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <UsToolCard
         name="Havahart Large 1-Door Live Animal Trap"

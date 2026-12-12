@@ -29,7 +29,7 @@ const webPageSchema = {
   description: DESCRIPTION,
   url: URL,
   datePublished: '2026-08-29',
-  dateModified: '2026-08-29',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   isPartOf: { '@type': 'WebSite', name: 'PestPro Index', url: 'https://pestproindex.com' },
@@ -228,7 +228,7 @@ export default function GermanCockroachesPage() {
       topPicks={<UsTopPicks slug="german-cockroaches" />}
       title="German Cockroaches: Bait Stations to Buy"
       subtitle="Fipronil stations for the kitchen, a second active if you want a change, and gel for the cracks."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
@@ -241,7 +241,12 @@ export default function GermanCockroachesPage() {
       clusterNav={GERMAN_ROACH_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US kitchens in 2026, Combat Max’s 18 fipronil stations are listed for up to 12 months, and Combat’s 12 hydramethylnon stations are the other active ingredient on this page.
+      </p>
+
+<p>
         Combat Max&rsquo;s 18 fipronil stations are listed for up to 12 months, and Combat&rsquo;s 12 hydramethylnon stations give you a different active. Advion Trio gel goes into cracks and crevices, and Gentrol&rsquo;s 20 growth-regulator discs each cover 75 square feet where sprays don&rsquo;t suit. The large outdoor roaches called palmetto bugs have <Link href="/us/palmetto-bugs">their own page</Link>.
       </p>
 

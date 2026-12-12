@@ -34,7 +34,7 @@ const articleSchema = {
   description:
     'Silverfish in the bathroom or loft? A ready-to-use spray for the skirtings, glue traps if you want to see where they travel, and a dehumidifier when the room stays damp.',
   datePublished: '2026-03-18',
-  dateModified: '2026-03-18',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -149,7 +149,7 @@ export default function HowToGetRidOfSilverfishPage() {
     <GuideLayout
       title="How to Get Rid of Silverfish in the UK: Sprays and Traps to Buy (2026)"
       subtitle="Spray the skirtings, set glue traps to see the route, and dry the room if it stays damp."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -213,6 +213,11 @@ export default function HowToGetRidOfSilverfishPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: What Are Silverfish? */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, Ready Steady Defend Silverfish Killer Spray 1L is for skirting boards and corners, and the Super Ninja Silverfish Trap (3-Pack) is for finding where they walk.
+      </p>
+
       <h2 id="what-are-silverfish">What Are Silverfish?</h2>
 
       <p>

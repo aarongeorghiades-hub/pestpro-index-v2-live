@@ -37,7 +37,7 @@ const articleSchema = {
   description:
     "Our pick of the best rat bait stations in the UK for 2026. Lockable, tamper-resistant stations for poison, with placement advice.",
   datePublished: "2026-03-30",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://pestproindex.com/best/rat-bait-stations" },
@@ -245,14 +245,42 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If Bait Is Not the Answer" },
   { id: "using", title: "Placing and Checking Them" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B072KL5YRK": "You have no bait yet. This is one lockable station. The Big Cheese and Pest Expert kits on this page include bait.",
+  "B010E2GRGO": "You have no bait yet. This pair takes blocks, grain or pasta, and the page says three of these stations arrive empty.",
+  "B00XL382T4": "You have no bait yet. These are two extra-large stations with a solid lid.",
+  "B088TH1XCS": "You only need an empty station. This pack is three boxes and 900g of difenacoum bait.",
+  "B010E2H7KY": "You only need an empty station. This kit is two lockable boxes and 1.5kg of brodifacoum blocks.",
+};
+
+
+const faqs = [
+  { q: "What is the best rat bait station for a UK home in 2026?", a: "On this page the Rentokil Advanced Rat Bait Station is the overall pick when you need one lockable, tamper-resistant, reusable station. The Pest Expert Professional pair is the pick for several outdoor runs and takes blocks, grain or pasta. The Roshield pair is two extra-large stations for one inside and one out." },
+  { q: "Do rat bait stations come with bait?", a: "Three of the stations on this page arrive empty and two come with bait. The Big Cheese pack is three boxes and 900g of difenacoum bait. The Pest Expert kit is two lockable boxes and 1.5kg of brodifacoum blocks. The Rentokil, Pest Expert Professional and Roshield stations are the empty ones." },
+  { q: "How long should a new rat bait station be left before I decide it has failed?", a: "The page quotes Defra: allow at least two to three weeks for rats to get used to feeding in bait boxes before deciding whether the method is working. A box ignored in week one is described as normal." },
+  { q: "Will a bait station stop rats getting in?", a: "No. The page says a station reduces the rats that are already there, and the gap they came through is still there." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestRatBaitStationsPage() {
   return (
     <GuideLayout
       title="Best Rat Bait Stations UK 2026: Tamper-Resistant & Lockable"
       subtitle="Five lockable rat bait stations, from a single reusable box to multi-box packs that arrive with bait inside"
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="7 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -309,15 +337,21 @@ export default function BestRatBaitStationsPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the Rentokil Advanced Rat Bait Station is the single lockable box, and the Pest Expert Professional Rat Bait Station is the pair for several outdoor runs.
+      </p>
+
+<p>
         Three of these stations arrive empty and two come with bait. The Rentokil Advanced suits you if you need one lockable box for a rat problem. The Pest Expert pair takes blocks, grain or pasta bait, and the Roshield PRO BOX pair can go one inside and one out. If you have no bait yet, the Big Cheese and Pest Expert kits put boxes and bait in one order.
       </p>
 
       {/* [16] Comparison table */}
       <h2 id="compared">Best Rat Bait Stations Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -328,6 +362,8 @@ export default function BestRatBaitStationsPage() {
                 Pack and bait, as listed
               </th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -338,6 +374,8 @@ export default function BestRatBaitStationsPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -589,6 +627,18 @@ export default function BestRatBaitStationsPage() {
         </li>
       </ol>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Rats you cannot get on top of?"

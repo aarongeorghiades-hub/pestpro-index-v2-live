@@ -33,7 +33,7 @@ const articleSchema = {
   description:
     'Clothes moths in the wardrobe? Four hanging killers to start with, pheromone traps if you still need to confirm the species, and a spray for carpets. UK treatment steps included.',
   datePublished: '2026-03-17',
-  dateModified: '2026-03-17',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -165,7 +165,7 @@ export default function HowToGetRidOfMothsPage() {
     <GuideLayout
       title="How to Get Rid of Moths in the UK: Killers and Traps to Buy (2026)"
       subtitle="Hanging killers for the wardrobe, pheromone traps to confirm clothes moths, and what to do in the kitchen cupboard."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -218,6 +218,11 @@ export default function HowToGetRidOfMothsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: How to Tell If You Have Moths */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, the Acana Hanging Moth Killer is the wardrobe pick, four lavender hanging units each listed for up to 3 months, and the London Moth Killer Pheromone Traps are for confirming clothes moths.
+      </p>
+
       <h2 id="signs">How to Tell If You Have Moths</h2>
 
       <p>

@@ -63,7 +63,7 @@ const articleSchema = {
   description:
     "A ready-to-use spray for skirtings, glue traps with no insecticide, and a dehumidifier for a damp room. Direct Amazon UK links.",
   datePublished: "2026-03-18",
-  dateModified: "2026-09-09",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: {
@@ -303,12 +303,20 @@ const tocItems = [
   { id: "faq", title: "Frequently Asked Questions" },
 ];
 
+
+const NOT_IDEAL: Record<string, string> = {
+  "B0BGY8196B": "You only want to see where they walk, or the room is still damp. The glue traps show the route, and the page says insecticides will not be effective unless the moisture goes.",
+  "B0BJKY8MB3": "You want a residual insecticide on skirtings. These are glue traps with no insecticide.",
+  "B073XNK45P": "You need to treat an insect already on a skirting. This is a dehumidifier listed at 12 litres a day, not an insecticide.",
+  "B013EIB87I": "You want a ready-to-use spray for skirtings. This is 300g of permethrin dust in a puffer pack for gaps and power points.",
+};
+
 export default function BestSilverfishTreatmentsPage() {
   return (
     <GuideLayout
       title="Best Silverfish Treatments UK 2026: Spray, Traps and a Dehumidifier"
       subtitle="Four ways to tackle silverfish: a residual spray, glue traps to find them, a dehumidifier for the damp and a permethrin powder"
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -355,7 +363,12 @@ export default function BestSilverfishTreatmentsPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the Ready Steady Defend Silverfish Killer Spray 1L is for skirting boards and corners, and the Super Ninja Silverfish Trap (3-Pack) is for finding where they walk.
+      </p>
+
+<p>
         Four products for silverfish, two of them insecticides. Ready Steady
         Defend&rsquo;s spray suits the skirting boards and corners where you have
         seen them, and if you are not sure where they are coming from, the Super
@@ -366,9 +379,10 @@ export default function BestSilverfishTreatmentsPage() {
       {/* Comparison table */}
       <h2 id="compared">The Four Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states, with each
+        The product and listing columns are what the Amazon listing itself states, with each
         claim attributed to the maker who makes it. Where a listing does not
         state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -379,6 +393,8 @@ export default function BestSilverfishTreatmentsPage() {
               <th className="text-left p-2 border-b font-semibold">Active, as listed</th>
               <th className="text-left p-2 border-b font-semibold">Quantity or duration, as listed</th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -389,6 +405,8 @@ export default function BestSilverfishTreatmentsPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>

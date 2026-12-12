@@ -33,7 +33,7 @@ const articleSchema = {
   headline: TITLE,
   description: DESCRIPTION,
   datePublished: '2026-08-21',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
@@ -363,6 +363,7 @@ const tocItems = [
   { id: 'exclusion', title: 'Fencing Instead of Trapping' },
   { id: 'no-work', title: 'What Does Not Work' },
   { id: 'legal', title: 'The Legal Position' },
+  { id: 'which-listing', title: 'What each listing is for' },
   { id: 'pincer', title: 'Pincer Traps' },
   { id: 'box', title: 'Cinch-Style Traps' },
   { id: 'faq', title: 'Questions' },
@@ -375,14 +376,19 @@ export default function BestGopherTrapsPage() {
       topPicks={<UsTopPicks slug="best-gopher-traps" />}
       title="Gopher Traps"
       subtitle="Pincer and cinch gopher traps, from a single Macabee to four-packs, for yards with one main tunnel or several."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="9 min"
       tocItems={tocItems}
       homeHref={GOPHER_HOME}
       clusterNav={GOPHER_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US yards in 2026, the Macabee is the classic pincer trap used in the Utah State University trial, and the Cinch kit is the cinch style from that same trial.
+      </p>
+
+<p>
         The Macabee is the classic pincer trap and the model used in the Utah State University trial. Gophinator&rsquo;s 2-pack and 4-pack suit one or two active tunnels, and the Cinch kit is the cinch style from the same trial.
       </p>
 
@@ -583,6 +589,30 @@ export default function BestGopherTrapsPage() {
         what many people assume is the kind option. It is not a general rule, and this page has
         checked two states.
       </p>
+
+
+      <h2 id="which-listing">What each listing is for</h2>
+      <p>The rows below repeat the job each listing is for. They are not a ranking. The page says the evidence supports a description, not a league table.</p>
+      <div className="not-prose my-6 overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="bg-[var(--color-paper-sunk)]">
+              <th className="border-b p-2 text-left font-semibold">Product</th>
+              <th className="border-b p-2 text-left font-semibold">Best for</th>
+              <th className="border-b p-2 text-left font-semibold">Not ideal if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="align-top"><td className="border-b p-2">Macabee Gopher Trap</td><td className="border-b p-2">The classic two-pronged pincer, and the model used in the Utah State University trial.</td><td className="border-b p-2">You want the cinch style. The Cinch kit on this page is that mechanism.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Gophinator, 2-pack</td><td className="border-b p-2">Setting a pair in one main tunnel. UC IPM is quoted on this page as saying this type can be more effective than the Macabee on larger, mature gophers.</td><td className="border-b p-2">You have two active tunnels to set at once. The 4-pack is the same trap, supplied as four.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Gophinator, 4-pack</td><td className="border-b p-2">Two active tunnels at once. Same trap as the 2-pack, supplied as four. This page does not claim a performance difference.</td><td className="border-b p-2">You only need one pair.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Gophinator heavy-duty, 2-pack</td><td className="border-b p-2">A pair the seller lists as a heavy-duty build, set the same way as the other pincer traps.</td><td className="border-b p-2">You want the cinch style rather than a pincer.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Stainless pincer traps, 3-pack</td><td className="border-b p-2">Three stainless steel pincer traps at 5.5 by 2.5 by 1.5 inches each.</td><td className="border-b p-2">The tunnel is a different size. Each trap is listed at 5.5 by 2.5 by 1.5 inches.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Cinch Gopher Trap Kit</td><td className="border-b p-2">The cinch style, which closes across the tunnel. It is the third model from the Utah State trial.</td><td className="border-b p-2">You want the two-pronged pincer. The Macabee and Gophinator listings are that type.</td></tr>
+            <tr className="align-top"><td className="border-b p-2">Cinch Sure Catch, 3-pack</td><td className="border-b p-2">Three cinch traps the seller lists for a 2-inch tunnel.</td><td className="border-b p-2">You have not measured the tunnel. The seller’s size is 2 inches.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2 id="pincer">Pincer Traps</h2>
       <p>

@@ -33,7 +33,7 @@ const articleSchema = {
   description:
     'Mice in the kitchen? Start with a six-pack of snap traps, then seal the gaps they use. Signs, placement, and when to call a local firm. Direct Amazon UK links.',
   datePublished: '2026-03-14',
-  dateModified: '2026-03-14',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -147,7 +147,7 @@ export default function HowToGetRidOfMicePage() {
     <GuideLayout
       title="How to Get Rid of Mice in the UK: Traps to Buy Tonight (2026)"
       subtitle="Six snap traps to put down tonight, where to place them, and when a local firm should take over."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="12 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -170,6 +170,11 @@ export default function HowToGetRidOfMicePage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: Signs */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, start with the ROSHIELD 6-Pack Mouse Trap when you want several snap traps down at once, and the Trisiki 2-Pack Reusable Snap Trap for a reusable pair with a detachable bait cup.
+      </p>
+
       <h2 id="signs">Signs You Have Mice in Your Home</h2>
 
       <p>

@@ -35,7 +35,7 @@ const articleSchema = {
   headline: TITLE,
   description: DESCRIPTION,
   datePublished: '2026-08-21',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
@@ -189,7 +189,7 @@ export default function BestStinkBugTrapsPage() {
       topPicks={<UsTopPicks slug="best-stink-bug-traps" />}
       title="Best Stink Bug Traps to Buy"
       subtitle="Buy the pheromone lure trap listed for brown marmorated and green stink bugs, or build the light-and-water trap the study used."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: 'Stink Bugs in the House', href: '/us/stink-bugs-in-house' }}
       tocItems={tocItems}
@@ -198,7 +198,12 @@ export default function BestStinkBugTrapsPage() {
       clusterNav={OVERWINTERING_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US homes in 2026, Bonide’s Bug Beater is the ready-to-use pheromone trap listed for brown marmorated and green stink bugs, and the design Virginia Tech tested is a foil roasting pan, water, dish soap and a light.
+      </p>
+
+<p>
         The one product here is Bonide&rsquo;s Bug Beater, a pheromone-lure trap listed for brown marmorated and green stink bugs, indoors or out. It suits anyone who wants a trap ready to use. The page also covers a homemade light trap you can build from a foil roasting pan.
       </p>
 
@@ -311,6 +316,31 @@ export default function BestStinkBugTrapsPage() {
       <p>
         The trap below is named because it is the one commercial device matching the design the study above tested.
       </p>
+
+
+      <div className="not-prose my-6 overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="bg-[var(--color-paper-sunk)]">
+              <th className="border-b p-2 text-left font-semibold">Option</th>
+              <th className="border-b p-2 text-left font-semibold">Best for</th>
+              <th className="border-b p-2 text-left font-semibold">Not ideal if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="align-top">
+              <td className="border-b p-2">Foil roasting pan, water, dish soap and a light</td>
+              <td className="border-b p-2">The design Virginia Tech tested in homes.</td>
+              <td className="border-b p-2">You want a trap that is ready to buy. This one is built from household items.</td>
+            </tr>
+            <tr className="align-top">
+              <td className="border-b p-2">Bonide Bug Beater</td>
+              <td className="border-b p-2">A ready-to-use pheromone-lure trap, listed for brown marmorated and green stink bugs, indoors or out.</td>
+              <td className="border-b p-2">You want a controlled test of this model. The page says none was found.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <UsToolCard
         name="Bonide Bug Beater Stink Bug Trap"

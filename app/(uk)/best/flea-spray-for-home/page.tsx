@@ -42,7 +42,7 @@ const articleSchema = {
   description:
     "Our pick of the best flea sprays for the home in the UK for 2026. IGR sprays and aerosols, with application tips.",
   datePublished: "2026-03-30",
-  dateModified: "2026-09-07",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://pestproindex.com/best/flea-spray-for-home" },
@@ -225,14 +225,42 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If a Spray Is Not the Answer" },
   { id: "using", title: "Using Them" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B00GKHI2PW": "You would prefer no aerosol. The Pest Expert Formula C+ litre on this page is water-based.",
+  "B07D19P8S2": "You would prefer no aerosol, or the home is not big enough to need a second can. The Pest Expert litre is the water-based option.",
+  "B09GYGC5FL": "You want the aerosol can listed for about a 3-4 bedroom house. That is the Indorex Defence can on this page.",
+  "B001MIXHMM": "Dust mites are not part of the job. This 600ml spray is listed for fleas and mites.",
+  "B0CMPY8ZXP": "You want one can sized for a 3-4 bedroom house. This is a twin pack the page lists for pet bedding as well as carpets and rugs.",
+};
+
+
+const faqs = [
+  { q: "What is the best flea spray for a UK home in 2026?", a: "On this page Indorex Defence Flea Spray 500ml is the overall pick, listed for about a 3-4 bedroom house, and it contains a growth regulator. The twin pack is two cans of the same spray. Pest Expert Formula C+ is a water-based litre with pyriproxyfen, listed for 50 m², if you would prefer no aerosol." },
+  { q: "Does home flea spray kill flea pupae?", a: "The page says it does not. It quotes UC IPM: the treatment kills larvae but not pupae, so fleas may continue to emerge for up to 2 weeks. The University of Kentucky is quoted for pupae remaining inside the cocoon for 1 to 4 weeks." },
+  { q: "Will spraying the house treat the pet?", a: "No. The page says these sprays treat the home alongside the flea treatment the pet gets, and that a treated house with an untreated pet is reinfested from the pet." },
+  { q: "Which flea spray is not an aerosol?", a: "Pest Expert Formula C+ Flea Killer Spray 1L. The page describes it as water-based, with pyriproxyfen, and listed for 50 m²." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestFleaSprayForHomePage() {
   return (
     <GuideLayout
       title="Best Flea Spray for Home UK 2026: Five Sprays Compared"
       subtitle="Five household flea sprays for carpets, bedding and furniture, from one can for a 3-4 bedroom house to twin packs for bigger homes."
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -268,7 +296,12 @@ export default function BestFleaSprayForHomePage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the best flea spray on this page is Indorex Defence Flea Spray 500ml for about a 3-4 bedroom house, and Pest Expert Formula C+ Flea Killer Spray 1L if you would prefer no aerosol.
+      </p>
+
+<p>
         These sprays treat your home, alongside the flea treatment your pet
         gets. The Indorex Defence can is the overall pick, listed for about a
         3-4 bedroom house, and the twin pack gives you a second can for a bigger
@@ -280,8 +313,9 @@ export default function BestFleaSprayForHomePage() {
       {/* [16] Comparison table */}
       <h2 id="compared">The Five Sprays Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -292,6 +326,8 @@ export default function BestFleaSprayForHomePage() {
                 Actives and coverage, as listed
               </th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -302,6 +338,8 @@ export default function BestFleaSprayForHomePage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -546,6 +584,18 @@ export default function BestFleaSprayForHomePage() {
         </Callout>
       </div>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Still seeing fleas after the pet and the house are treated?"
