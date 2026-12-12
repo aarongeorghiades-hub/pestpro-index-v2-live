@@ -7,6 +7,7 @@ import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { ARMADILLO_NAV, ARMADILLO_HOME } from '../components/armadilloNav';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 const URL = 'https://pestproindex.com/us/best-armadillo-traps';
 const TITLE = 'Best Armadillo Traps: Which Cage to Buy';
@@ -405,6 +406,7 @@ export default function BestArmadilloTrapsPage() {
         are a snapshot of that date.
       </p>
       <SourceList sources={sources} />
+      <CorrectionNotice />
     </UsPageLayout>
   );
 }

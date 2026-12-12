@@ -7,6 +7,7 @@ import UsFaq, { faqPageSchema, type Faq } from '../components/UsFaq';
 import UsToolCard from '../components/UsToolCard';
 import { SourceList, type Source } from '../components/UsSources';
 import { RACCOON_NAV, RACCOON_HOME } from '../components/raccoonNav';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 const URL = 'https://pestproindex.com/us/best-raccoon-traps';
 const TITLE = 'Best Raccoon Traps: Cages That Meet the Size';
@@ -298,6 +299,7 @@ export default function RaccoonCageTrapsPage() {
         and are not a finding of any source.
       </p>
       <SourceList sources={sources} />
+      <CorrectionNotice />
     </UsPageLayout>
   );
 }

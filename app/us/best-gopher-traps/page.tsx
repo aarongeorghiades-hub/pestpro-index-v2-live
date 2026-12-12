@@ -6,6 +6,7 @@ import UsToolCard from '../components/UsToolCard';
 import UsComparisonTable, { type ComparisonRow } from '../components/UsComparisonTable';
 import { SourceList, AsOf, type Source } from '../components/UsSources';
 import { GOPHER_NAV, GOPHER_HOME } from '../components/gopherNav';
+import CorrectionNotice from '@/components/CorrectionNotice';
 
 const URL = 'https://pestproindex.com/us/best-gopher-traps';
 const TITLE = 'Gopher Traps: Where to Put Them and Which Type';
@@ -652,6 +653,7 @@ export default function BestGopherTrapsPage() {
 
       <h2 id="sources">Sources</h2>
       <SourceList sources={sources} />
+      <CorrectionNotice />
     </UsPageLayout>
   );
 }
