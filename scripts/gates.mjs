@@ -1102,11 +1102,13 @@ const MATCHERS = [
   // of an expression another entry already runs is the M24 case exactly: a
   // matcher that cannot report anything, reporting nothing, and reading as clean.
   //
-  // ITS TWO STATED BLIND SPOTS MOVE WITH THE EXPRESSION, not with the entry:
-  // Law 82 — it is silent on a surface that BUILDS its own /dp/ URL rather than
-  // passing an asin prop; Law 141 — check.mjs is hardcoded to amazon.co.uk and
-  // rules on no /us ASIN. Both remain true of M18 and are asserted by M18's own
-  // probes.
+  // Law 82 still binds THIS expression: it is silent on a surface that BUILDS
+  // its own /dp/ URL rather than passing an asin prop. That remains true of M18
+  // and is asserted by M18's own probes. It is not true of the availability job.
+  // check.mjs keeps this prop expression (assertion C) and ALSO extracts literal
+  // /dp/ URLs, then checks app/us ASINs against amazon.com and every other
+  // population against amazon.co.uk. Law 141 — a US ASIN checked on amazon.co.uk
+  // is not a verdict — is why those populations are not mixed.
 
   {
     id: 'M15',
