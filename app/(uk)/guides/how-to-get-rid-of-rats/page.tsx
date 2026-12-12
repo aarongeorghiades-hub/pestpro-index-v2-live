@@ -33,7 +33,7 @@ const articleSchema = {
   description:
     'Rats in the garden or the loft? Two extra-large snap traps for most homes, or a covered trap if you have pets or children. Signs, placement, and when to call a UK firm.',
   datePublished: '2026-03-14',
-  dateModified: '2026-03-14',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -138,7 +138,7 @@ export default function HowToGetRidOfRatsPage() {
     <GuideLayout
       title="How to Get Rid of Rats in the UK: Traps to Buy Tonight (2026)"
       subtitle="Extra-large snap traps for most homes, a covered trap where pets or children are about, and how to proof the building."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="12 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -161,6 +161,11 @@ export default function HowToGetRidOfRatsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: Signs */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, the BATUUTAH XXL Rat Traps, 2 Pack suit most homes indoors or out, and the Mastertrap Rat Bait Station Box is the covered trap where a dog or small children are about.
+      </p>
+
       <h2 id="signs">How to Tell If You Have Rats</h2>
 
       <p>

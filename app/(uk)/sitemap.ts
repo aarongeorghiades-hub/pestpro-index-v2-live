@@ -185,6 +185,17 @@ function discoverStaticRoutes(): DiscoveredRoute[] {
     byPath.set(route.urlPath, route);
   }
   const publishable = Array.from(byPath.values()).sort((a, b) => a.urlPath.localeCompare(b.urlPath));
+  // /ai-info is discovered with the rest of the tree. Its lastmod is pinned to
+  // the December 2026 review date rather than left as a filesystem mtime.
+  const aiInfo = publishable.find((route) => route.urlPath === '/ai-info');
+  if (aiInfo) {
+    aiInfo.lastModified = new Date('2026-12-12T00:00:00.000Z');
+  } else {
+    publishable.push({
+      urlPath: '/ai-info',
+      lastModified: new Date('2026-12-12T00:00:00.000Z'),
+    });
+  }
   if (publishable.length < MIN_EXPECTED_STATIC_ROUTES) {
     throw new Error(
       `[sitemap] route discovery returned ${publishable.length} static routes via ${source}, ` +

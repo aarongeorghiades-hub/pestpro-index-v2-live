@@ -29,7 +29,7 @@ const webPageSchema = {
   description: DESCRIPTION,
   url: URL,
   datePublished: '2026-08-31',
-  dateModified: '2026-08-31',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   isPartOf: { '@type': 'WebSite', name: 'PestPro Index', url: 'https://pestproindex.com' },
@@ -230,7 +230,7 @@ export default function HouseMicePage() {
       topPicks={<UsTopPicks slug="house-mice" />}
       title="House Mice: Traps to Buy Tonight"
       subtitle="A 12-pack of wooden snap traps, glue boards for the baseboards, and quarter-inch mesh for the gaps."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="13 min"
       breadcrumbParent={{ label: 'US Pest Guides', href: '/us' }}
       tocItems={tocItems}
@@ -243,7 +243,12 @@ export default function HouseMicePage() {
       clusterNav={HOUSE_MICE_NAV}
       schemas={[webPageSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US homes in 2026, Victor’s 12-pack of metal-pedal wooden traps is the snap-trap pick for setting several at once, and Trapper’s case of 72 glue boards is for baseboards and corners.
+      </p>
+
+<p>
         Victor&rsquo;s 12-pack of metal-pedal wooden traps is sized for mice and suits setting several at once. Trapper&rsquo;s case of 72 glue boards lines baseboards and corners. For gaps along a foundation, the quarter-inch galvanized hardware cloth comes in a 36-inch by 50-foot roll.
       </p>
 

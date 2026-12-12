@@ -30,7 +30,7 @@ const articleSchema = {
   description:
     "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
   datePublished: "2026-03-31",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-12",
   author: {
     "@type": "Organization",
     name: "PestPro Index",
@@ -318,14 +318,43 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If a Trap Is Not the Answer" },
   { id: "using", title: "Using Them" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B0B21S966L": "The moths are in the kitchen cupboard. The Demi Diamond traps on this page are the food-moth set.",
+  "B0189FU8KO": "The moths are in clothes. The MothPrevention traps on this page are the clothes-moth set.",
+  "B07SS5DDWH": "You need six traps for several rooms. That is the Pest Expert set on this page.",
+  "B01NCZJ2P4": "You only need to check one wardrobe. Smaller clothes-moth packs are also on this page.",
+  "B0086OZO12": "You do not already have trap holders. These are refill pads.",
+  "B000LNFINU": "You need a pheromone trap to see whether moths are flying. These are cedarwood balls for boxes of stored knitwear.",
+};
+
+
+const faqs = [
+  { q: "What is the best clothes moth trap in the UK in 2026?", a: "On this page the MothPrevention Clothes Moth Traps (3-Pack) is the clothes-moth pick for a wardrobe or drawers, and the listing describes it as refillable and odour-free. The Zero In twin pack is the smaller poison-free option that hangs or stands. The Pest Expert set is six traps with a lure life of up to 12 weeks." },
+  { q: "What is the difference between a clothes moth trap and a pantry moth trap?", a: "This page matches the product to the moth and the room. MothPrevention, Zero In, Pest Expert and the Biocare refills are the clothes and carpet moth products. The Demi Diamond traps are the food-moth set for a kitchen cupboard." },
+  { q: "Will a pheromone moth trap kill the larvae in my clothes?", a: "No. The page says a pheromone lure imitates the female’s scent, so it draws males. Larvae are what eat clothes, and a trap does not touch them. The Biocare refill listing states monitoring use only." },
+  { q: "Can I refill a clothes moth trap instead of buying a new one?", a: "Yes, if the holders are fine and the pads are spent. The Biocare listing on this page is twenty clothes and carpet moth refill pads." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestMothTrapsPage() {
   return (
     <GuideLayout
       title="Best Moth Traps UK 2026: Clothes Moths and Pantry Moths"
       subtitle="Pheromone traps for wardrobes, drawers and kitchen cupboards, refill pads, and cedarwood balls for stored clothes, matched to the moth you have."
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="7 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -409,7 +438,12 @@ export default function BestMothTrapsPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the best clothes moth trap on this page is the MothPrevention Clothes Moth Traps (3-Pack) for a wardrobe or drawers, and the Demi Diamond Food Moth Pheromone Traps are for a kitchen cupboard.
+      </p>
+
+<p>
         Here are six moth products, matched to the moth you have and where it
         is. The MothPrevention three-pack is our pick for clothes moths in a
         wardrobe or drawers, and the Demi Diamond traps suit food moths in a
@@ -422,8 +456,9 @@ export default function BestMothTrapsPage() {
       {/* [16] Comparison table */}
       <h2 id="compared">Best Moth Traps Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -431,6 +466,8 @@ export default function BestMothTrapsPage() {
             <tr className="bg-[var(--color-paper-sunk)]">
               <th className="text-left p-2 border-b font-semibold">Product</th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
               <th className="text-left p-2 border-b font-semibold">
                 Target moth
               </th>
@@ -450,6 +487,8 @@ export default function BestMothTrapsPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -703,6 +742,18 @@ export default function BestMothTrapsPage() {
         </li>
       </ol>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Moths beyond a wardrobe?"

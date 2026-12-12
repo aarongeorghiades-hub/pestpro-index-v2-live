@@ -75,6 +75,7 @@ export default function UsLayout({ children }: { children: React.ReactNode }) {
 
           <div className="mt-8 flex flex-col gap-3 border-t border-white/15 pt-8 text-sm md:flex-row md:flex-wrap md:items-center md:justify-between">
             <ul className="m-0 flex list-none flex-wrap gap-x-6 gap-y-2 p-0">
+              <li><Link href="/ai-info" className={link}>AI Info</Link></li>
               <li><Link href="/privacy" className={link}>Privacy Notice</Link></li>
               <li><Link href="/cookies" className={link}>Cookie Policy</Link></li>
               <li><button type="button" data-cookie-preferences="" className={link}>Cookie preferences</button></li>

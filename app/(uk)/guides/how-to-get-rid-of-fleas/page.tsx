@@ -33,7 +33,7 @@ const articleSchema = {
   description:
     'Fleas in the carpet? A household spray that lists a growth regulator for the whole house, then a powder for the pet bed. Treatment order, pets, and when to call a firm.',
   datePublished: '2026-03-16',
-  dateModified: '2026-03-16',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -148,7 +148,7 @@ export default function HowToGetRidOfFleasPage() {
     <GuideLayout
       title="How to Get Rid of Fleas in the UK: Sprays and Powders to Buy (2026)"
       subtitle="A whole-house spray first, powder for the pet bed, then how to stop the next generation."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="12 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -196,6 +196,11 @@ export default function HowToGetRidOfFleasPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: How to Tell If You Have Fleas */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, Indorex Household Flea Spray 500ml is the whole-house spray, and Zero In Home Flea Powder 300g is the powder for a pet bed or a single rug.
+      </p>
+
       <h2 id="signs">How to Tell If You Have Fleas</h2>
 
       <p>

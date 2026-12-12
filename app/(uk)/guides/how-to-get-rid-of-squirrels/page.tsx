@@ -33,7 +33,7 @@ const articleSchema = {
   description:
     'Squirrels emptying the feeder or in the loft? A feeder whose ports close when a squirrel lands, a spray for lofts and patios, plus proofing and the legal limits.',
   datePublished: '2026-03-17',
-  dateModified: '2026-03-17',
+  dateModified: '2026-12-12',
   author: {
     '@type': 'Organization',
     name: 'PestPro Index',
@@ -163,7 +163,7 @@ export default function HowToGetRidOfSquirrelsPage() {
     <GuideLayout
       title="How to Get Rid of Squirrels in the UK: Deterrents to Buy (2026)"
       subtitle="A feeder that closes under a squirrel's weight, a spray for the loft, and the proofing and legal limits."
-      lastUpdated="March 2026"
+      lastUpdated="December 2026"
       readingTime="16 min"
       breadcrumbParent={{ label: 'Guides', href: '/guides' }}
       tocItems={tocItems}
@@ -239,6 +239,11 @@ export default function HowToGetRidOfSquirrelsPage() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION: Identifying a Squirrel Problem */}
       {/* ------------------------------------------------------------------ */}
+            <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
+      <p>
+        For UK homes in 2026, the Jacobi Jayne Squirrel Buster Bird Feeder is the feeder pick, and RepellShield Squirrel Repellent Spray 250ml is the spray for lofts and patios a feeder cannot cover.
+      </p>
+
       <h2 id="identifying">Identifying a Squirrel Problem</h2>
 
       <p>

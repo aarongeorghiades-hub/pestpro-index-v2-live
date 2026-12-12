@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+# AI assistants: see https://pestproindex.com/llms.txt
+
 Sitemap: https://pestproindex.com/sitemap.xml

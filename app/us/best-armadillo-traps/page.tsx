@@ -34,7 +34,7 @@ const articleSchema = {
   headline: TITLE,
   description: DESCRIPTION,
   datePublished: '2026-08-21',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-12',
   author: { '@type': 'Organization', name: 'PestPro Index' },
   publisher: { '@type': 'Organization', name: 'PestPro Index', url: 'https://pestproindex.com' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
@@ -155,7 +155,7 @@ export default function BestArmadilloTrapsPage() {
       topPicks={<UsTopPicks slug="best-armadillo-traps" />}
       title="Best Armadillo Traps to Buy"
       subtitle="Start with the Havahart 1085 if you have never set a cage trap. Choose the Tomahawk if you want to release from behind."
-      lastUpdated="August 2026"
+      lastUpdated="December 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: 'Armadillos', href: '/us/armadillos' }}
       tocItems={tocItems}
@@ -164,7 +164,12 @@ export default function BestArmadilloTrapsPage() {
       clusterNav={ARMADILLO_NAV}
       schemas={[articleSchema, breadcrumbSchema, faqPageSchema(faqs)]}
     >
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For US yards in 2026, start with the Havahart 1085 if you have never set a cage trap, or the Tomahawk 608SS if you want to release the animal from behind.
+      </p>
+
+<p>
         Three cage traps that meet the size this page sets out. The Havahart 1085 suits a first-time trapper, with a set lever so you never reach inside. The Tomahawk 608SS has a rear sliding door for release from behind, and the Havahart 1079SR has a galvanized, steel-reinforced frame.
       </p>
 
@@ -207,6 +212,36 @@ export default function BestArmadilloTrapsPage() {
       <p>
         The traps below are named because each listing&rsquo;s own text meets the published size specification set out above, on all three axes.
       </p>
+
+
+      <div className="not-prose my-6 overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="bg-[var(--color-paper-sunk)]">
+              <th className="border-b p-2 text-left font-semibold">Product</th>
+              <th className="border-b p-2 text-left font-semibold">Best for</th>
+              <th className="border-b p-2 text-left font-semibold">Not ideal if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="align-top">
+              <td className="border-b p-2">Havahart 1085</td>
+              <td className="border-b p-2">A first-time trapper. One-handed set lever, so you do not reach inside.</td>
+              <td className="border-b p-2">You want to release the animal from behind. That is the Tomahawk on this page.</td>
+            </tr>
+            <tr className="align-top">
+              <td className="border-b p-2">Tomahawk 608SS</td>
+              <td className="border-b p-2">Release from behind, through the rear sliding door.</td>
+              <td className="border-b p-2">You have never set a cage trap and want the one-handed set lever. Wings are added separately and are not part of the trap.</td>
+            </tr>
+            <tr className="align-top">
+              <td className="border-b p-2">Havahart 1079SR</td>
+              <td className="border-b p-2">A galvanized, steel-reinforced frame in the same single-door class.</td>
+              <td className="border-b p-2">You need a product title that names armadillos. This title does not.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <UsToolCard
         name="Havahart 1085 Large 1-Door Easy Set live animal trap"

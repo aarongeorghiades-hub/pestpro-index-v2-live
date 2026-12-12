@@ -41,7 +41,7 @@ const articleSchema = {
   description:
     "A six-pack of snap traps to start with, a heavy-duty pair, a budget six-pack and live-catch cages. Direct Amazon UK links. The price is on Amazon.",
   datePublished: "2026-03-14",
-  dateModified: "2026-09-07",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   publisher: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://pestproindex.com/best/mouse-traps" },
@@ -226,14 +226,42 @@ const tocItems = [
   { id: "what-decides", title: "What Decides the Choice" },
   { id: "alternatives", title: "If Trapping Is Not the Answer" },
   { id: "using", title: "Setting and Placing Them" },
+  { id: "faq", title: "Frequently Asked Questions" },
 ];
+
+
+const NOT_IDEAL: Record<string, string> = {
+  "B01NB0QNPI": "You want live catch. Two other traps on this page are listed as live-catch.",
+  "B0DQTB7P2P": "You need a six-pack, or a listing that states a target species. This one is a 2-pack and the page notes it has no target-species row.",
+  "B00HDVUTZA": "You need a listing that names rats as well as mice. Mouse is the only listed target species.",
+  "B07L8JNPF2": "You want a snap trap. This listing is live catch and release.",
+  "B09PKWXRGK": "You want a snap trap. This listing is a wooden live-catch cage.",
+};
+
+
+const faqs = [
+  { q: "What are the best mouse traps for a UK home in 2026?", a: "On this page the ROSHIELD 6-Pack Mouse Trap is the overall pick when you want several snap traps down at once, and the Trisiki 2-Pack Reusable Snap Trap is the heavy-duty pair with a detachable bait cup. The AKCHY and UNIQU packs are the live-catch options." },
+  { q: "Are break-back mouse traps legal in the UK?", a: "This page quotes Defra: break-back traps commonly used against rats and mice are exempt from the requirement to be approved under the Spring Traps Approval Order. The three snap traps here are break-back traps. The page also says that what the law requires after a live-catch is not stated by any source read for the page." },
+  { q: "Should I buy a snap trap or a humane mouse trap?", a: "Three of the five listings are snap traps and two are live-catch. The AKCHY pair is ABS plastic and the maker says no poison and no glue. The UNIQU pair is wooden cages with wire mesh, listed for indoor and outdoor use." },
+  { q: "Why do I keep catching mice after I set traps?", a: "The page treats that as an open gap, not a fault in the trap. It quotes Oxford City Council: even gaps as small as 6mm, like those around pipes, can allow entry." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function BestMouseTrapsPage() {
   return (
     <GuideLayout
       title="Best Mouse Traps UK 2026: Snap Traps to Order Tonight"
       subtitle="Snap traps and humane live-catch traps for mice, from a six-pack that fits bait stations to wooden cages for indoors or out."
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       readingTime="7 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
       tocItems={tocItems}
@@ -270,7 +298,12 @@ export default function BestMouseTrapsPage() {
         </p>
       </div>
 
+      <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
+        For UK homes in 2026, the best mouse traps are the ROSHIELD 6-Pack Mouse Trap for several traps down at once and the Trisiki 2-Pack Reusable Snap Trap for a reusable pair with a detachable bait cup.
+      </p>
+
+<p>
         Here are five mouse traps: three snap traps and two humane live-catch
         traps. The ROSHIELD six-pack is our overall pick if you want several
         traps down at once, and the Trisiki is a 2-pack of reusable snap traps
@@ -281,8 +314,9 @@ export default function BestMouseTrapsPage() {
       {/* [16] Comparison table */}
       <h2 id="compared">The Five Traps Compared</h2>
       <p>
-        Every column below is what the Amazon listing itself states. Where a
+        The product and listing columns are what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
+        Best for is the job this page already gives that product. Not ideal if is a contrast already drawn on this page.
       </p>
       <div className="not-prose overflow-x-auto my-6">
         <table className="w-full text-sm border-collapse">
@@ -293,6 +327,8 @@ export default function BestMouseTrapsPage() {
                 Type and count, as listed
               </th>
               <th className="text-left p-2 border-b font-semibold">Award</th>
+              <th className="text-left p-2 border-b font-semibold">Best for</th>
+              <th className="text-left p-2 border-b font-semibold">Not ideal if</th>
             </tr>
           </thead>
           <tbody>
@@ -303,6 +339,8 @@ export default function BestMouseTrapsPage() {
                     {c}
                   </td>
                 ))}
+                <td className="p-2 border-b">{p.pick}</td>
+                <td className="p-2 border-b">{NOT_IDEAL[p.asin]}</td>
               </tr>
             ))}
           </tbody>
@@ -549,6 +587,18 @@ export default function BestMouseTrapsPage() {
         </Callout>
       </div>
 
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {faqs.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
 
       <FindProviderCTA
         heading="Still catching mice every week?"
