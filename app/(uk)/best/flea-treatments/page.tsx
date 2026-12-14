@@ -24,12 +24,12 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Best Flea Treatments UK 2026: Spray the House First",
     description:
-      "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
+      "A household spray that lists a growth regulator for a whole house, then powders for carpets and a larger room. Direct Amazon UK links. Follow the label.",
     alternates: { canonical: "https://pestproindex.com/best/flea-treatments" },
     openGraph: {
       title: "Best Flea Treatments UK 2026: Spray the House First",
       description:
-        "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
+        "A household spray that lists a growth regulator for a whole house, then powders for carpets and a larger room. Direct Amazon UK links. Follow the label.",
       url: "https://pestproindex.com/best/flea-treatments",
       type: "article",
       siteName: "PestPro Index",
@@ -42,7 +42,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "Best Flea Treatments UK 2026: Spray the House First",
   description:
-    "A household spray that lists a growth regulator for a whole house, then powders for a pet bed or a larger room. Direct Amazon UK links. Follow the label.",
+    "A household spray that lists a growth regulator for a whole house, then powders for carpets and a larger room. Direct Amazon UK links. Follow the label.",
   datePublished: "2026-03-16",
   dateModified: "2026-09-07",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -121,47 +121,47 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-powder",
-    asin: "B00KHV77Y4",
+    asin: "B0CKWKR6XQ",
     rank: 2,
-    cardName: "Zero In Home Flea Powder 300g",
+    cardName: "Ready Steady Defend Household Flea Killer Powder 300g",
     cardLabel: "Best Powder",
     features: [
-      "Contains permethrin, per the listing",
-      "Puffer pack, listed as treating up to 10 sq m",
-      "Listed for carpets, pet bedding, rugs and soft furnishings",
-      "Shake on, then vacuum off — the listing's directions",
-      "Listed as killing cat and dog fleas and their larvae",
+      "Permethrin listed at 0.5% w/w",
+      "Listed for carpets and upholstery",
+      "Directions: shake, spread evenly, leave a minimum of 2 hours, then vacuum",
+      "Pack size listed as 300g",
+      "The maker says one application is formulated to provide weeks of protection",
     ],
-    tableCells: ["Zero In Home Flea Powder 300g", "Powder; permethrin; up to 10 sq m, as listed", "Best Powder"],
+    tableCells: ["Ready Steady Defend Flea Powder 300g", "Powder; permethrin 0.5% w/w, as listed", "Best Powder"],
     h2Label: "Best Powder",
-    h2Name: "Zero In Home Flea Powder 300g",
+    h2Name: "Ready Steady Defend Household Flea Killer Powder 300g",
     tocLabel: "Best Powder",
-    tocName: "Zero In Home Flea Powder",
-    pick: "For a pet bed or a single rug: a permethrin puffer powder listed for up to 10 sq m.",
-    blurb: "A good fit if you want to treat a smaller patch, such as the pet's bed or one rug. The 300g puffer pack contains permethrin and is listed for up to 10 sq m of carpet, pet bedding, rugs and soft furnishings; you shake it on and vacuum it off. The listing says it kills cat and dog fleas and their larvae.",
-    pros: ["Puffer pack that shakes straight onto fabric", "Permethrin, per the listing", "Listed for carpets, pet bedding, rugs and soft furnishings", "Listed as killing cat and dog fleas and their larvae"],
+    tocName: "Ready Steady Defend Flea Powder",
+    pick: "For carpets and upholstery: a 300g permethrin powder you leave for two hours, then vacuum.",
+    blurb: "For carpets and upholstery. The 300g pack lists permethrin at 0.5% w/w. You shake it, spread it evenly, leave it at least two hours, then vacuum. The maker says one application is formulated to provide weeks of protection. The listing does not state a square-metre coverage.",
+    pros: ["Permethrin 0.5% w/w, as listed", "300g pack", "Listed for carpets and upholstery", "Leave at least 2 hours, then vacuum"],
   },
   {
     anchorId: "best-pet-brand",
-    asin: "B001TQRC0K",
+    asin: "B0GYFJYRJ3",
     rank: 3,
     cardName: "Beaphar Household Flea Powder 300g",
     cardLabel: "Best Pet Brand",
     features: [
-      "Listed as covering up to 30 m² when treating an active infestation",
-      "Sprinkle, wait a minimum of 30 minutes, then vacuum — the listing's directions",
-      "Listed as killing adult fleas and flea larvae",
-      "No active substance is named on the listing",
-      "Listing safety warning: not for use on animals, clothing or human bedding",
+      "Active ingredients row lists permethrin; item weight 300g",
+      "Apply 10g per square metre; one tube listed for up to 30 m²",
+      "Directions: apply, wait at least 30 minutes, then vacuum",
+      "Listed for carpet, rugs and soft furnishings, including where pets are present",
+      "The maker says use no more than once every 6 months",
     ],
-    tableCells: ["Beaphar Household Flea Powder 300g", "Powder; active not stated; up to 30 m², as listed", "Best Pet Brand"],
+    tableCells: ["Beaphar Household Flea Powder 300g", "Powder; permethrin; up to 30 m², as listed", "Best Pet Brand"],
     h2Label: "Best Pet Brand",
     h2Name: "Beaphar Household Flea Powder 300g",
     tocLabel: "Best Pet Brand",
     tocName: "Beaphar Household Flea Powder",
-    pick: "For fleas across a room or more: a 300g powder listed for up to 30 m².",
-    blurb: "Pick this when fleas have spread across a room or more: the 300g pack is listed as covering up to 30 m² in an active infestation. You sprinkle it, leave it at least 30 minutes, then vacuum. The listing names no active substance and says it is not for use on animals, clothing or human bedding.",
-    pros: ["Listed for up to 30 m² in an active infestation", "Listed as killing adult fleas and flea larvae", "Sprinkle, wait at least 30 minutes, then vacuum", "Safety warning set out on the listing"],
+    pick: "For fleas across a room or more: a 300g permethrin powder listed for up to 30 m².",
+    blurb: "Pick this when fleas have spread across a room or more. The 300g pack names permethrin, and the listing says to apply 10g per square metre, enough for up to 30 m². You wait at least 30 minutes, then vacuum. The maker says use it no more than once every 6 months. It is listed for carpets, rugs and soft furnishings.",
+    pros: ["Permethrin named on the listing", "10g per square metre, up to 30 m², as listed", "Wait at least 30 minutes, then vacuum", "No more than once every 6 months, per the maker"],
   },
   // S68 R5 — the fogger the title promises. Banked body (S45-C), fetched 2026-09-01;
   // neutral factual label; the listing's "cleaner, safer alternative" is the maker's
@@ -259,7 +259,7 @@ export default function BestFleaTreatmentsPage() {
         Here are four flea products for carpets, bedding and soft furnishings
         around the house. Indorex Household Flea Spray is our overall pick: it
         carries a growth regulator, and one can is listed for a 3-4 bedroom
-        house. Zero In powder suits a pet bed or a single rug, and Beaphar
+        house. Ready Steady Defend powder is a 300g permethrin powder for carpets and upholstery, and Beaphar
         powder is listed for up to 30 m². For one room in one go, there is the
         Zero In fogger.
       </p>
@@ -474,21 +474,21 @@ export default function BestFleaTreatmentsPage() {
       <h3>1. Whether the listing names a growth regulator</h3>
       <p>
         UC IPM names methoprene and pyriproxyfen as the IGRs aimed at eggs and
-        immatures. The Indorex listing states pyriproxyfen. The Zero In listing
-        states permethrin only. The Beaphar listing states no active substance
-        at all. The Zero In fogger lists pyrethrins. That is the one difference you can read before buying.
+        immatures. The Indorex listing states pyriproxyfen. The Ready Steady Defend listing
+        states permethrin at 0.5% w/w. The Beaphar listing names permethrin as the active ingredient.
+        The Zero In fogger lists pyrethrins. That is the one difference you can read before buying.
       </p>
       <h3>2. What the listing says it covers</h3>
       <p>
         Indorex is listed as treating approximately a 3-4 bedroom house per
-        can. Zero In is listed as treating up to 10 sq m. Beaphar is listed as
-        covering up to 30 m². The Zero In fogger is listed for a room of up to
+        can. Ready Steady Defend is a 300g powder and does not state a square-metre coverage. Beaphar is listed as
+        10g per square metre, up to 30 m². The Zero In fogger is listed for a room of up to
         40 m³. The comparison table carries each figure as
         stated.
       </p>
       <h3>3. What happens after it goes down</h3>
       <p>
-        Both powders are vacuumed off &mdash; Beaphar after a minimum of 30
+        Both powders are vacuumed off. Ready Steady Defend says leave it at least 2 hours first. Beaphar says wait at least 30
         minutes, per its listing. UC IPM&rsquo;s instruction after any
         treatment is the same regardless of product:{" "}
         <em>
@@ -542,7 +542,7 @@ export default function BestFleaTreatmentsPage() {
           <strong>Follow the listing&rsquo;s directions for the room.</strong>{" "}
           Indorex&rsquo;s say remove pets, birds and fish aquaria and ventilate
           afterwards; Beaphar&rsquo;s say wait at least 30 minutes before
-          vacuuming.
+          vacuuming, and Ready Steady Defend&rsquo;s say leave the powder at least 2 hours.
         </li>
         <li>
           <strong>Keep vacuuming for two weeks.</strong> UC IPM&rsquo;s figure

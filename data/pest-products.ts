@@ -78,10 +78,10 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
       features: ['Titled as a 2-pack with four attractant sachets', 'The maker says it uses lure alone and no poisons'],
     },
     {
-      name: 'Zero In Wasp Killer 300ml',
-      asin: 'B0082M8TU6',
+      name: 'Nippon Wasp Nest Destroyer Foam 300ml',
+      asin: 'B0086F8IVY',
       bestFor: 'Best Quick-Kill Spray',
-      features: ['Expanding foam reaches deep into nests', 'Fast-acting contact killer'],
+      features: ['Permethrin and tetramethrin, per the listing', 'The maker says it treats a nest from up to 3 metres'],
     },
   ],
   'bed-bugs': [
@@ -114,10 +114,10 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
       features: ['UK\'s #1 ant bait station — trusted for decades', 'Eliminates entire colonies including the queen'],
     },
     {
-      name: 'NOPE! Ant Killer Bait Station 6-Pack',
-      asin: 'B08YFJWGX2',
+      name: 'Rentokil Ant Killer Gel (Twin Pack)',
+      asin: 'B003YFSMHG',
       bestFor: 'Best Multi-Pack',
- features: ['Six bait stations for whole-house coverage'],
+      features: ['Two gel stations', 'The maker says they contain honey and an insecticide, and names no active'],
     },
     {
       name: 'Nippon Ant Killer Powder 500g',
@@ -134,16 +134,16 @@ export const topProductsByPest: Record<string, PestProduct[]> = {
       features: ['12-month household flea protection', 'Contains IGR to break the flea life cycle'],
     },
     {
-      name: 'Zero In Home Flea Powder 300g',
-      asin: 'B00KHV77Y4',
+      name: 'Ready Steady Defend Household Flea Powder 300g',
+      asin: 'B0CKWKR6XQ',
       bestFor: 'Best Powder',
-      features: ['Flea powder for carpets and bedding', 'Treats carpets, rugs, and pet bedding'],
+      features: ['Permethrin 0.5% w/w, as listed', 'For carpets and upholstery; leave at least 2 hours, then vacuum'],
     },
     {
       name: 'Beaphar Household Flea Powder 300g',
-      asin: 'B001TQRC0K',
+      asin: 'B0GYFJYRJ3',
       bestFor: 'Best Pet Brand',
-      features: ['From trusted pet care brand Beaphar', 'Kills fleas and larvae in carpets and bedding'],
+      features: ['Permethrin named on the listing', '10g per square metre, up to 30 m², as listed'],
     },
   ],
   'foxes': [

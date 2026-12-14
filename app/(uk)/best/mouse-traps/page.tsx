@@ -161,45 +161,45 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-humane",
-    asin: "B07L8JNPF2",
+    asin: "B0CP847PTB",
     rank: 4,
-    cardName: "AKCHY Humane Mouse Trap 2-Pack",
+    cardName: "ROSHIELD Humane Mouse Trap 2-Pack",
     cardLabel: "Best Humane",
     features: [
-      "Listed as live catch and release; number of pieces 2",
-      "Target species listed as Mouse, Rat; material ABS plastic",
-      "The maker says no poison and no glue",
-      "Product dimensions listed as 17 x 6.1 x 6.6 cm",
+      "Unit count listed as 2; target species listed as mouse",
+      "The maker says the traps catch mice alive, with air holes and a bait door plus a spring-mounted door",
+      "Listed for indoor and outdoor use, and as reusable",
+      "Dimensions listed as 19 x 7 x 7.7 cm",
     ],
-    tableCells: ["AKCHY Humane 2-Pack", "Live-catch trap; 2, as listed", "Best Humane"],
+    tableCells: ["ROSHIELD Humane 2-Pack", "Live-catch trap; 2, as listed", "Best Humane"],
     h2Label: "Best Humane",
-    h2Name: "AKCHY Humane Mouse Trap 2-Pack",
+    h2Name: "ROSHIELD Humane Mouse Trap 2-Pack",
     tocLabel: "Best Humane",
-    tocName: "AKCHY Humane 2-Pack",
-    pick: "For catch and release: two live-catch traps with no poison and no glue, per the maker.",
-    blurb: "Our humane pick, for when you want to release the mouse. You get two live-catch traps in ABS plastic, listed for mice and rats, and the maker says they use no poison and no glue.",
-    pros: ["Two live-catch traps", "No poison and no glue, per the maker", "Listed for mice and rats", "ABS plastic"],
+    tocName: "ROSHIELD Humane 2-Pack",
+    pick: "For catch and release: two live-catch traps the maker says catch mice alive.",
+    blurb: "Our humane pick, for when you want to release the mouse. You get two traps, listed for mice, and the maker describes air holes, a bait door and a spring-mounted door. The listing says they are for indoor and outdoor use and can be used again.",
+    pros: ["Two live-catch traps", "Maker says they catch mice alive", "Listed for indoor and outdoor use", "Dimensions listed as 19 x 7 x 7.7 cm"],
   },
   {
     anchorId: "best-easy-clean",
-    asin: "B09PKWXRGK",
+    asin: "B00C9UZQNK",
     rank: 5,
-    cardName: "UNIQU 2-Pack Humane Mouse Trap",
+    cardName: "SWISSINNO Catch Alive Mouse Cage",
     cardLabel: "Best Reusable Humane",
     features: [
-      "Listed as live catch and release; number of pieces 2",
-      "Material listed as wood, with a wire-mesh cage per the maker",
-      "Listed for indoor and outdoor use; 210g",
-      "Target species listed as Mouse, Rat",
+      "Unit count listed as 1; item type listed as Mouse Cage Trap Classic",
+      "Material listed as wood; the title says the cage is wood and metal",
+      "The maker says it is a live-catch trap for indoor or outdoor use, and that it is reusable",
+      "Included components listed as 1 item",
     ],
-    tableCells: ["UNIQU 2-Pack", "Live-catch cage; 2, as listed", "Best Reusable Humane"],
+    tableCells: ["SWISSINNO Catch Alive", "Live-catch cage; 1, as listed", "Best Reusable Humane"],
     h2Label: "Best Reusable Humane",
-    h2Name: "UNIQU 2-Pack Humane Mouse Trap",
+    h2Name: "SWISSINNO Catch Alive Mouse Cage",
     tocLabel: "Best Reusable Humane",
-    tocName: "UNIQU 2-Pack",
-    pick: "For catch and release indoors or out: two wooden live-catch cages with wire mesh.",
-    blurb: "A humane cage trap for indoor or outdoor use, as the listing states. Each of the two traps has a wooden base and a wire-mesh body, per the maker, and Mouse and Rat are both listed as target species.",
-    pros: ["Two live-catch cages", "Wood with a wire-mesh cage, per the maker", "Listed for indoor and outdoor use", "Light at 210g as listed"],
+    tocName: "SWISSINNO Catch Alive",
+    pick: "For catch and release indoors or out: one wooden live-catch cage.",
+    blurb: "A humane cage for indoor or outdoor use, as the maker states. The pack is one trap, the material row reads wood, and the title describes it as wood and metal. The maker says it can be used again.",
+    pros: ["One live-catch cage", "Material listed as wood", "Title describes wood and metal", "Listed for indoor and outdoor use"],
   },
 ];
 
@@ -234,15 +234,15 @@ const NOT_IDEAL: Record<string, string> = {
   "B01NB0QNPI": "You want live catch. Two other traps on this page are listed as live-catch.",
   "B0DQTB7P2P": "You need a six-pack, or a listing that states a target species. This one is a 2-pack and the page notes it has no target-species row.",
   "B00HDVUTZA": "You need a listing that names rats as well as mice. Mouse is the only listed target species.",
-  "B07L8JNPF2": "You want a snap trap. This listing is live catch and release.",
-  "B09PKWXRGK": "You want a snap trap. This listing is a wooden live-catch cage.",
+  "B0CP847PTB": "You want a snap trap. This listing is live catch and release.",
+  "B00C9UZQNK": "You want a snap trap, or more than one trap in the pack. This listing is one wooden live-catch cage.",
 };
 
 
 const faqs = [
-  { q: "What are the best mouse traps for a UK home in 2026?", a: "On this page the ROSHIELD 6-Pack Mouse Trap is the overall pick when you want several snap traps down at once, and the Trisiki 2-Pack Reusable Snap Trap is the heavy-duty pair with a detachable bait cup. The AKCHY and UNIQU packs are the live-catch options." },
+  { q: "What are the best mouse traps for a UK home in 2026?", a: "On this page the ROSHIELD 6-Pack Mouse Trap is the overall pick when you want several snap traps down at once, and the Trisiki 2-Pack Reusable Snap Trap is the heavy-duty pair with a detachable bait cup. The ROSHIELD humane pair and the SWISSINNO cage are the live-catch options." },
   { q: "Are break-back mouse traps legal in the UK?", a: "This page quotes Defra: break-back traps commonly used against rats and mice are exempt from the requirement to be approved under the Spring Traps Approval Order. The three snap traps here are break-back traps. The page also says that what the law requires after a live-catch is not stated by any source read for the page." },
-  { q: "Should I buy a snap trap or a humane mouse trap?", a: "Three of the five listings are snap traps and two are live-catch. The AKCHY pair is ABS plastic and the maker says no poison and no glue. The UNIQU pair is wooden cages with wire mesh, listed for indoor and outdoor use." },
+  { q: "Should I buy a snap trap or a humane mouse trap?", a: "Three of the five listings are snap traps and two are live-catch. The ROSHIELD humane pack is two traps the maker says catch mice alive. The SWISSINNO is one wooden cage, listed for indoor and outdoor use." },
   { q: "Why do I keep catching mice after I set traps?", a: "The page treats that as an open gap, not a fault in the trap. It quotes Oxford City Council: even gaps as small as 6mm, like those around pipes, can allow entry." },
 ];
 
@@ -307,8 +307,8 @@ export default function BestMouseTrapsPage() {
         Here are five mouse traps: three snap traps and two humane live-catch
         traps. The ROSHIELD six-pack is our overall pick if you want several
         traps down at once, and the Trisiki is a 2-pack of reusable snap traps
-        with a detachable bait cup. For catch and release, the AKCHY pair is ABS plastic and
-        the UNIQU pair is wooden cages.
+        with a detachable bait cup. For catch and release, the ROSHIELD humane pack is two traps and
+        the SWISSINNO is one wooden cage.
       </p>
 
       {/* [16] Comparison table */}
@@ -514,14 +514,14 @@ export default function BestMouseTrapsPage() {
       </p>
       <h3>2. How many in the pack</h3>
       <p>
-        Six, two, six, two and two, in that order down the page. The Trisiki
-        title is a 2-pack of reusable snap traps.
+        Six, two, six, two and one, in that order down the page. The Trisiki
+        title is a 2-pack of reusable snap traps. The SWISSINNO listing is one cage.
       </p>
       <h3>3. What the listing says it is made of</h3>
       <p>
         ABS and steel, per the maker, for the Trisiki, whose material row reads
-        Plastic; ABS plastic for the AKCHY, plastic for the ASPECTEK, wood
-        with a wire cage for the UNIQU. Roshield&rsquo;s listing states a
+        Plastic; plastic for the ASPECTEK; the ROSHIELD humane pack does not
+        state a material; wood for the SWISSINNO. The ROSHIELD snap listing states a
         welded kill bar and a high-strength spring rather than a material.
       </p>
 

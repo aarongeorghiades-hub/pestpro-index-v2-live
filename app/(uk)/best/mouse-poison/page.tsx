@@ -240,32 +240,31 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-bulk",
-    asin: "B077MBL7MS",
+    asin: "B07JHCVC98",
     rank: 4,
-    cardName: "The Big Cheese All-Weather Rodent Block 30x10g",
+    cardName: "Roshield Brodifacoum Wax Blocks 300g",
     cardLabel: "Best Bulk",
     features: [
-      "No active substance stated anywhere on the listing",
-      "30 x 10g blocks, listed as wax block, blue",
-      "Listed as infused with a bitter taste to deter accidental ingestion",
-      "Listed as moisture-resistant, for indoor and outdoor use",
-      "Target species listed as Rodents",
+      "Brodifacoum 0.0025%; HSE registration UK-2016-0997-0006 stated on the listing",
+      "300g, 15 x 20g blocks, for rats and mice in and around buildings",
+      "The maker says amateur-approved rodenticide must go in a tamper-resistant bait station",
+      "The maker says not to use brodifacoum first unless resistance is known or other baits have had little effect",
     ],
     tableCells: [
-      "The Big Cheese All-Weather 30x10g",
+      "Roshield Brodifacoum 300g",
       "Best Bulk",
-      "not stated",
-      "30 x 10g blocks",
+      "Brodifacoum 0.0025% w/w",
+      "15 x 20g blocks",
       "Wax block",
-      "Rodents",
+      "Rats and mice",
     ],
     h2Label: "Best Bulk",
-    h2Name: "The Big Cheese All-Weather Rodent Block 30x10g",
+    h2Name: "Roshield Brodifacoum Wax Blocks 300g",
     tocLabel: "Best Bulk",
-    tocName: "The Big Cheese All-Weather 30x10g",
-    pick: "For a bigger property or several stations: thirty moisture-resistant blue wax blocks.",
-    blurb: "Enough to stock several stations across a larger property: thirty 10g blue wax blocks, listed as moisture-resistant for indoor and outdoor use. The listing says they are infused with a bitter taste to deter accidental ingestion. It states no active substance, so check the pack before you use it.",
-    pros: ["30 x 10g wax blocks", "Bitter taste to deter accidental ingestion, as listed", "Listed as moisture-resistant, indoor and outdoor"],
+    tocName: "Roshield Brodifacoum 300g",
+    pick: "For several stations: 300g of brodifacoum blocks, the substance both sources above name for house mice.",
+    blurb: "For stocking more than one station. You get fifteen 20g blocks, 300g in all, of brodifacoum at 0.0025%, with HSE registration UK-2016-0997-0006 on the listing. That is one of the substances Defra and RRAG name for house mice. The maker says it must go in a tamper-resistant station, and not to use brodifacoum first unless resistance is known or other baits have had little effect.",
+    pros: ["Brodifacoum 0.0025%, as listed", "HSE number on the listing", "15 x 20g blocks, 300g", "Tamper-resistant station required, per the maker"],
   },
   {
     anchorId: "best-professional",
@@ -730,9 +729,9 @@ export default function BestMousePoisonPage() {
       </p>
       <p>
         Read against the five products below, that is uncomfortable and we are
-        not going to soften it. Two state brodifacoum. One states bromadiolone,
-        the substance RRAG advises against for this species. Two state nothing at
-        all, so you cannot tell from the listing whether you are buying a
+        not going to soften it. Three state brodifacoum. One states bromadiolone,
+        the substance RRAG advises against for this species. One states nothing at
+        all, so you cannot tell from that listing whether you are buying a
         substance the guidance names or one it warns off.
       </p>
 
@@ -805,14 +804,11 @@ export default function BestMousePoisonPage() {
         not repeated here.
       </p>
       <p>
-        This page previously told you the Big Cheese blocks were difenacoum.
-        That was not on either listing and we should not have said it —
-        and if it is difenacoum, it is one of the two substances the guidance
-        above advises against for house mice. One inconsistency on the 30-block
-        listing is worth flagging because it is on the listing itself —
-        the title, the detail table and the pack description all say thirty
-        blocks, while one feature bullet says the pack contains fifteen. We have
-        taken the figure the detail table gives.
+        The bulk pack is Roshield brodifacoum at 0.0025%, fifteen 20g blocks,
+        with HSE registration UK-2016-0997-0006 on the listing. That is one of
+        the substances the sources above name for house mice. The maker says
+        not to use it first unless resistance is known or other baits have had
+        little effect, and to put it in a tamper-resistant station.
       </p>
 
       {/* [14] Alternatives */}

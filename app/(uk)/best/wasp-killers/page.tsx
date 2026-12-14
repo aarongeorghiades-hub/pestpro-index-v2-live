@@ -138,25 +138,24 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-spray",
-    asin: "B0082M8TU6",
+    asin: "B0086F8IVY",
     rank: 3,
-    cardName: "Zero In Wasp Killer 300ml",
+    cardName: "Nippon Wasp Nest Destroyer Foam 300ml",
     cardLabel: "Best Quick-Kill Spray",
     features: [
-      "Fetched title: Zero In Wasp Nest Killer — foam spray for indoor and outdoor nest removal",
       "Contains permethrin and tetramethrin, per the listing",
-      "Listed as reaching a nest from up to 2 metres away",
-      "Listed as 2-3 treatments per 300ml can",
-      "Listing directions: apply late evening or early morning when wasps are less active",
+      "The maker says it treats a nest from up to 3 metres",
+      "The title is 300ml; listed for indoor and outdoor use",
+      "The maker says use early morning or late evening, an eight-second burst, or twelve seconds for a larger nest",
     ],
-    tableCells: ["Zero In Wasp Nest Killer 300ml", "Nest foam; permethrin + tetramethrin; 2-3 treatments per can, as listed", "Best Quick-Kill Spray"],
+    tableCells: ["Nippon Wasp Nest Destroyer 300ml", "Nest foam; permethrin + tetramethrin; up to 3m, as listed", "Best Quick-Kill Spray"],
     h2Label: "Best Quick-Kill Spray",
-    h2Name: "Zero In Wasp Killer 300ml",
+    h2Name: "Nippon Wasp Nest Destroyer Foam 300ml",
     tocLabel: "Best Spray",
-    tocName: "Zero In Killer",
-    pick: "To keep your distance: a foam listed as reaching a nest from up to 2 metres.",
-    blurb: "Choose this if you want to keep some distance from the nest. The listing states a reach of up to 2 metres and 2-3 treatments per 300ml can, with permethrin and tetramethrin named, for nests indoors and out. Apply it in the late evening or early morning when wasps are less active, as the listing directs.",
-    pros: ["Reach up to 2 metres, as listed", "2-3 treatments per 300ml can", "Permethrin and tetramethrin, per the listing", "Listed for indoor and outdoor nests"],
+    tocName: "Nippon Foam",
+    pick: "To keep your distance: a 300ml foam the maker says reaches 3 metres.",
+    blurb: "Choose this if you want to keep some distance from the nest. The maker says it treats a nest from up to 3 metres, and the title is 300ml, with permethrin and tetramethrin named, for nests indoors and out. The maker says early morning or late evening, an eight-second burst, or twelve seconds for a larger nest.",
+    pros: ["Up to 3 metres, per the maker", "300ml, from the title", "Permethrin and tetramethrin, per the listing", "Listed for indoor and outdoor use"],
   },
   // S68 R5 — the powder the title promises. Banked body (S45-C), fetched 2026-09-01;
   // neutral factual label.
@@ -252,7 +251,7 @@ export default function BestWaspKillersPage() {
 
       <p>
         Four wasp products, each matched to a job. Rentokil&rsquo;s foam suits a
-        nest you can reach, and the Zero In foam is listed as reaching up to 2
+        nest you can reach, and the Nippon foam is described by the maker as reaching up to 3
         metres if you want to keep your distance. If there is no nest and the
         wasps are around the garden, the Pest-X Pro trap uses lure alone, and for a
         nest you cannot get at there is Rentokil&rsquo;s powder.
@@ -408,16 +407,16 @@ export default function BestWaspKillersPage() {
           &ldquo;Following the label instructions carefully should be enough to
           allow the product to be used safely and effectively.&rdquo;
         </em>{" "}
-        The Zero In foam listing carries a direction of its own &mdash; apply
-        late evening or early morning &mdash; which is repeated on its card as
+        The Nippon foam listing carries a direction of its own &mdash; apply
+        early morning or late evening &mdash; which is repeated on its card as
         the maker&rsquo;s.
       </p>
 
       {/* [2] Where it does not help */}
       <h2 id="limits">Where a Foam Does Not Help</h2>
       <p>
-        <strong>A nest you cannot reach.</strong> The Zero In foam is listed as
-        reaching from up to 2 metres. A nest in a wall cavity, a roof void or
+        <strong>A nest you cannot reach.</strong> The Nippon foam&rsquo;s maker says it
+        reaches from up to 3 metres. A nest in a wall cavity, a roof void or
         under a soil bank &mdash; three of the council&rsquo;s six locations
         &mdash; may be beyond it. The council&rsquo;s line:{" "}
         <em>&ldquo;However, larger nests may require professional treatment.&rdquo;</em>
@@ -441,13 +440,13 @@ export default function BestWaspKillersPage() {
       </p>
       <h3>2. Reach and how many goes, as listed</h3>
       <p>
-        Zero In foam: up to 2 metres, 2-3 treatments per can. Rentokil foam:
+        Nippon foam: up to 3 metres, per the maker. Rentokil foam:
         neither figure is stated on its listing. The table carries both as
         stated.
       </p>
       <h3>3. Which active the listing names</h3>
       <p>
-        Rentokil: d-phenothrin and tetramethrin. Zero In foam: permethrin and
+        Rentokil foam: d-phenothrin and tetramethrin. Nippon foam: permethrin and
         tetramethrin. The trap: none, by design.
       </p>
 
@@ -480,12 +479,12 @@ export default function BestWaspKillersPage() {
           people and being disturbed, or not.
         </li>
         <li>
-          <strong>Check you can reach it from the listed distance.</strong> Two
-          metres for the Zero In foam; not stated for the Rentokil.
+          <strong>Check you can reach it from the listed distance.</strong> Three
+          metres for the Nippon foam, per the maker; not stated for the Rentokil.
         </li>
         <li>
-          <strong>Follow the listing&rsquo;s timing.</strong> Zero In directs
-          late evening or early morning.
+          <strong>Follow the listing&rsquo;s timing.</strong> Nippon directs
+          early morning or late evening.
         </li>
         <li>
           <strong>Empty the trap the way its listing says.</strong> The maker says

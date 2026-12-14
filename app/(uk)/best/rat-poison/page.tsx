@@ -109,25 +109,25 @@ type ProductRecord = {
 const products: ProductRecord[] = [
   {
     anchorId: "best-overall",
-    asin: "B0DL2SLHTM",
+    asin: "B07JHCVC98",
     rank: 1,
     cardName: "Roshield Brodifacoum Wax Blocks",
     cardLabel: "Best Overall",
     features: [
       "Active ingredient listed as brodifacoum, 0.0025%; HSE registration UK-2016-0997-0006 stated on the listing",
-      "Listed as 300g, 15 x 20g blocks, ready to use in tamper-resistant bait stations, for rats and mice in and around buildings",
+      "Listed as 300g, 15 x 20g blocks, for use in tamper-resistant bait stations, in and around buildings",
       "The maker says not to use brodifacoum as a first step unless in an area of known resistance or where other baits have shown little impact",
-      "The maker describes the blocks as tolerant to humidity",
-      "Item form field on the listing reads Granules",
+      "The maker says the blocks are made in the UK and that amateur-approved rodenticide must go in a tamper-resistant station",
+      "The title calls the pack an all-weather bait-station refill",
     ],
     tableCells: ["Roshield Brodifacoum Blocks 300g", "Wax block; brodifacoum 0.0025%, as listed", "Best Overall"],
     h2Label: "Best Overall",
     h2Name: "Roshield Brodifacoum Blocks",
     tocLabel: "Best Overall",
     tocName: "Roshield Brodifacoum Blocks",
-    pick: "For a damp shed or outbuilding: brodifacoum wax blocks the maker calls humidity tolerant.",
-    blurb: "A good fit for a damp shed or outbuilding, because the maker describes these wax blocks as tolerant to humidity. You get fifteen 20g blocks of brodifacoum at 0.0025%, ready for a tamper-resistant bait station, with the HSE registration number on the listing. The maker advises keeping brodifacoum for known resistance or where other baits have had little effect, so read that before you buy.",
-    pros: ["Active and strength stated on the listing: brodifacoum 0.0025%", "HSE registration number shown on the listing", "Wax blocks the maker describes as tolerant to humidity", "15 x 20g blocks, ready to use in a bait station"],
+    pick: "For in and around a building: 15 brodifacoum wax blocks, with the HSE number on the listing.",
+    blurb: "Fifteen 20g blocks of brodifacoum at 0.0025%, for a tamper-resistant bait station in and around a building, with HSE registration UK-2016-0997-0006 on the listing. The title calls them an all-weather refill. The maker says they are made in the UK, and advises keeping brodifacoum for known resistance or where other baits have had little effect.",
+    pros: ["Brodifacoum 0.0025%, as listed", "HSE registration number on the listing", "15 x 20g blocks", "Maker says use a tamper-resistant station"],
   },
   {
     anchorId: "best-professional",
@@ -575,8 +575,8 @@ export default function BestRatPoisonPage() {
       </p>
       <h3>3. Block, grain or paste, as listed</h3>
       <p>
-        Two block products, three grain, one paste. Roshield describes its
-        blocks as tolerant to humidity; Pest Expert says its blocks are
+        Two block products, three grain, one paste. The Roshield title calls its
+        blocks an all-weather refill; Pest Expert says its blocks are
         pre-formed for the rod in its boxes. Those are the listings&rsquo; own
         placement facts, and the table carries them.
       </p>

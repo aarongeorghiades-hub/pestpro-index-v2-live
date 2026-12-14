@@ -344,14 +344,14 @@ export default function NaturalRatDeterrentsPage() {
 
       <div className="not-prose space-y-6 my-8">
         <ProductCard
-          name="REPELEM Peppermint Rat Repellent Sachets (6 Pack)"
+          name="MoustOust Mouse & Rat Repellent Sachets (6 Pack)"
           features={[
-            'Concentrated peppermint oil sachets — 90-day lifespan each',
-            'Place in lofts, garages, sheds, under kitchen units',
-            'Non-toxic and safe around children and pets',
-            'Supplementary deterrent — best used alongside proofing',
+            'Six sachets of peppermint, clove and cinnamon oils, per the maker',
+            'The maker says the scent lasts up to 60 days',
+            'The maker suggests lofts, garages, sheds and caravans',
+            'A scent deterrent, alongside proofing',
           ]}
-          asin="B0CNV2CWQS"
+          asin="B0G2CPXH1P"
           bestFor="Best Scent Deterrent"
         />
 

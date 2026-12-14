@@ -116,66 +116,66 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-range",
-    asin: "B077G3YB38",
+    asin: "B0C1P57ZN7",
     rank: 2,
-    cardName: "Zero In Ultra Power Wasp & Hornet Nest Killer Foam 600ml",
+    cardName: "Ready Steady Defend Wasp Nest Killer Foam 600ml",
     cardLabel: "Best Long-Range",
     features: [
-      "Listed as reaching up to 4 metres; the maker says a 600ml can treats 4 to 7 nests",
-      "Listed for indoor and outdoor nests, with a thumb-lock trigger",
-      "Listing directions: use in the late evening; wear protective clothing; mind the wind outdoors",
-      "No active substance is named on the listing; target species Insects",
+      "Title says it sprays from 5 metres and treats up to 7 nests",
+      "Item volume listed as 600 millilitres",
+      "The maker describes it as nest-destroyer foam for indoor or outdoor nests",
+      "No active substance is named on the listing; country of origin listed as United Kingdom",
     ],
-    tableCells: ["Zero In Ultra Power 600ml", "Foam; active not stated; up to 4m, 4-7 nests, as listed", "Best Long-Range"],
+    tableCells: ["Ready Steady Defend 600ml", "Foam; active not stated; 5m and up to 7 nests, from the title", "Best Long-Range"],
     h2Label: "Best Long-Range",
-    h2Name: "Zero In Ultra Power 600ml",
+    h2Name: "Ready Steady Defend Wasp Nest Killer Foam 600ml",
     tocLabel: "Best Long-Range",
-    tocName: "Zero In Ultra Power 600ml",
-    pick: "For a nest further off: a 600ml foam listed as reaching up to 4 metres.",
-    blurb: "Pick this if the nest is further off than you can comfortably stand. The listing states a reach of up to 4 metres, and the maker says one 600ml can treats 4 to 7 nests, indoors or out, with a thumb-lock trigger. No active substance is named, so check the can, and the listing directs late-evening use with protective clothing.",
-    pros: ["Reach up to 4 metres, as listed", "600ml; maker says 4 to 7 nests a can", "Thumb-lock trigger", "Listed for indoor and outdoor nests"],
+    tocName: "Ready Steady Defend 600ml",
+    pick: "For a nest further off: a 600ml foam the title says sprays from 5 metres.",
+    blurb: "Pick this if the nest is further off than you can comfortably stand. The title says the foam sprays from 5 metres and treats up to 7 nests, and the item volume is 600ml. The maker describes it as a nest foam for indoors or out. No active substance is named, so read the can.",
+    pros: ["Title says 5 metres", "600ml, as listed", "Title says up to 7 nests", "No active substance named"],
   },
   {
     anchorId: "best-value",
-    asin: "B0082M8TU6",
+    asin: "B0086F8IVY",
     rank: 3,
-    cardName: "Zero In Wasp Nest Killer Foam 300ml",
+    cardName: "Nippon Wasp Nest Destroyer Foam 300ml",
     cardLabel: "Best Value",
     features: [
       "Contains permethrin and tetramethrin, per the listing",
-      "Listed as reaching up to 2 metres; 2-3 treatments per 300ml can",
-      "Listed for indoor and outdoor nests",
-      "Listing directions: apply late evening or early morning when wasps are less active",
+      "The maker says it treats a nest from up to 3 metres",
+      "The title is 300ml; listed for indoor and outdoor use",
+      "The maker says use early morning or late evening, an eight-second burst, or twelve seconds for a larger nest",
     ],
-    tableCells: ["Zero In Wasp Nest Killer 300ml", "Foam; permethrin + tetramethrin; up to 2m, 2-3 treatments, as listed", "Best Value"],
+    tableCells: ["Nippon Wasp Nest Destroyer 300ml", "Foam; permethrin + tetramethrin; up to 3m, as listed", "Best Value"],
     h2Label: "Best Value",
-    h2Name: "Zero In Wasp Nest Killer Foam",
+    h2Name: "Nippon Wasp Nest Destroyer Foam 300ml",
     tocLabel: "Best Value",
-    tocName: "Zero In Wasp Nest Killer Foam",
-    pick: "For a nearby nest: a 300ml foam with a 2 metre reach and 2-3 treatments per can.",
-    blurb: "Suits a nearby nest, indoors or out. The listing gives a reach of up to 2 metres and 2-3 treatments per 300ml can, with permethrin and tetramethrin named. Apply it late evening or early morning, when the listing says wasps are less active.",
-    pros: ["Permethrin and tetramethrin, per the listing", "Reach up to 2 metres", "2-3 treatments per can", "Listed for indoor and outdoor nests"],
+    tocName: "Nippon Wasp Nest Destroyer Foam",
+    pick: "For a nearby nest: a 300ml foam the maker says reaches 3 metres.",
+    blurb: "Suits a nearby nest, indoors or out. The maker says it treats a nest from up to 3 metres, and the title is 300ml, with permethrin and tetramethrin named. The maker says to use it early morning or late evening: an eight-second burst, or twelve seconds for a larger nest.",
+    pros: ["Permethrin and tetramethrin, per the listing", "Up to 3 metres, per the maker", "300ml, from the title", "Listed for indoor and outdoor use"],
   },
   {
     anchorId: "best-powder",
-    asin: "B0B8HLKZZS",
+    asin: "B08D6PB5L6",
     rank: 4,
     cardName: "Rentokil Wasp Killer Powder 150g",
     cardLabel: "Best Powder",
     features: [
-      "Active ingredient listed as permethrin",
-      "Powder, 150g; listed for use in and around the home",
+      "The maker says it contains pyrethrum",
+      "150g powder; the maker says to puff it around entrance holes when the nest is not visible",
+      "Item form listed as Powder; brand listed as Rentokil",
       "Target species listed as Insects",
-      "The brand row on the listing reads UKDeals Direct — a reseller; the title reads Rentokil",
     ],
-    tableCells: ["Rentokil Wasp Nest Killer Powder 150g", "Powder; permethrin; 150g, as listed", "Best Powder"],
+    tableCells: ["Rentokil Wasp Killer Powder 150g", "Powder; pyrethrum; 150g, as listed", "Best Powder"],
     h2Label: "Best Powder",
-    h2Name: "Rentokil Wasp Killer Powder",
+    h2Name: "Rentokil Wasp Killer Powder 150g",
     tocLabel: "Best Powder",
     tocName: "Rentokil Wasp Killer Powder",
-    pick: "If you'd rather use powder: 150g of permethrin for use in and around the home.",
-    blurb: "If you would rather use a powder than a foam, this is a 150g pack with permethrin named as the active, listed for use in and around the home. The listing's brand row names a reseller, so check the pack carries the Rentokil name.",
-    pros: ["Permethrin, per the listing", "150g powder", "Listed for in and around the home"],
+    pick: "If the nest is not visible: 150g of powder the maker says contains pyrethrum.",
+    blurb: "If you would rather use a powder, and the nest itself is out of sight, this is a 150g Rentokil pack. The maker says it contains pyrethrum and that you puff it around entrance holes when the nest is not visible. The target species row reads Insects.",
+    pros: ["Pyrethrum, per the maker", "150g powder", "For entrance holes when the nest is not visible, per the maker"],
   },
   {
     anchorId: "best-twin",
@@ -436,7 +436,8 @@ export default function BestWaspNestFoamPage() {
       <h2 id="limits">Where a Foam or Powder Does Not Help</h2>
       <p>
         <strong>A foam, beyond its listed reach.</strong> Two foams state a
-        reach &mdash; 4 metres and 2 metres. A nest under a roof tile or high
+        reach &mdash; 5 metres on the Ready Steady Defend title, and 3 metres
+        for the Nippon foam. A nest under a roof tile or high
         on a soffit may be beyond both. The council&rsquo;s line:{" "}
         <em>&ldquo;However, larger nests may require professional treatment.&rdquo;</em>
       </p>
@@ -461,13 +462,13 @@ export default function BestWaspNestFoamPage() {
       </p>
       <h3>2. Reach and treatments per can, as listed</h3>
       <p>
-        Zero In Ultra Power: up to 4 metres, 4-7 nests per 600ml. Zero In 300ml:
-        up to 2 metres, 2-3 treatments. Rentokil foam: neither stated.
+        Ready Steady Defend: the title says 5 metres and up to 7 nests per 600ml. Nippon 300ml:
+        up to 3 metres, per the maker. Rentokil foam: neither stated.
       </p>
       <h3>3. Which active the listing names</h3>
       <p>
-        Rentokil foam: d-phenothrin and tetramethrin. Zero In 300ml foam:
-        permethrin and tetramethrin. Both powders: permethrin. The 600ml Zero In
+        Rentokil foam: d-phenothrin and tetramethrin. Nippon 300ml foam:
+        permethrin and tetramethrin. The Rentokil powder: pyrethrum, per the maker. The Zero In puffer: permethrin. The 600ml Ready Steady Defend
         foam names none.
       </p>
 
@@ -503,12 +504,12 @@ export default function BestWaspNestFoamPage() {
           can see within the listed reach; powder for an entrance.
         </li>
         <li>
-          <strong>Follow the listing&rsquo;s timing.</strong> Late evening or
-          early morning, per three of the five.
+          <strong>Follow the listing&rsquo;s timing.</strong> Early morning or
+          late evening, where the listing states it. The Nippon foam does.
         </li>
         <li>
           <strong>Wear what the listing says.</strong> Protective clothing,
-          per the Ultra Power listing.
+          per the Nippon listing.
         </li>
       </ol>
 

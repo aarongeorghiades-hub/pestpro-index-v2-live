@@ -282,14 +282,14 @@ export default function SpringPestPreventionPage() {
 
       <div className="not-prose">
         <ProductCard
-          name="Moth Prevention Pheromone Wardrobe Moth Traps"
+          name="London Moth Clothes Moth Traps (10-Pack)"
           features={[
-            'Pheromone-based sticky traps catch adult male clothes moths',
-            'Place inside wardrobes and drawers for early detection',
-            'Each trap lasts up to 3 months',
-            'Chemical-free monitoring — ideal for spring prevention',
+            'Ten paper pheromone traps, as listed',
+            'The maker says they are for the common clothes moth',
+            'The maker says they are not for Indian meal moths',
+            'Place inside wardrobes; the listing does not state a lure life',
           ]}
-          asin="B0B21S966L"
+          asin="B0CGB12XNN"
           bestFor="Best Moth Trap"
           rank={1}
         />
@@ -315,14 +315,14 @@ export default function SpringPestPreventionPage() {
 
       <div className="not-prose">
         <ProductCard
-          name="Maxforce Quantum Ant Gel Bait"
+          name="Rentokil Ant Killer Gel (Twin Pack)"
           features={[
-            'Professional-strength gel bait kills the entire colony including the queen',
-            'Workers carry bait back to the nest — eliminates the source',
-            'Apply in small dots along trails and near entry points',
-            'Effective against black garden ants and other common UK species',
+            'Two gel bait stations; item form listed as Gel',
+            'The maker says the stations contain real honey and an insecticide',
+            'The maker says ants carry the gel back to the nest',
+            'Press the top to activate, then place on a trail or at an entry point',
           ]}
-          asin="B0CCY1L3YY"
+          asin="B003YFSMHG"
           bestFor="Best Ant Gel Bait"
           rank={1}
         />

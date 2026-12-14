@@ -139,31 +139,31 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-multi-pack",
-    asin: "B08YFJWGX2",
+    asin: "B003YFSMHG",
     rank: 2,
-    cardName: "NOPE! Ant Killer Bait Station (6 x 5g)",
+    cardName: "Rentokil Ant Killer Gel (Twin Pack)",
     cardLabel: "Best Multi-Pack",
     features: [
-      "Six stations of 5g each, listed as 6 x 5g",
-      "The maker states a systemic insecticide with an insect growth regulator",
-      "The maker describes the gel being spread through the colony by trophallaxis",
-      "Listed for indoor and outdoor use; target species Ant",
-      "No active substance is named in the listing's detail rows",
+      "Unit count listed as 2; item form listed as Gel",
+      "The maker says the stations contain real honey and an insecticide",
+      "The maker says ants carry the gel back to the nest, which helps eliminate the queen and the colony",
+      "Directions: press the top of the station down to activate, then place it on a trail or at an entry point",
+      "Item weight listed as 30g; no active substance is named",
     ],
     tableCells: [
-      "NOPE! Ant Killer Bait Station (6 x 5g)",
-      "Gel-baited enclosed station",
+      "Rentokil Ant Killer Gel (Twin Pack)",
+      "Gel bait station",
       "not stated",
-      "Six stations, 5g each; indoor and outdoor, as listed",
+      "Two stations; item weight 30g, as listed",
       "Best Multi-Pack",
     ],
     h2Label: "Best Multi-Pack",
-    h2Name: "NOPE! Ant Killer Bait Station (6 x 5g)",
+    h2Name: "Rentokil Ant Killer Gel (Twin Pack)",
     tocLabel: "Best Multi-Pack",
-    tocName: "NOPE! Ant Killer Bait Station",
-    pick: "For ants getting in at several points: six 5g stations in one pack.",
-    blurb: "For ants getting in at several points, since six stations cover more of them than a twin pack. Each holds 5g, and they are listed for indoor and outdoor use. The maker describes a systemic insecticide with an insect growth regulator, spread through the colony by trophallaxis. No active substance is named in the detail rows, so read the pack.",
-    pros: ["Six stations of 5g each", "Listed for indoor and outdoor use", "Maker describes a systemic insecticide with an insect growth regulator"],
+    tocName: "Rentokil Ant Killer Gel",
+    pick: "For a gel rather than a liquid station: two Rentokil stations the maker says contain honey.",
+    blurb: "A second pair of stations, this time a gel. You get two, the item form is gel, and the maker says they contain real honey and an insecticide. Press the top to activate, then put a station on a trail or at an entry point. The maker says ants carry the gel back to the nest. No active substance is named, and the item weight is listed as 30g.",
+    pros: ["Two gel stations", "Maker says they contain real honey", "Press to activate, per the maker", "No active substance named on the listing"],
   },
 ];
 
@@ -282,10 +282,9 @@ export default function BestAntKillersPage() {
       </div>
 
       <p>
-        This page compares two enclosed ant bait stations, both listed for
-        indoor and outdoor use. The Nippon twin pack suits most homes: two
-        pre-baited stations, with spinosad named by the maker. If ants are
-        getting in at several points, the NOPE! pack gives you six 5g stations.
+        This page compares two ant bait stations. The Nippon twin pack suits most homes: two
+        pre-baited stations, with spinosad named by the maker, listed for
+        indoor and outdoor use. The Rentokil twin pack is a gel the maker says contains honey, and that listing names no active.
       </p>
 
       {/* Comparison table */}
@@ -466,9 +465,8 @@ export default function BestAntKillersPage() {
       <h2 id="what-decides">What Decides the Choice</h2>
       <h3>1. Whether the listing names an active substance</h3>
       <p>
-        One of the two does: Nippon names spinosad. The NOPE! six-pack describes a systemic insecticide with an insect
-        growth regulator in its text but names neither in its detail rows, and
-        the comparison table below says so rather than guessing.
+        One of the two does: Nippon names spinosad. The Rentokil twin pack describes an insecticide and honey, and names no active substance. The
+        comparison table below says so rather than guessing.
       </p>
       <h3>2. Enclosed station or open gel</h3>
       <p>
@@ -484,7 +482,7 @@ export default function BestAntKillersPage() {
       </p>
       <h3>3. How many placements you actually need</h3>
       <p>
-        Two or six. UC IPM&rsquo;s outdoor spacing guidance is
+        Both packs here are two stations. UC IPM&rsquo;s outdoor spacing guidance is
         every ten to twenty feet around a foundation, which is a Californian
         figure for a Californian garden and is quoted here only to show that the
         answer is a number of placements rather than a quantity of product.

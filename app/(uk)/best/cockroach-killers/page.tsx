@@ -32,14 +32,14 @@ import DecisionBox from '@/components/DecisionBox';
 // and E. coli. None was traceable to any body this page has read.
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Best Cockroach Killer Products UK 2026: Gels & Traps",
+    title: "Best Cockroach Killer Products UK 2026: Monitoring Traps",
     description:
-      "The best cockroach killer products in the UK for 2026. Gel baits and monitoring traps, with buying advice.",
+      "A monitoring trap for cockroaches in UK homes. This page does not currently card a gel. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/cockroach-killers" },
     openGraph: {
-      title: "Best Cockroach Killer Products UK 2026: Gels & Traps",
+      title: "Best Cockroach Killer Products UK 2026: Monitoring Traps",
       description:
-        "The best cockroach killer products in the UK for 2026. Gel baits and monitoring traps, with buying advice.",
+        "A monitoring trap for cockroaches in UK homes. This page does not currently card a gel. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/cockroach-killers",
       type: "article",
       siteName: "PestPro Index",
@@ -50,9 +50,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Best Cockroach Killer Products UK 2026: Gels & Traps",
+  headline: "Best Cockroach Killer Products UK 2026: Monitoring Traps",
   description:
-    "The best cockroach killer products in the UK for 2026. Gel baits and monitoring traps, with buying advice.",
+    "A monitoring trap for cockroaches in UK homes. This page does not currently card a gel. Direct Amazon UK links.",
   datePublished: "2026-03-16",
   dateModified: "2026-09-09",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -118,28 +118,6 @@ type ProductRecord = {
 // that day. Award label and rank are unchanged.
 const products: ProductRecord[] = [
   {
-    anchorId: "best-overall",
-    asin: "B07ZZGKQ55",
-    rank: 1,
-    cardName: "Pest Expert Formula IC Cockroach Killer Gel 6 x 10g",
-    cardLabel: "Best Overall",
-    features: [
-      "Six 10g syringes of gel, as listed",
-      "Active listed as imidacloprid",
-      "Supplied with a ready-to-use syringe applicator, as listed",
-      "Target species listed as Cockroach",
-      "The listing's detail table shows a different ASIN (B07ZZCZRXG) from the page fetched — a variant listing",
-    ],
-    tableCells: ["Pest Expert Formula IC Gel", "Gel bait", "Imidacloprid, as listed", "6 x 10g syringes", "Best Overall"],
-    h2Label: "Best Overall",
-    h2Name: "Pest Expert Formula IC Cockroach Killer Gel",
-    tocLabel: "Best Overall",
-    tocName: "Pest Expert Formula IC Gel",
-    pick: "Best for treating an infestation: six 10g syringes of imidacloprid gel with an applicator.",
-    blurb: "Buy this one if cockroaches are already in your home and you want to treat them. You get six 10g syringes of gel with a ready-to-use applicator. Imidacloprid is named as the active, and cockroach is the listed target species.",
-    pros: ["Six 10g syringes of gel", "Ready-to-use syringe applicator, as listed", "Imidacloprid named as the active", "Target species listed as cockroach"],
-  },
-  {
     anchorId: "best-monitoring",
     asin: "B0BQ3DGXQP",
     rank: 2,
@@ -175,7 +153,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "How do I know whether the treatment is working?",
-    a: "By counting what the traps catch. UC IPM's advice is to use traps to monitor cockroach populations, placing sticky traps and checking them until you can tell where the most cockroaches are being caught. That is what the second product here is for; it is not a treatment.",
+    a: "By counting what the traps catch. UC IPM's advice is to use traps to monitor cockroach populations, placing sticky traps and checking them until you can tell where the most cockroaches are being caught. That is what the trap on this page is for; it is not a treatment.",
   },
   {
     q: "Will cleaning alone get rid of them?",
@@ -198,7 +176,7 @@ const faqSchema = {
 // and safety sections sit below the picks.
 const SAFETY_NOTE = (
   <>
-    Insecticide gel: its label sets where it goes and how much to use.{" "}
+    This page cards a monitoring trap, not a gel.{" "}
     <a href="#legal" className="underline">
       What the label governs
     </a>
@@ -207,7 +185,7 @@ const SAFETY_NOTE = (
 );
 
 const tocItems = [
-  { id: "compared", title: "The Two Compared" },
+  { id: "compared", title: "The Trap" },
   ...products.map((p) => ({ id: p.anchorId, title: `${p.tocLabel} — ${p.tocName}` })),
   { id: "situation", title: "What You Are Dealing With" },
   { id: "legal", title: "What the Label Governs" },
@@ -221,8 +199,8 @@ const tocItems = [
 export default function BestCockroachKillersPage() {
   return (
     <GuideLayout
-      title="Best Cockroach Killer Products UK 2026: Gel Bait &amp; Monitoring Traps"
-      subtitle="A gel bait to treat cockroaches and a pack of sticky traps to see where they run, for kitchens and cupboards at home."
+      title="Best Cockroach Killer Products UK 2026: Monitoring Traps"
+      subtitle="A pack of sticky traps to see where cockroaches run. This page does not currently card a gel."
       lastUpdated="September 2026"
       readingTime="7 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
@@ -271,16 +249,14 @@ export default function BestCockroachKillersPage() {
       </div>
 
       <p>
-        This page has two picks that do different jobs. The Pest Expert Formula
-        IC gel is the treatment: six 10g syringes of imidacloprid bait with a
-        ready-to-use applicator. The 12-pack of sticky traps suits you if you
-        want to see where cockroaches are running and whether the numbers drop.
-        There is no spray here, because the guidance this page follows rates
-        bait above sprays.
+        This page cards one product: a 12-pack of sticky traps, for seeing where
+        cockroaches are running. It does not currently card a gel, because no
+        in-stock UK consumer cockroach gel was found on Amazon. There is no spray here,
+        because the guidance this page follows rates bait above sprays.
       </p>
 
       {/* Comparison table */}
-      <h2 id="compared">The Two Compared</h2>
+      <h2 id="compared">The Trap</h2>
       <p>
         Every column below is what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
@@ -357,10 +333,8 @@ export default function BestCockroachKillersPage() {
           </li>
           <li>
             <strong>You want the product type the guidance rates first.</strong>{" "}
-            <a href="#best-overall" className="underline">
-              The gel bait
-            </a>{" "}
-            names imidacloprid as its active.
+            That is a bait. This page does not currently card one. The trap
+            below shows where cockroaches are; it does not treat them.
           </li>
           <li>
             <strong>It is a rented or shared building.</strong> UC IPM ties heavy
@@ -376,7 +350,7 @@ export default function BestCockroachKillersPage() {
       <div className="not-prose">
         <Callout type="warning">
           <p>
-            The gel here is an insecticide containing imidacloprid. Its label
+            The product on this page is a glue trap. It is not a treatment. If you buy a gel elsewhere, its label
             governs where it may be placed and in what quantity, and nothing on
             this page changes that. If anyone in the household is unwell, that
             is a matter for a GP or NHS 111 rather than for a product page.
@@ -421,17 +395,18 @@ export default function BestCockroachKillersPage() {
         cockroach call-outs in the UK.
       </p>
       <p>
-        Of those four, this page cards two: a gel bait and monitoring traps. The
-        reason the other two are absent is set out below.
+        Of those four, this page currently cards monitoring traps only. No
+        in-stock UK consumer gel was found on Amazon for this update. The reason sprays
+        are absent is set out below.
       </p>
 
       {/* [1] Legal */}
       <h2 id="legal">What the Label Governs</h2>
       <p>
-        The gel is an insecticide, and the conditions on its own label — where
+        A gel is an insecticide, and the conditions on its own label — where
         it may be placed, how much, and in what kind of room — are binding in a
-        way nothing on this page is. Read it before the first application rather
-        than after.
+        way nothing on this page is. This page is not currently carding one.
+        If you buy a gel elsewhere, read its label before the first application.
       </p>
       <p>
         UC IPM also identifies who the problem often belongs to. It ties the
@@ -483,8 +458,8 @@ export default function BestCockroachKillersPage() {
       <p>
         One product treats and one measures. UC IPM&rsquo;s guidance is to use
         traps to monitor populations and to check them until you can tell where
-        the most cockroaches are being caught; the gel is what acts on the
-        population once you know.
+        the most cockroaches are being caught. A bait is what acts on the
+        population once you know. This page is not currently carding one.
       </p>
       <h3>2. Why the third category is not here</h3>
       <p>
@@ -496,9 +471,9 @@ export default function BestCockroachKillersPage() {
       </p>
       <h3>3. What the listing states about the active</h3>
       <p>
-        The gel names imidacloprid; the traps name no active at all, because a
-        glue board has none. That is the difference between a product with label
-        conditions and one without.
+        The trap on this page names no active at all, because a
+        glue board has none. A gel bought elsewhere would name one, and that
+        name is a label condition this page is not currently showing.
       </p>
 
 
@@ -538,8 +513,8 @@ export default function BestCockroachKillersPage() {
           check them until you can see where the activity is.
         </li>
         <li>
-          <strong>Read the gel&rsquo;s label.</strong> It governs placement and
-          quantity; the card is a description, not an instruction.
+          <strong>If you buy a gel elsewhere, read its label.</strong> It governs placement and
+          quantity; this page is not an instruction.
         </li>
         <li>
           <strong>Put bait near harbourage, not in the open.</strong> UC IPM

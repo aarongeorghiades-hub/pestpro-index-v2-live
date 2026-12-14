@@ -122,66 +122,46 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-water-based",
-    asin: "B01MZ7ZB2V",
+    asin: "B008NKRSAO",
     rank: 2,
-    cardName: "Rempro Woodwyse Internal Wood Treatment",
+    cardName: "Everbuild Triple Action Wood Treatment 25L",
     cardLabel: "Best 25-Litre Concentrate",
     features: [
-      "Fetched title: Woodwyse Internal Wood Treatment for Woodworm & Dry Rot Control — Makes 25 Litres",
-      "A concentrate; unit count listed as 1,000 millilitres",
-      "Brand listed as Rempro",
-      "The listing carries no feature bullets and names no active substance",
+      "25 litres, as listed; brand Everbuild",
+      "The description says it penetrates wood and joinery and protects against wet rot, dry rot, fungi and wood-boring insects and larvae",
+      "Listed for internal and external use, including damp timber",
+      "One feature says solvent-free; the material row says solvent based",
+      "The listing does not describe it as a concentrate to dilute, and names no active substance",
     ],
-    tableCells: ["Rempro Woodwyse concentrate", "Concentrate making 25L; active not stated, as listed", "Best 25-Litre Concentrate"],
+    tableCells: ["Everbuild Triple Action 25L", "25 litre tin; wood-boring insects named; active not stated", "Best 25-Litre Concentrate"],
     h2Label: "Best 25-Litre Concentrate",
-    h2Name: "Rempro Woodwyse Internal Wood Treatment",
+    h2Name: "Everbuild Triple Action Wood Treatment 25L",
     tocLabel: "Best 25-Litre Concentrate",
-    tocName: "Rempro Woodwyse",
-    pick: "For a lot of timber: a concentrate that makes 25 litres, for woodworm and dry rot.",
-    blurb: "Pick this if you have a lot of timber to treat. The title states it makes 25 litres from a 1,000 millilitre concentrate, for woodworm and dry rot control, under the Rempro brand. The listing names no active, so check the label for it.",
-    pros: ["Makes 25 litres, per the title", "For woodworm and dry rot, per the title", "1,000ml concentrate"],
+    tocName: "Everbuild Triple Action 25L",
+    pick: "For a lot of timber: a 25 litre tin the description says kills wood-boring insects and larvae.",
+    blurb: "For a large amount of timber. The description says this 25 litre Everbuild treatment penetrates wood and joinery and protects against wet rot, dry rot, fungi and wood-boring insects and larvae. It is listed for inside and outside, including damp timber. One feature calls it solvent-free and the material row says solvent based, so read the tin. It is not described as a concentrate you dilute, and no active is named.",
+    pros: ["25 litres, as listed", "Description names wood-boring insects and larvae", "Listed for internal and external use", "No active substance named"],
   },
   {
     anchorId: "best-spray",
-    asin: "B000TVLY1O",
+    asin: "B07TXR59Y3",
     rank: 3,
-    cardName: "Rentokil PSW85 Woodworm Treatment Spray 300ml",
+    cardName: "Soluguard Woodworm Treatment 500ml",
     cardLabel: "Best Spray Can",
     features: [
-      "Contains permethrin, per the listing",
-      "The maker describes it as a dual-purpose spray that kills eggs, larvae and adult wood-boring insects",
-      "The maker describes it as fast drying and low odour",
-      "300ml aerosol",
+      "Permethrin listed at 0.2%; item form listed as Spray",
+      "The maker says it targets eggs, larvae and adult beetles",
+      "Apply by brush or spray; a brush is listed in the pack",
+      "Coverage listed as 1.65 m²; 500ml; the maker says it is solvent-free",
     ],
-    tableCells: ["Rentokil PSW85 300ml", "Aerosol; permethrin; 300ml, as listed", "Best Spray Can"],
+    tableCells: ["Soluguard 500ml", "Spray; permethrin 0.2%; brush included, as listed", "Best Spray Can"],
     h2Label: "Best Spray Can",
-    h2Name: "Rentokil PSW85 Woodworm Treatment Spray 300ml",
+    h2Name: "Soluguard Woodworm Treatment 500ml",
     tocLabel: "Best Spray Can",
-    tocName: "Rentokil Woodworm Spray",
-    pick: "For a small indoor job: a 300ml permethrin aerosol, low odour per the maker.",
-    blurb: "Suits a small indoor job. It is a 300ml aerosol with permethrin named on the listing, and the maker describes it as a dual-purpose spray that kills eggs, larvae and adult wood-boring insects. The maker also calls it fast drying and low odour.",
-    pros: ["Permethrin, per the listing", "300ml aerosol", "Fast drying and low odour, per the maker", "Maker names eggs, larvae and adult insects"],
-  },
-  {
-    anchorId: "best-injector",
-    asin: "B000TVIXZY",
-    rank: 4,
-    cardName: "Rentokil PSW92 Woodworm Treatment 250ml",
-    cardLabel: "Best Injection Applicator",
-    features: [
-      "Contains permethrin, per the listing",
-      "The maker claims it kills eggs, grubs and beetles and prevents re-infestation",
-      "Listed for use on wood indoors and outdoors",
-      "250ml; item volume listed as 0.25 litres",
-    ],
-    tableCells: ["Rentokil PSW92 250ml", "Injector bottle; permethrin; 250ml, as listed", "Best Injection Applicator"],
-    h2Label: "Best Injection Applicator",
-    h2Name: "Rentokil PSW92 Woodworm Treatment 250ml",
-    tocLabel: "Best Injection Applicator",
-    tocName: "Rentokil PSW92",
-    pick: "For timber outdoors as well as in: a 250ml permethrin injector bottle.",
-    blurb: "The one for outdoor timber as well as indoor. It is a 250ml injector bottle with permethrin named on the listing, and the maker claims it kills eggs, grubs and beetles and prevents re-infestation.",
-    pros: ["Permethrin, per the listing", "Listed for wood indoors and outdoors", "250ml injector bottle"],
+    tocName: "Soluguard Woodworm Treatment",
+    pick: "For a small area: a 500ml permethrin treatment the listing says to brush or spray.",
+    blurb: "For a small area. It is 500ml of 0.2% permethrin, the item form is Spray, and the maker says it covers eggs, larvae and adult beetles. The listing says to apply it by brush or spray, and a brush is in the pack. Coverage is listed as 1.65 square metres. The maker says it is solvent-free.",
+    pros: ["Permethrin 0.2%, as listed", "Item form listed as Spray", "Brush included; apply by brush or spray", "Coverage listed as 1.65 m²"],
   },
   {
     anchorId: "best-meter",
@@ -221,7 +201,7 @@ const SAFETY_NOTE = (
 );
 
 const tocItems = [
-  { id: "compared", title: "The Five Products Compared" },
+  { id: "compared", title: "The Four Products Compared" },
   ...products.map((p) => ({ id: p.anchorId, title: `${p.tocLabel} — ${p.tocName}` })),
   { id: "situation", title: "Old Holes or an Active Outbreak" },
   { id: "legal", title: "The Legal Position on Wood Preservatives" },
@@ -234,8 +214,8 @@ const tocItems = [
 export default function BestWoodwormTreatmentsPage() {
   return (
     <GuideLayout
-      title="Best Woodworm Treatments UK 2026 &mdash; Sprays, Fluids &amp; Injectors"
-      subtitle="Four woodworm treatments and a moisture meter for UK homes, from a litre of solvent fluid to an injector bottle and a 25 litre concentrate"
+      title="Best Woodworm Treatments UK 2026 &mdash; Fluids &amp; Sprays"
+      subtitle="Three woodworm treatments and a moisture meter for UK homes, from a litre of solvent fluid to a 25 litre tin and a 500ml spray"
       lastUpdated="September 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
@@ -275,15 +255,15 @@ export default function BestWoodwormTreatmentsPage() {
       </div>
 
       <p>
-        Four woodworm treatments and one moisture meter. Barrettine&rsquo;s 1
-        litre solvent fluid is the main pick, the Woodwyse concentrate makes 25
-        litres if you have a lot of timber, and Rentokil&rsquo;s 300ml spray is
-        the small, low-odour option. If you are unsure whether the timber is
+        Three woodworm treatments and one moisture meter. Barrettine&rsquo;s 1
+        litre solvent fluid is the main pick, the Everbuild tin is 25
+        litres if you have a lot of timber, and the Soluguard 500ml spray is
+        the small-area option, with coverage listed at 1.65 m². If you are unsure whether the timber is
         damp, start with the Stanley meter.
       </p>
 
       {/* [16] Comparison table */}
-      <h2 id="compared">The Five Products Compared</h2>
+      <h2 id="compared">The Four Products Compared</h2>
       <p>
         Every column below is what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
@@ -375,8 +355,8 @@ export default function BestWoodwormTreatmentsPage() {
             .
           </li>
           <li>
-            <strong>You are choosing between a fluid, a spray and an injector.</strong>{" "}
-            Two of the four treatments name their active; two do not &mdash;{" "}
+            <strong>You are choosing between a fluid, a 25 litre tin and a spray.</strong>{" "}
+            One of the three treatments names its active; two do not &mdash;{" "}
             <a href="#what-decides" className="underline">
               what decides the choice
             </a>
@@ -488,16 +468,13 @@ export default function BestWoodwormTreatmentsPage() {
       </p>
       <h3>2. Whether the listing names an active substance</h3>
       <p>
-        Both Rentokil listings state permethrin. The Barrettine listing claims
-        what it kills and names no substance. The Woodwyse listing carries no
-        bullets at all. What is in the first two is on the page; what is in the
-        other two is on the container.
+        Soluguard states permethrin at 0.2%. The Barrettine listing claims
+        what it kills and names no substance. The Everbuild listing names wood-boring insects and names no substance.
+        What is in the spray is on the page; what is in the other two is on the container.
       </p>
       <h3>3. How it is applied, as listed</h3>
       <p>
-        A 1-litre fluid and a concentrate that makes 25 litres are brushed or
-        sprayed over an area. The 300ml aerosol and the 250ml injector bottle
-        are for holes and small areas. The meter treats nothing and is listed
+        The 1-litre Barrettine fluid does not state an application method on the listing used here. Everbuild is a 25 litre tin and is not described as a concentrate to dilute. Soluguard is applied by brush or spray, with coverage listed as 1.65 m². The meter treats nothing and is listed
         for wood from 6-44%.
       </p>
 
@@ -535,12 +512,12 @@ export default function BestWoodwormTreatmentsPage() {
           substitute for drying, per SPAB.
         </li>
         <li>
-          <strong>Read the container, not the listing.</strong> Two of the four
+          <strong>Read the container, not the listing.</strong> Two of the three
           treatments name no active substance online.
         </li>
         <li>
-          <strong>Match the product to the area.</strong> Fluid or concentrate
-          for joists and boards; aerosol or injector for holes.
+          <strong>Match the product to the area.</strong> The litre fluid or the 25 litre tin
+          for a larger area; the Soluguard spray for the small area its listing covers.
         </li>
         <li>
           <strong>Treat a meter reading as one reading.</strong> SPAB&rsquo;s

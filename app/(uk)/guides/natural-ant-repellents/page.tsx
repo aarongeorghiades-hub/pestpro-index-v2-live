@@ -492,14 +492,14 @@ export default function NaturalAntRepellentsPage() {
 
       <div className="not-prose space-y-6 my-8">
         <ProductCard
-          name="Maxforce Quantum Ant Bait Gel"
+          name="Rentokil Ant Killer Gel (Twin Pack)"
           features={[
-            'Professional-grade gel bait — extremely effective',
-            'Ants carry bait back to nest, killing the queen',
-            'Works on multiple UK ant species',
-            'Single application can collapse an entire colony',
+            'Two gel bait stations; item form listed as Gel',
+            'The maker says the stations contain real honey and an insecticide',
+            'The maker says ants carry the gel back to the nest',
+            'Press the top to activate, then place on a trail or at an entry point',
           ]}
-          asin="B0CCY1L3YY"
+          asin="B003YFSMHG"
           bestFor="Best for Serious Infestations"
         />
       </div>

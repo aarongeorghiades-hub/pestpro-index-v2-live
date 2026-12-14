@@ -107,9 +107,9 @@ type ProductRecord = {
 // The G3 hit "Trusted Rentokil brand" went with them: trusted is banned in our own
 // voice, and it was carrying no information anyway.
 //
-// TWO PRODUCTS HERE INCLUDE RODENTICIDE and the page now says so on the card rather
-// than leaving a reader to discover it: the Big Cheese pack ships 900g of bait with
-// three boxes, and the Pest Expert kit ships 1.5kg of brodifacoum blocks with two.
+// ONE PRODUCT HERE INCLUDES RODENTICIDE and the page says so on the card rather
+// than leaving a reader to discover it: the Pest Expert kit ships 1.5kg of
+// brodifacoum blocks with two lockable boxes. The compact Roshield pack is empty.
 const products: ProductRecord[] = [
   {
     anchorId: "best-overall",
@@ -179,24 +179,24 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-multi",
-    asin: "B088TH1XCS",
+    asin: "B0FWKMP7MT",
     rank: 4,
-    cardName: "The Big Cheese Rat Bait Station Pack",
+    cardName: "Roshield Compact Bait Station (4 Pack, Empty)",
     cardLabel: "Best Multi-Pack",
     features: [
-      "Three bait boxes supplied with 900g of bait",
-      "Bait blocks included — this is not an empty box",
-      "Target species listed as Rodents",
-      "Active substance stated on the listing: difenacoum",
+      "Title and unit count say 4; model COMPACTBOX-X4. One bullet says the pack includes two stations",
+      "The maker says bait is not included, and that each station has a metal rod for blocks",
+      "The maker says each station locks and comes with two keys",
+      "Dimensions listed as 227 x 126 x 85 mm; the maker says they are weatherproof",
     ],
-    tableCells: ["Big Cheese Rat Station", "3 stations, 900g bait included", "Best Multi-Pack"],
+    tableCells: ["Roshield Compact 4-pack", "Empty stations; title says 4, one bullet says 2", "Best Multi-Pack"],
     h2Label: "Best Multi-Pack",
-    h2Name: "The Big Cheese Rat Bait Station",
+    h2Name: "Roshield Compact Bait Station (4 Pack, Empty)",
     tocLabel: "Best Multi-Pack",
-    tocName: "The Big Cheese Rat Bait Station",
-    pick: "Best if you want to start straight away: three boxes and 900g of difenacoum bait.",
-    blurb: "If you want to start straight away, this pack has three bait boxes and 900g of bait blocks, so it arrives ready to deploy. The listing names difenacoum as the active substance. Read the pack's label conditions before you put it down.",
-    pros: ["Three bait boxes", "900g of bait blocks included", "Active stated on the listing: difenacoum"],
+    tocName: "Roshield Compact Bait Station",
+    pick: "Best if you already have bait: empty lockable stations, with the pack size stated two ways.",
+    blurb: "For when you already have bait. The title and the unit count say four empty compact stations, model COMPACTBOX-X4, while one bullet says the pack includes two. The maker says bait is not included, that each station locks and comes with two keys, and that a metal rod holds the blocks. The size is listed as 227 x 126 x 85 mm.",
+    pros: ["Empty stations; bait not included, per the maker", "Lock and two keys, per the maker", "Metal rod for blocks, per the maker", "Title says 4; one bullet says 2"],
   },
   {
     anchorId: "best-kit",
@@ -253,14 +253,14 @@ const NOT_IDEAL: Record<string, string> = {
   "B072KL5YRK": "You have no bait yet. This is one lockable station. The Big Cheese and Pest Expert kits on this page include bait.",
   "B010E2GRGO": "You have no bait yet. This pair takes blocks, grain or pasta, and the page says three of these stations arrive empty.",
   "B00XL382T4": "You have no bait yet. These are two extra-large stations with a solid lid.",
-  "B088TH1XCS": "You only need an empty station. This pack is three boxes and 900g of difenacoum bait.",
+  "B0FWKMP7MT": "You want bait in the same pack. This listing says bait is not included. The Pest Expert kit on this page includes bait.",
   "B010E2H7KY": "You only need an empty station. This kit is two lockable boxes and 1.5kg of brodifacoum blocks.",
 };
 
 
 const faqs = [
   { q: "What is the best rat bait station for a UK home in 2026?", a: "On this page the Rentokil Advanced Rat Bait Station is the overall pick when you need one lockable, tamper-resistant, reusable station. The Pest Expert Professional pair is the pick for several outdoor runs and takes blocks, grain or pasta. The Roshield pair is two extra-large stations for one inside and one out." },
-  { q: "Do rat bait stations come with bait?", a: "Three of the stations on this page arrive empty and two come with bait. The Big Cheese pack is three boxes and 900g of difenacoum bait. The Pest Expert kit is two lockable boxes and 1.5kg of brodifacoum blocks. The Rentokil, Pest Expert Professional and Roshield stations are the empty ones." },
+  { q: "Do rat bait stations come with bait?", a: "Four of the stations on this page arrive empty and one comes with bait. The Pest Expert kit is two lockable boxes and 1.5kg of brodifacoum blocks. The Rentokil, Pest Expert Professional and both Roshield stations are the empty ones. The compact Roshield title says four stations and one bullet says two." },
   { q: "How long should a new rat bait station be left before I decide it has failed?", a: "The page quotes Defra: allow at least two to three weeks for rats to get used to feeding in bait boxes before deciding whether the method is working. A box ignored in week one is described as normal." },
   { q: "Will a bait station stop rats getting in?", a: "No. The page says a station reduces the rats that are already there, and the gap they came through is still there." },
 ];
@@ -554,7 +554,7 @@ export default function BestRatBaitStationsPage() {
         a fault in the box.
       </p>
       <p>
-        <strong>An empty box is not a treatment.</strong> Three of the five here
+        <strong>An empty box is not a treatment.</strong> Four of the five here
         ship with no bait at all, and which rodenticide you put in them is a
         separate decision with its own label conditions.
       </p>
@@ -564,21 +564,20 @@ export default function BestRatBaitStationsPage() {
       <h3>1. Bait included, or an empty box</h3>
       <p>
         This is the single biggest difference on the page and the comparison
-        table states it for every row. Two products arrive with rodenticide in
-        them; three do not.
+        table states it for every row. One product arrives with rodenticide in
+        it; four do not.
       </p>
       <h3>2. How many boxes you actually need</h3>
       <p>
-        Packs here run from one station to three. Count the places you have seen
+        Packs here run from one station to four, and the compact Roshield listing says four in the title and two in one bullet. Count the places you have seen
         activity — runs along walls, burrow entrances, the route to a bin — and
         buy for that number rather than for the size of the garden.
       </p>
       <h3>3. Whether the listing states what is in the bait</h3>
       <p>
-        Both bait-carrying products name their active substance. The Pest Expert
-        kit states brodifacoum; the Big Cheese pack states difenacoum. Neither
-        figure is on the detail table &mdash; both are in the listing&rsquo;s own
-        description, which is where to read it.
+        One product on this page includes bait, and it names the active. The Pest Expert
+        kit states brodifacoum. The other stations arrive empty. The active
+        is in the listing&rsquo;s own description, which is where to read it.
       </p>
 
 
