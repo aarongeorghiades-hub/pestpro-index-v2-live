@@ -303,14 +303,14 @@ export default function NaturalMouseDeterrentsPage() {
 
       <div className="not-prose space-y-6 my-8">
         <ProductCard
-          name="REPELEM Peppermint Mouse Repellent Spray (250ml)"
+          name="ROSHIELD Rats & Mice Repellent Spray 250ml"
           features={[
-            'Concentrated peppermint essential oil formula',
-            'Ready-to-use spray for skirting boards, lofts, garages',
-            'Non-toxic and safe around children when dry',
-            'Lasts up to 2 weeks per application indoors',
+            '250ml spray; the title says it is a peppermint oil formulation for rats and mice',
+            'The ingredient list states castor oil, methyl salicylate, civetone and menthol',
+            'The ingredient list does not name peppermint oil',
+            'The maker says to spray where rodents are or might be',
           ]}
-          asin="B0CRRSTHNG"
+          asin="B0DPGM8RTF"
           bestFor="Best Natural Spray"
         />
 

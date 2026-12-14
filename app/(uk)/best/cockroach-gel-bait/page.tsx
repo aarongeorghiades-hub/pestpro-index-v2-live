@@ -31,12 +31,12 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Best Cockroach Gel Bait UK 2026: Kill the Nest",
     description:
-      "Our pick of the best cockroach gel baits in the UK for 2026. Professional-grade gels, sprays and IGR products, with application advice.",
+      "Cockroach sprays and kits for UK homes. This page does not currently card a gel. Direct Amazon UK links. Follow the label.",
     alternates: { canonical: "https://pestproindex.com/best/cockroach-gel-bait" },
     openGraph: {
       title: "Best Cockroach Gel Bait UK 2026: Kill the Nest",
       description:
-        "Our pick of the best cockroach gel baits in the UK for 2026. Professional-grade gels, sprays and IGR products, with application advice.",
+        "Cockroach sprays and kits for UK homes. This page does not currently card a gel. Direct Amazon UK links. Follow the label.",
       url: "https://pestproindex.com/best/cockroach-gel-bait",
       type: "article",
       siteName: "PestPro Index",
@@ -49,7 +49,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "Best Cockroach Gel Bait UK 2026: Kill the Nest",
   description:
-    "Our pick of the best cockroach gel baits in the UK for 2026. Professional-grade gels, sprays and IGR products, with application advice.",
+    "Cockroach sprays and kits for UK homes. This page does not currently card a gel. Direct Amazon UK links. Follow the label.",
   datePublished: "2026-03-30",
   dateModified: "2026-09-07",
   author: { "@type": "Organization", name: "PestPro Index", url: "https://pestproindex.com" },
@@ -140,25 +140,25 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-alternative",
-    asin: "B0B1QNQ7Y1",
+    asin: "B07SXS6VT2",
     rank: 2,
-    cardName: "NOPE! CP Cockroach Killer Spray 5L (Pack of 2)",
+    cardName: "Pest Expert Cockroach Killer Kit (Standard)",
     cardLabel: "Best Alternative",
     features: [
-      "Listed as 5 litres, pack of two — 10 litres in total",
-      "Active substance stated on the listing: cypermethrin",
-      "Listed as an odourless trigger spray for spot treatments",
-      "Listed as having disinfectant properties",
-      "Target species listed as Cockroach",
+      "The description says the kit is for one standard room or kitchen",
+      "It includes 1 litre of Formula C+ spray, Formula P powder, and a 6-pack of cockroach traps",
+      "The maker says the spray leaves a residue for up to 12 weeks and contains an insect growth regulator",
+      "The maker says the powder is for places a spray is unsuitable, such as around electrical appliances",
+      "Country of origin listed as United Kingdom; target species Cockroach",
     ],
-    tableCells: ["NOPE! CP Cockroach Killer Spray", "Cypermethrin; 5L x 2 as listed", "Best Alternative"],
+    tableCells: ["Pest Expert Cockroach Killer Kit (Standard)", "Spray, powder and 6 traps; one room, as described", "Best Alternative"],
     h2Label: "Best Alternative",
-    h2Name: "NOPE! CP Cockroach Killer Spray 5L (Pack of 2)",
+    h2Name: "Pest Expert Cockroach Killer Kit (Standard)",
     tocLabel: "Best Alternative",
-    tocName: "NOPE! CP Cockroach Killer Spray",
-    pick: "For a lot of ground to cover: ten litres of cypermethrin trigger spray.",
-    blurb: "Choose this if you have a lot of ground to cover. You get two 5 litre packs, ten litres in all, of an odourless trigger spray for spot treatments, with cypermethrin named on the listing. The maker also claims disinfectant properties.",
-    pros: ["10 litres in two 5 litre packs", "Cypermethrin named on the listing", "Odourless trigger spray for spot treatments", "Disinfectant properties, the maker claims"],
+    tocName: "Pest Expert Standard Kit",
+    pick: "For one room: a kit with a 1 litre spray, a powder and six traps.",
+    blurb: "For a single room or kitchen, which is what the description says this kit covers. It includes 1 litre of Formula C+ spray, Formula P powder, and six traps. The maker says the spray leaves a residue for up to 12 weeks and contains an insect growth regulator, and that the powder is for places a spray does not suit, such as around appliances.",
+    pros: ["Described as covering one room or kitchen", "1 litre Formula C+ spray included", "Formula P powder included", "Six monitoring traps included"],
   },
   {
     anchorId: "best-spray",
@@ -208,32 +208,6 @@ const products: ProductRecord[] = [
     blurb: "Choose this if you need to treat outside as well as in. It is a 1.5 litre pressurised pump spray with an adjustable nozzle for either a fan spray or crack-and-crevice treatment, and the listing names cypermethrin and benzalkonium chloride.",
     pros: ["1.5L pressurised pump spray", "Adjustable nozzle for fan spray or crack and crevice", "Listed for indoor and outdoor use", "Cypermethrin and benzalkonium chloride named"],
   },
-  // S68 R5 — the gel the title promises. Banked body (S45-C), fetched 2026-09-01. Its
-  // detail table carries ASIN B07ZZCZRXG while the page fetched, and its canonical link,
-  // are B07ZZGKQ55 — a variant listing; the card links the ASIN fetched. "Strongest gel on
-  // the market" and "total eradication" are the maker's own words and are not restated.
-  {
-    anchorId: "gel-bait",
-    asin: "B07ZZGKQ55",
-    rank: 5,
-    cardName: "Pest Expert Formula IC Cockroach Killer Gel 6 x 10g",
-    cardLabel: "Best Gel Bait",
-    features: [
-      "Six 10g syringes of gel, as listed",
-      "Active listed as imidacloprid",
-      "Supplied with a ready-to-use syringe applicator, as listed",
-      "Target species listed as Cockroach",
-      "The listing's detail table shows a different ASIN (B07ZZCZRXG) from the page fetched — a variant listing",
-    ],
-    tableCells: ["Pest Expert Formula IC Gel 6 x 10g", "Imidacloprid; 6 x 10g", "Best Gel Bait"],
-    h2Label: "Best Gel Bait",
-    h2Name: "Pest Expert Formula IC Cockroach Killer Gel 6 x 10g",
-    tocLabel: "Best Gel Bait",
-    tocName: "Pest Expert Formula IC Gel",
-    pick: "If you want a bait: six 10g syringes of imidacloprid gel, with an applicator.",
-    blurb: "If you want a bait, this is the one gel on the page, and baiting is the first treatment option UF/IFAS names. You get six 10g syringes with a ready-to-use applicator, imidacloprid is named as the active, and the target species is listed as cockroach.",
-    pros: ["Six 10g syringes of gel", "Imidacloprid named as the active", "Ready-to-use syringe applicator, as listed", "Target species listed as cockroach"],
-  },
 ];
 
 // S70 R1 (Law 195): the one-line safety/legal note carried inside the decision
@@ -251,7 +225,7 @@ const SAFETY_NOTE = (
 );
 
 const tocItems = [
-  { id: "compared", title: "The Five Products Compared" },
+  { id: "compared", title: "The Four Products Compared" },
   ...products.map((p) => ({ id: p.anchorId, title: `${p.tocLabel} — ${p.tocName}` })),
   { id: "situation", title: "What This Page Actually Cards" },
   { id: "legal", title: "What a Householder Can Buy" },
@@ -264,8 +238,8 @@ const tocItems = [
 export default function BestCockroachGelBaitPage() {
   return (
     <GuideLayout
-      title="Best Cockroach Gel Bait UK 2026: Sprays and Kits Compared"
-      subtitle="Four cockroach sprays and a gel bait, from a spray kit for several rooms to six syringes of imidacloprid gel"
+      title="Best Cockroach Treatments UK 2026: Sprays and Kits Compared"
+      subtitle="Four cockroach treatments. No gel is carded here. A kit for several rooms, a one-room kit, a 250ml aerosol and a 1.5 litre pump spray."
       lastUpdated="September 2026"
       readingTime="7 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
@@ -322,15 +296,14 @@ export default function BestCockroachGelBaitPage() {
       </div>
 
       <p>
-        This page compares four cockroach sprays and one gel bait. The Pest
-        Expert kit is the overall pick if the problem has spread beyond one
-        room, and the NOPE! pack gives you ten litres when there is a lot of
-        ground to cover. If you want a bait, the Pest Expert Formula IC gel
-        comes in six syringes with an applicator.
+        This page compares four cockroach treatments, and it does not currently card a gel. The Pest
+        Expert advanced kit is the overall pick if the problem has spread beyond one
+        room. The standard kit is for one room and includes a spray, a powder and six traps.
+        No in-stock UK consumer cockroach gel was found on Amazon for this update, so none is named here.
       </p>
 
       {/* [16] Comparison table */}
-      <h2 id="compared">The Five Products Compared</h2>
+      <h2 id="compared">The Four Products Compared</h2>
       <p>
         Every column below is what the Amazon listing itself states. Where a
         listing does not state something, the cell says so rather than guessing.
@@ -384,10 +357,10 @@ export default function BestCockroachGelBaitPage() {
           no image, no award. */}
       <DecisionBox>
           <li>
-            <strong>You came here for gel bait. There is one on this page.</strong>{" "}
-            The other four cards are contact sprays &mdash; a spray kit, a
-            5-litre trigger spray sold in a pack of two, a 250ml aerosol and a
-            1.5-litre pump spray &mdash; and the published guidance rates
+            <strong>You came here for gel bait. This page does not currently card one.</strong>{" "}
+            The cards are a spray kit for several rooms, a one-room kit with spray, powder and traps, a
+            250ml aerosol and a
+            1.5-litre pump spray. The published guidance rates
             baiting above spraying &mdash;{" "}
             <a href="#situation" className="underline">
               what this page actually cards
@@ -433,10 +406,8 @@ export default function BestCockroachGelBaitPage() {
       {/* [0] Situation */}
       <h2 id="situation">What This Page Actually Cards</h2>
       <p>
-        Four contact sprays and one gel. Read from their own listings: a
-        treatment kit whose item form is Spray, a five-litre trigger spray sold
-        in a pack of two, a 250ml aerosol, a 1.5-litre pump spray, and six 10g
-        syringes of imidacloprid gel. No bait station. The Pest Expert kit&rsquo;s
+        Four treatments, and no gel. Read from their own listings: an
+        advanced kit whose item form is Spray and which is listed for 3 to 4 rooms, a standard kit for one room with a 1 litre spray, a powder and six traps, a 250ml aerosol, and a 1.5-litre pump spray. The advanced kit&rsquo;s
         description names pyriproxyfen, which its own listing calls an insect
         growth regulator.
       </p>
@@ -518,18 +489,15 @@ export default function BestCockroachGelBaitPage() {
       </p>
       <h3>3. How much you are actually buying</h3>
       <p>
-        Pack sizes here range from a 250ml aerosol to ten litres. One card names
-        a size its own listing contradicts, which the table records.
+        Pack sizes stated here run from a 250ml aerosol to a 1.5 litre pump spray. The standard kit includes a 1 litre spray.
       </p>
 
 
       {/* [14] Alternatives */}
       <h2 id="alternatives">If a Spray Is Not the Answer</h2>
       <p>
-        <strong>Bait, not spray, is what the guidance rates first.</strong> One
-        gel bait is carded above; the listing it is read from names its active
-        and its target species and nothing about where to place it, which is a
-        label matter.
+        <strong>Bait, not spray, is what the guidance rates first.</strong> This
+        page does not currently card a gel, because no in-stock UK consumer cockroach gel was found on Amazon. The standard kit includes six sticky traps for seeing where cockroaches are.
       </p>
       <p>
         <strong>Monitor before you treat again.</strong> Sticky traps tell you

@@ -200,24 +200,24 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-seller",
-    asin: "B088TH1XCS",
+    asin: "B0FWKMP7MT",
     rank: 5,
-    cardName: "The Big Cheese Rat & Mouse Bait Station",
+    cardName: "Roshield Compact Bait Station (4 Pack, Empty)",
     cardLabel: "Best Value Multi-Pack",
     features: [
-      "Three bait stations supplied with 900g of bait, as listed",
-      "Active listed as difenacoum",
-      "Listed as moisture resistant, for indoor and outdoor use",
-      "Target species listed as Rodents",
+      "Title and unit count say 4; model COMPACTBOX-X4. One bullet says the pack includes two stations",
+      "The maker says bait is not included, and that each station has a metal rod for blocks",
+      "The maker says each station locks and comes with two keys",
+      "Dimensions listed as 227 x 126 x 85 mm; the maker says they are weatherproof",
     ],
-    tableCells: ["The Big Cheese 3-pack", "3 boxes + 900g blocks", "difenacoum", "Best Value Multi-Pack"],
+    tableCells: ["Roshield Compact", "Empty; title says 4, one bullet says 2", "none — bait not included", "Best Value Multi-Pack"],
     h2Label: "Best Value Multi-Pack",
-    h2Name: "The Big Cheese Rat & Mouse Bait Station",
+    h2Name: "Roshield Compact Bait Station (4 Pack, Empty)",
     tocLabel: "Best Value Multi-Pack",
-    tocName: "The Big Cheese",
-    pick: "Best for covering several runs at once: three stations with 900g of difenacoum bait.",
-    blurb: "Three stations and 900g of bait in one pack, so you can cover several runs straight away. The active is listed as difenacoum, and the stations are listed as moisture resistant for indoor and outdoor use. The listing notes that a station must be used by law when baiting for rats and mice.",
-    pros: ["Three stations with 900g of bait", "Difenacoum, as listed", "Moisture resistant, for indoor and outdoor use"],
+    tocName: "Roshield Compact",
+    pick: "Best if you already hold bait: empty compact stations with a lock and a metal rod.",
+    blurb: "Empty stations for bait you already have. The title and the unit count say four, model COMPACTBOX-X4, while one bullet says the pack includes two. The maker says bait is not included, that each station locks and comes with two keys, and that a metal rod holds the blocks. The size is listed as 227 x 126 x 85 mm.",
+    pros: ["Bait not included, per the maker", "Lock and two keys, per the maker", "Metal rod for blocks, per the maker", "Title says 4; one bullet says 2"],
   },
   {
     anchorId: "best-multi-pack",
@@ -646,9 +646,9 @@ export default function BestCommercialRodentBaitStationsPage() {
       <h2 id="what-decides">What Decides the Choice</h2>
       <h3>1. Bait included, and which active</h3>
       <p>
-        Four products arrive with rodenticide and all four listings name it:
-        brodifacoum in the three Pest Expert kits, bromadiolone in the Roshield
-        kit, difenacoum in the Big Cheese pack. The comparison table carries the
+        Where a product arrives with rodenticide, the listing names it:
+        brodifacoum in the Pest Expert kits, and bromadiolone in the Roshield
+        kit. The compact Roshield stations arrive empty. The comparison table carries the
         concentration where the listing states it.
       </p>
       <h3>2. How many boxes the survey found a need for</h3>

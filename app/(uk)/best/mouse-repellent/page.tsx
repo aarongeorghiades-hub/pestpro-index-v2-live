@@ -219,68 +219,66 @@ const products: ProductRecord[] = [
     tocLabel: "Best Spray",
     tocName: "RepellShield Made in Germany",
     pick: "For indoor use with a set routine: a 250ml peppermint oil spray listing mice and rats.",
-    blurb: "Suits you if you are happy to follow a spray routine indoors: the maker directs reapplication every two to three days, with persistent use over two to three weeks. It is 250ml of peppermint oil made by Vivere GmbH in Germany, and the only one of the four whose detail table names mice and rats and nothing else.",
+    blurb: "Suits you if you are happy to follow a spray routine indoors: the maker directs reapplication every two to three days, with persistent use over two to three weeks. It is 250ml of peppermint oil made by Vivere GmbH in Germany, and its detail table names mice and rats.",
     pros: ["Target species listed as Mouse, Rat", "250 ml peppermint oil, listed for indoor use", "Reapplication interval set out by the maker"],
   },
   {
     anchorId: "best-premium-spray",
-    asin: "B0CRRSTHNG",
+    asin: "B0DPGM8RTF",
     rank: 3,
-    cardName: "REPELEM Rat & Mouse Repellent Spray 250ml — Peppermint Oil",
+    cardName: "ROSHIELD Rats & Mice Repellent Spray 250ml",
     cardLabel: "Best Premium Spray",
     features: [
-      "The maker describes the formula as peppermint oil and geraniol",
-      "Item form listed as Oil; scent listed as Peppermint",
-      "250 ml, listed as a pack of one",
-      "No target species stated in the listing's detail table",
-      "The maker's directions: apply daily to entry points for the first week, then once or twice weekly",
+      "250ml; the title calls it an organic peppermint oil formulation for rats and mice",
+      "The ingredient list states castor oil 0.60%, methyl salicylate 0.50%, civetone 0.006% and menthol 0.002%",
+      "The ingredient list does not name peppermint oil",
+      "The maker says to shake the bottle, clear droppings, and spray where rodents are or might be",
     ],
     tableCells: [
-      "REPELEM Spray",
+      "ROSHIELD Spray",
       "Best Premium Spray",
-      "Peppermint and geraniol spray, 250ml",
-      "Oil",
+      "250ml; title says peppermint oil, ingredients do not name it",
+      "Spray",
       "250 ml",
-      "not stated",
+      "Rats and mice, from the title",
       "not stated",
     ],
     h2Label: "Best Premium Spray",
-    h2Name: "REPELEM Rat & Mouse Repellent Spray",
+    h2Name: "ROSHIELD Rats & Mice Repellent Spray",
     tocLabel: "Best Premium Spray",
-    tocName: "REPELEM Peppermint Oil Spray",
-    pick: "For spraying entry points: 250ml the maker describes as peppermint oil with geraniol.",
-    blurb: "Made for entry points, where the maker directs daily application for the first week, then once or twice weekly. It is 250ml, and the maker describes the formula as peppermint oil with geraniol. Its detail table states no target species.",
-    pros: ["Peppermint oil and geraniol, per the maker", "250 ml, a pack of one", "Step-down routine set out by the maker"],
+    tocName: "ROSHIELD Repellent Spray",
+    pick: "For rats and mice: a 250ml spray. The title says peppermint oil; the ingredient list does not name it.",
+    blurb: "A 250ml spray the title describes as an organic peppermint oil formulation for rats and mice. The ingredient list states castor oil 0.60%, methyl salicylate 0.50%, civetone 0.006% and menthol 0.002%, and does not name peppermint oil. The maker says to shake it, clear droppings and spray where rodents are or might be.",
+    pros: ["250ml", "Title names rats and mice", "Ingredient percentages are on the listing", "The ingredient list does not name peppermint oil"],
   },
   {
     anchorId: "best-natural",
-    asin: "B0CNV2CWQS",
+    asin: "B0G2CPXH1P",
     rank: 4,
-    cardName: "REPELEM Rat & Mouse Repellent Peppermint Oil Sachets — 6 Pack",
+    cardName: "MoustOust Mouse & Rat Repellent Sachets (6 Pack)",
     cardLabel: "Best Natural",
     features: [
-      "The maker describes each sachet as paper, corn cobs and peppermint oil",
-      "Size listed as 6 sachets; scent listed as Peppermint",
-      "No target species stated in the listing's detail table",
-      "The maker claims each sachet retains its scent for up to 90 days",
-      "The maker suggests confined spaces such as cars, caravans, lofts and sheds",
+      "Six sachets; the maker says each holds peppermint oil, clove oil and cinnamon oil in vermiculite",
+      "The maker says the scent lasts up to 60 days",
+      "The maker suggests entry points, skirtings, lofts, garages, sheds and caravans",
+      "The title names mice and rats",
     ],
     tableCells: [
-      "REPELEM Sachets",
+      "MoustOust Sachets",
       "Best Natural",
-      "Paper and corn cob sachets, 6 pack",
+      "Peppermint, clove and cinnamon oils, 6 pack",
       "Sachet",
       "6 sachets",
-      "not stated",
+      "Mice and rats, from the title",
       "not stated",
     ],
     h2Label: "Best Natural",
-    h2Name: "REPELEM Rat & Mouse Repellent Peppermint Oil Sachets",
+    h2Name: "MoustOust Mouse & Rat Repellent Sachets",
     tocLabel: "Best Natural",
-    tocName: "REPELEM Peppermint Oil Sachets",
-    pick: "For cars, lofts and sheds: six peppermint sachets, scent up to 90 days per the maker.",
-    blurb: "For confined spaces such as cars, caravans, lofts and sheds, which is where the maker suggests placing them. You get six sachets of paper, corn cobs and peppermint oil, with a scent life the maker claims at up to 90 days each, and nothing to spray. Its detail table states no target species.",
-    pros: ["6 sachets in the pack", "Maker claims scent for up to 90 days per sachet", "Maker suggests cars, caravans, lofts and sheds"],
+    tocName: "MoustOust Sachets",
+    pick: "For lofts, sheds and garages: six sachets the maker says last up to 60 days.",
+    blurb: "Six sachets for lofts, garages, sheds and caravans, which is where the maker suggests them. The maker says each holds peppermint oil, clove oil and cinnamon oil in a vermiculite base, and that the scent lasts up to 60 days. The title names mice and rats.",
+    pros: ["6 sachets in the pack", "Peppermint, clove and cinnamon oils, per the maker", "Up to 60 days, per the maker", "Maker suggests lofts, sheds and garages"],
   },
 ];
 
@@ -368,9 +366,9 @@ export default function BestMouseRepellentPage() {
       <p>
         Here are four mouse repellent products and the spaces their makers say
         they are designed for. The EcoMyLife plug-in pair is our overall pick if
-        you want a unit in each of two rooms. The RepellShield and REPELEM
-        sprays are both peppermint oil, and the REPELEM sachets are
-        for confined spaces such as cars, lofts and sheds, the maker says.
+        you want a unit in each of two rooms. RepellShield is a peppermint oil spray.
+        The ROSHIELD spray's title says peppermint oil, and its ingredient list does not name it.
+        The MoustOust sachets are for lofts, sheds and garages, the maker says.
       </p>
 
       {/* [6] Comparison table */}
@@ -602,10 +600,9 @@ export default function BestMouseRepellentPage() {
       </p>
       <p>
         <strong>A scent product has to be re-applied to keep existing.</strong>{" "}
-        The RepellShield listing directs reapplication every two to three days,
-        and the REPELEM spray directs daily application to entry points for the
-        first week. Those are the makers&rsquo; own instructions, and they
-        describe an ongoing job rather than a fix.
+        The RepellShield listing directs reapplication every two to three days.
+        The ROSHIELD listing does not state a repeat interval. That is the maker&rsquo;s own instruction, and it
+        describes an ongoing job rather than a fix.
       </p>
       <p>
         <strong>None of them closes the hole.</strong> Two of the four listings

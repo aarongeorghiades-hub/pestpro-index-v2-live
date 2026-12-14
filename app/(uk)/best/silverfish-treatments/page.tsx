@@ -128,59 +128,59 @@ type ProductRecord = {
 const products: ProductRecord[] = [
   {
     anchorId: "best-spray",
-    asin: "B0BGY8196B",
+    asin: "B09RKLKZKZ",
     rank: 1,
-    cardName: "Ready Steady Defend Silverfish Killer Spray 1L",
+    cardName: "NOPE! CP Silverfish Killer Spray 500ml",
     cardLabel: "Best Spray",
     features: [
-      "One litre, listed as ready to use; item form given as Spray",
-      "The maker names the active as cypermethrin at 0.1% w/w",
-      "The maker states up to 12 weeks of residual action per application",
-      "Described by the maker as water-based, low-odour and non-staining",
-      "Its target species row carries a sentence, not a species: adult silverfish and their eggs",
+      "500ml, from the title; the maker describes an odourless cypermethrin formula",
+      "The maker says it is water-based and non-staining, including on photos, books and furniture",
+      "The maker says it stays active for up to 3 months after application",
+      "The title claims it kills all silverfish life stages",
+      "The listing says it is approved for home use",
     ],
     tableCells: [
-      "Ready Steady Defend Silverfish Killer Spray 1L",
+      "NOPE! CP Silverfish Killer Spray 500ml",
       "Residual spray",
-      "Cypermethrin 0.1% w/w, named by the maker",
-      "1 litre; up to 12 weeks residual, per the maker",
+      "Cypermethrin, named by the maker; strength not stated",
+      "500ml; up to 3 months, per the maker",
       "Best Spray",
     ],
     h2Label: "Best Spray",
-    h2Name: "Ready Steady Defend Silverfish Killer Spray 1L",
+    h2Name: "NOPE! CP Silverfish Killer Spray 500ml",
     tocLabel: "Best Spray",
-    tocName: "Ready Steady Defend Silverfish Killer Spray",
-    pick: "For skirting boards and corners: 1L of ready-to-use cypermethrin spray.",
-    blurb: "Suits the skirting boards and corners where you have seen them. It is a litre of ready-to-use spray with cypermethrin at 0.1% w/w, and the maker states up to 12 weeks of residual action per application. The maker also describes it as water-based, low-odour and non-staining.",
-    pros: ["1 litre, ready to use", "Cypermethrin 0.1% w/w, named by the maker", "Up to 12 weeks residual per application, per the maker", "Water-based, low-odour and non-staining, per the maker"],
+    tocName: "NOPE! CP Silverfish Killer Spray",
+    pick: "For skirting boards and corners: a 500ml cypermethrin spray the maker says lasts up to 3 months.",
+    blurb: "Suits the skirting boards and corners where you have seen them. It is a 500ml spray, and the maker describes an odourless cypermethrin formula that is water-based and non-staining. The maker says it stays active for up to 3 months, and the title claims it kills all silverfish life stages. The listing does not state the cypermethrin strength.",
+    pros: ["500ml, from the title", "Cypermethrin, named by the maker", "Up to 3 months, per the maker", "Water-based and non-staining, per the maker"],
   },
   {
     anchorId: "best-trap",
-    asin: "B0BJKY8MB3",
+    asin: "B0BJKYJ9Z1",
     rank: 2,
-    cardName: "Super Ninja Silverfish Trap (3-Pack)",
+    cardName: "Super Ninja Silverfish Trap (10-Pack)",
     cardLabel: "Best Trap",
     features: [
-      "Three glue traps per pack; target species listed as Silverfish",
+      "Ten traps, from the title; the maker says they are recycled cardboard",
       "The maker states a food-based attractant in the glue",
-      "The maker states up to 90 days of coverage per trap",
-      "Listed by its maker as odourless and free from chemicals and smells",
-      "Its listing states the recommended use as trapping and monitoring an infestation",
+      "The maker states up to 3 months of coverage",
+      "The listing does not name an insecticide",
+      "The maker says unfold the trap, peel the cover and place it",
     ],
     tableCells: [
-      "Super Ninja Silverfish Trap (3-Pack)",
-      "Glue trap, no insecticide",
-      "None — a glue trap, per the listing",
-      "Three traps; up to 90 days each, per the maker",
+      "Super Ninja Silverfish Trap (10-Pack)",
+      "Glue trap, no insecticide named",
+      "None named — a glue trap, per the listing",
+      "Ten traps; up to 3 months, per the maker",
       "Best Trap",
     ],
     h2Label: "Best Trap",
-    h2Name: "Super Ninja Silverfish Trap (3-Pack)",
+    h2Name: "Super Ninja Silverfish Trap (10-Pack)",
     tocLabel: "Best Trap",
     tocName: "Super Ninja Silverfish Trap",
-    pick: "If you're not sure where they come from: three glue traps with no insecticide.",
-    blurb: "Start here if you are not yet sure where they are coming from. You get three glue traps with no insecticide and a food-based attractant in the glue, each lasting up to 90 days according to the maker. The listing gives their use as trapping and monitoring, so they show you where any spray or powder should go.",
-    pros: ["Three glue traps per pack", "No insecticide", "Up to 90 days per trap, per the maker", "Food-based attractant in the glue, per the maker"],
+    pick: "If you're not sure where they come from: ten glue traps, with no insecticide named.",
+    blurb: "Start here if you are not yet sure where they are coming from. You get ten cardboard glue traps, and the maker describes a food-based attractant in the glue, lasting up to 3 months. The listing does not name an insecticide. The maker says to unfold the trap, peel the cover and place it.",
+    pros: ["Ten glue traps per pack", "No insecticide named on the listing", "Up to 3 months, per the maker", "Food-based attractant in the glue, per the maker"],
   },
   {
     anchorId: "best-dehumidifier",
@@ -305,8 +305,8 @@ const tocItems = [
 
 
 const NOT_IDEAL: Record<string, string> = {
-  "B0BGY8196B": "You only want to see where they walk, or the room is still damp. The glue traps show the route, and the page says insecticides will not be effective unless the moisture goes.",
-  "B0BJKY8MB3": "You want a residual insecticide on skirtings. These are glue traps with no insecticide.",
+  "B09RKLKZKZ": "You only want to see where they walk, or the room is still damp. The glue traps show the route, and the page says insecticides will not be effective unless the moisture goes.",
+  "B0BJKYJ9Z1": "You want a residual insecticide on skirtings. These are glue traps, and the listing names no insecticide.",
   "B073XNK45P": "You need to treat an insect already on a skirting. This is a dehumidifier listed at 12 litres a day, not an insecticide.",
   "B013EIB87I": "You want a ready-to-use spray for skirtings. This is 300g of permethrin dust in a puffer pack for gaps and power points.",
 };
@@ -365,12 +365,12 @@ export default function BestSilverfishTreatmentsPage() {
 
       <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
-        For UK homes in 2026, the Ready Steady Defend Silverfish Killer Spray 1L is for skirting boards and corners, and the Super Ninja Silverfish Trap (3-Pack) is for finding where they walk.
+        For UK homes in 2026, the NOPE! CP Silverfish Killer Spray 500ml is for skirting boards and corners, and the Super Ninja Silverfish Trap (10-Pack) is for finding where they walk.
       </p>
 
 <p>
-        Four products for silverfish, two of them insecticides. Ready Steady
-        Defend&rsquo;s spray suits the skirting boards and corners where you have
+        Four products for silverfish, two of them insecticides. The NOPE! CP
+        spray suits the skirting boards and corners where you have
         seen them, and if you are not sure where they are coming from, the Super
         Ninja glue traps show you where they walk. For the damp they depend on,
         the Pro Breeze dehumidifier is listed at 12 litres a day.
@@ -593,14 +593,14 @@ export default function BestSilverfishTreatmentsPage() {
       </p>
       <h3>3. Where the treatment has to go</h3>
       <p>
-        The spray is listed for surfaces — walls, floors, carpets, furnishings.
+        The spray's maker describes it as water-based and non-staining, including on photos, books and furniture.
         The powder is listed in a puffer pack for cracks, wall voids and the
         area around power points. A liquid and a dust are not competing
         products; they reach different places.
       </p>
       <h3>4. Whether the listing names an active</h3>
       <p>
-        Both insecticides here do: cypermethrin on the spray at 0.1% w/w, and
+        Both insecticides here do: cypermethrin on the spray, with no strength stated, and
         permethrin on the powder. The trap and the dehumidifier name none,
         because neither contains one.
       </p>

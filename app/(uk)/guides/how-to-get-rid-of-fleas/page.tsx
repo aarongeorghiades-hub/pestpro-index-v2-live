@@ -198,7 +198,7 @@ export default function HowToGetRidOfFleasPage() {
       {/* ------------------------------------------------------------------ */}
             <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
-        For UK homes in 2026, Indorex Household Flea Spray 500ml is the whole-house spray, and Zero In Home Flea Powder 300g is the powder for a pet bed or a single rug.
+        For UK homes in 2026, Indorex Household Flea Spray 500ml is the whole-house spray, and Ready Steady Defend Household Flea Killer Powder 300g is the powder for carpets and upholstery.
       </p>
 
       <h2 id="signs">How to Tell If You Have Fleas</h2>

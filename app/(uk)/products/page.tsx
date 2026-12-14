@@ -187,8 +187,8 @@ export default function ProductsPage() {
                 { name: 'ROSHIELD 6-Pack Mouse Trap', asin: 'B01NB0QNPI', note: 'Professional', desc: 'Professional quality snap traps. trusted by pest controllers.' },
               { name: 'Trisiki 2-Pack Mouse Trap', asin: 'B0DQTB7P2P', note: 'Reusable', desc: '2-pack of reusable snap traps. The maker describes a detachable bait cup.' },
                 { name: 'ASPECTEK 6-Pack Mouse Trap', asin: 'B00HDVUTZA', desc: 'Reusable snap traps with professional design. Reliable and durable.' },
-              { name: 'ROSHIELD Humane Mouse Trap 2-Pack', asin: 'B07L8JNPF2', note: 'Humane', desc: 'Live catch and release option. Safe for household use.' },
-              { name: 'Motel Mouse Humane Trap', asin: 'B09PKWXRGK', note: 'Easy clean', desc: 'Reusable humane trap. Easy to clean and reset.' },
+              { name: 'ROSHIELD Humane Mouse Trap 2-Pack', asin: 'B0CP847PTB', note: 'Humane', desc: 'Two live-catch traps. The maker says they catch mice alive, indoors or out.' },
+              { name: 'SWISSINNO Catch Alive Mouse Cage', asin: 'B00C9UZQNK', note: 'Wood', desc: 'One wooden live-catch cage. The title says wood and metal.' },
               { name: 'REPELEM Peppermint Repellent Sachets', asin: 'B0CGVDXC9C', note: 'Natural', desc: 'Natural peppermint deterrent. Prevents mice from entering.' },
               { name: 'ASelected 16 Meter Steel Wire Wool 4Pcs 0000 Steel Wool Mice, Grade 0000 Wire Hardware Cloth for Cleaning, Buffing, Polishing Glass, Windows, Tiles, Metal, 4x100g, (4m/Roll) x 4, Grey', asin: 'B0B8SHRBWK' },
               { name: 'The Big Cheese Barrier Foam', asin: 'B0DG629WMQ', note: 'Expanding foam', desc: 'Stops mouse access through holes and gaps.' },
@@ -223,7 +223,7 @@ export default function ProductsPage() {
               { name: 'ROSHIELD 4-Pack Rat Trap', asin: 'B071DJVBT4', note: 'Heavy duty', desc: 'Professional quality rat traps. Heavy duty design for large rats.' },
               { name: 'Mastertrap Rat Bait Station Box', asin: 'B07W9FMLWF', note: 'Boxed snap trap', desc: 'Snap trap inside a box with a black lid. The maker describes a double-lock lid.' },
               { name: 'BATUUTAH XXL Rat Traps, 2 Pack', asin: 'B0BWQ61ZL2', note: 'Extra large', desc: 'Two extra-large snap traps. Target species listed as mouse and rat.' },
-                { name: 'The Big Cheese Rat Bait Station', asin: 'B088TH1XCS', desc: 'Compact bait station. proven effective.' },
+                { name: 'Roshield Compact Bait Station (4 Pack, Empty)', asin: 'B0FWKMP7MT', desc: 'Empty lockable stations. The title says four; one bullet says two. Bait is not included.' },
               { name: 'Ultrasonic Pest Repeller', asin: 'B0BW9C4D3J', note: 'Electronic', desc: 'Ultrasonic repeller for rats and rodents.' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
@@ -253,7 +253,7 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { name: 'Nippon Bait Station', asin: 'B001CJ11ZQ', note: 'Bait station', desc: 'Ant bait station. Eliminates entire colonies.' },
-                { name: 'NOPE! Ant Killer Bait Station 6-Pack', asin: 'B08YFJWGX2', desc: 'Indoor/outdoor use. Effective colony elimination.' },
+                { name: 'Rentokil Ant Killer Gel (Twin Pack)', asin: 'B003YFSMHG', desc: 'Two gel stations. The maker says they contain honey and an insecticide, and names no active.' },
               { name: 'Nippon Ant Killer Powder 500g', asin: 'B000TAW39M' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
@@ -283,7 +283,7 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { name: 'Super Ninja Cockroach Traps, 12 Pack', asin: 'B0BQ3DGXQP', note: 'Glue traps', desc: 'Twelve paper traps with food-bait glue. Target species listed as cockroach.' },
-              { name: 'Pest Expert Cockroach Gel 10g', asin: 'B07ZZGKQ55', note: 'Formula IC', desc: 'Formula IC gel. Domino effect bait for cockroaches.' }
+              { name: 'Pest Expert Cockroach Killer Kit (Standard)', asin: 'B07SXS6VT2', note: 'One room', desc: 'A 1 litre spray, a powder and six traps. The description says it covers one room.' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
                 <h3 className="font-bold text-lg text-gray-900 mb-2">{product.name}</h3>
@@ -373,7 +373,7 @@ export default function ProductsPage() {
             {[
               { name: 'Zero In Silverfish Spray 500ml', asin: 'B0DGTL42L7', note: '5m nozzle', desc: 'Long-range spray nozzle. Professional strength formula.' },
               { name: 'Entopest Diatomaceous Earth 1kg', asin: 'B078PQ8LDC', note: 'Natural', desc: 'Natural diatomaceous earth. Multi-pest use.' },
-              { name: 'Super Ninja Traps 3-Pack', asin: 'B0BJKY8MB3', note: 'Pheromone', desc: 'Poison-free pheromone traps. 3-pack.' }
+              { name: 'Super Ninja Silverfish Trap (10-Pack)', asin: 'B0BJKYJ9Z1', note: 'Glue', desc: 'Ten cardboard glue traps. The maker says the glue has a food attractant. No insecticide is named.' },
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
                 <h3 className="font-bold text-lg text-gray-900 mb-2">{product.name}</h3>
@@ -402,8 +402,8 @@ export default function ProductsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { name: 'Indorex Household Spray 500ml', asin: 'B00GKHI2PW', note: '12-month', desc: 'Household spray. 12-month protection.' },
-              { name: 'Zero In Home Flea Powder 300g', asin: 'B00KHV77Y4', note: 'Powder', desc: 'Powder for carpets and pet bedding.' },
-              { name: 'Beaphar Household Flea Powder 300g', asin: 'B001TQRC0K', note: 'Pet brand', desc: 'Trusted pet brand. Kills fleas and larvae.' }
+              { name: 'Ready Steady Defend Household Flea Powder 300g', asin: 'B0CKWKR6XQ', note: 'Powder', desc: 'Permethrin 0.5% w/w powder for carpets and upholstery. Leave it at least 2 hours, then vacuum.' },
+              { name: 'Beaphar Household Flea Powder 300g', asin: 'B0GYFJYRJ3', note: 'Permethrin', desc: '300g permethrin powder. The listing says 10g per square metre, up to 30 m².' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
                 <h3 className="font-bold text-lg text-gray-900 mb-2">{product.name}</h3>
@@ -433,7 +433,7 @@ export default function ProductsPage() {
             {[
               { name: 'Rentokil Wasp Foam 300ml', asin: 'B000TAY2EQ', note: '4m jet', desc: '4-meter jet spray. Professional strength formula.' },
               { name: 'Pest-X Pro Vortex Wasp Trap, 2 Pack', asin: 'B0H8XRYM9R', note: 'Reusable', desc: '2-pack hanging trap with four attractant sachets. The maker says no poisons.' },
-              { name: 'Zero In Wasp Killer 300ml', asin: 'B0082M8TU6', note: 'Expanding', desc: 'Expanding foam for nest treatment.' }
+              { name: 'Nippon Wasp Nest Destroyer Foam 300ml', asin: 'B0086F8IVY', note: '3 metres', desc: 'Foam with permethrin and tetramethrin. The maker says it reaches up to 3 metres.' }
             ].map((product, idx) => (
               <div key={idx} className="bg-white rounded-xl shadow-lg border-2 border-gray-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 p-6">
                 <h3 className="font-bold text-lg text-gray-900 mb-2">{product.name}</h3>

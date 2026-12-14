@@ -10,12 +10,12 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
     description:
-      "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
+      "Ten pheromone traps for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
     alternates: { canonical: "https://pestproindex.com/best/moth-traps" },
     openGraph: {
       title: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
       description:
-        "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
+        "Ten pheromone traps for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
       url: "https://pestproindex.com/best/moth-traps",
       type: "article",
       siteName: "PestPro Index",
@@ -28,7 +28,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "Best Moth Traps UK 2026: Clothes Moths and Pantry Moths",
   description:
-    "A refillable three-pack for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
+    "Ten pheromone traps for clothes moths in the wardrobe, and food-moth traps for the kitchen cupboard. Direct Amazon UK links.",
   datePublished: "2026-03-31",
   dateModified: "2026-12-12",
   author: {
@@ -127,30 +127,31 @@ type ProductRecord = {
 const products: ProductRecord[] = [
   {
     anchorId: "best-clothes",
-    asin: "B0B21S966L",
+    asin: "B0CGB12XNN",
     rank: 1,
-    cardName: "MothPrevention Clothes Moth Traps (3-Pack)",
+    cardName: "London Moth Clothes Moth Traps (10-Pack)",
     cardLabel: "Best Clothes Moth Trap",
     features: [
-      "Listed as a refillable clothes moth trap",
-      "Sold as a 3-pack",
-      "Listing describes it as odour-free and natural",
-      "For wardrobes and stored clothing",
+      "Number of pieces listed as 10; target species listed as Moth",
+      "The maker says the traps are for the common clothes moth, and can also suit case-making and pale-backed moths",
+      "The maker says they are not for the brown house moth, white-shouldered moth or Indian meal moth",
+      "Material listed as paper; the maker says the glue carries a pheromone",
+      "The listing does not state a lure life",
     ],
     tableCells: [
-      "MothPrevention Clothes Moth Traps",
+      "London Moth Clothes Moth Traps",
       "Best Clothes Moth Trap",
-      "Clothes moths",
-      "3 traps",
+      "Common clothes moth, per the maker",
+      "10 traps",
       "not stated",
     ],
     h2Label: "Best Clothes Moth Trap",
-    h2Name: "MothPrevention Clothes Moth Traps",
+    h2Name: "London Moth Clothes Moth Traps (10-Pack)",
     tocLabel: "Best Clothes Moth Trap",
-    tocName: "MothPrevention Clothes Moth Traps",
-    pick: "For clothes moths in a wardrobe or drawers: a refillable three-pack, listed as odour-free.",
-    blurb: "Our pick for clothes moths in a wardrobe or chest of drawers. You get three traps listed as refillable and odour-free, so the holders stay and only the pads change. The listing does not state a lure life.",
-    pros: ["Three traps in the pack", "Refillable, so the holders are kept", "Listed as odour-free", "Made for wardrobes and stored clothing"],
+    tocName: "London Moth Clothes Moth Traps",
+    pick: "For clothes moths in a wardrobe or drawers: ten pheromone glue traps.",
+    blurb: "Our pick for clothes moths in a wardrobe or chest of drawers. You get ten paper traps, and the maker says the glue carries a pheromone for the common clothes moth. The maker also says they can suit case-making and pale-backed moths, and that they are not for Indian meal moths or brown house moths. The listing does not state a lure life.",
+    pros: ["Ten traps in the pack", "Maker says they target the common clothes moth", "Paper, as listed", "Pheromone glue, per the maker"],
   },
   {
     anchorId: "best-pantry",
@@ -178,34 +179,6 @@ const products: ProductRecord[] = [
     pick: "For moths in the kitchen cupboard: three food moth traps and 20 pads in the pack.",
     blurb: "For moths in the kitchen cupboard. The pack has three traps and twenty pads, so you have fresh pads to hand when the first ones are spent. The listing states no lure life and names no moth species beyond food moths.",
     pros: ["Pheromone traps made for food moths", "3 traps and 20 pads in one pack", "Spare pads for refreshing the traps"],
-  },
-  {
-    anchorId: "best-value",
-    asin: "B07SS5DDWH",
-    rank: 3,
-    cardName: "Zero In Clothes Moth Trap (Twinpack)",
-    cardLabel: "Best Value",
-    features: [
-      "Two traps per pack",
-      "Hangs on a built-in hook or stands free",
-      "Listed as poison-free, using pheromones without poisons or chemicals",
-      "Listing states it is for monitoring infestations",
-      "Disposable once the trap is full",
-    ],
-    tableCells: [
-      "Zero In Clothes Moth Trap",
-      "Best Value",
-      "Clothes moths",
-      "2 traps",
-      "not stated",
-    ],
-    h2Label: "Best Value",
-    h2Name: "Zero In Clothes Moth Trap",
-    tocLabel: "Best Value",
-    tocName: "Zero In Clothes Moth Trap",
-    pick: "For checking whether you have clothes moths: two poison-free traps that hang or stand.",
-    blurb: "Pick this if you want to check for clothes moths without poison, since the listing states it is for monitoring infestations and is poison-free. Each trap hangs on its built-in hook or stands free in a drawer, and you throw it away once it is full.",
-    pros: ["Two traps per pack", "Hangs on a built-in hook or stands free", "Listed as poison-free", "Listing states it is for monitoring"],
   },
   {
     anchorId: "best-professional",
@@ -323,18 +296,17 @@ const tocItems = [
 
 
 const NOT_IDEAL: Record<string, string> = {
-  "B0B21S966L": "The moths are in the kitchen cupboard. The Demi Diamond traps on this page are the food-moth set.",
-  "B0189FU8KO": "The moths are in clothes. The MothPrevention traps on this page are the clothes-moth set.",
-  "B07SS5DDWH": "You need six traps for several rooms. That is the Pest Expert set on this page.",
-  "B01NCZJ2P4": "You only need to check one wardrobe. Smaller clothes-moth packs are also on this page.",
+  "B0CGB12XNN": "The moths are in the kitchen cupboard. The Demi Diamond traps on this page are the food-moth set.",
+  "B0189FU8KO": "The moths are in clothes. The London Moth traps on this page are the clothes-moth set.",
+  "B01NCZJ2P4": "You only need a few traps for one wardrobe. The clothes-moth set on this page is ten traps.",
   "B0086OZO12": "You do not already have trap holders. These are refill pads.",
   "B000LNFINU": "You need a pheromone trap to see whether moths are flying. These are cedarwood balls for boxes of stored knitwear.",
 };
 
 
 const faqs = [
-  { q: "What is the best clothes moth trap in the UK in 2026?", a: "On this page the MothPrevention Clothes Moth Traps (3-Pack) is the clothes-moth pick for a wardrobe or drawers, and the listing describes it as refillable and odour-free. The Zero In twin pack is the smaller poison-free option that hangs or stands. The Pest Expert set is six traps with a lure life of up to 12 weeks." },
-  { q: "What is the difference between a clothes moth trap and a pantry moth trap?", a: "This page matches the product to the moth and the room. MothPrevention, Zero In, Pest Expert and the Biocare refills are the clothes and carpet moth products. The Demi Diamond traps are the food-moth set for a kitchen cupboard." },
+  { q: "What is the best clothes moth trap in the UK in 2026?", a: "On this page the London Moth Clothes Moth Traps (10-Pack) is the clothes-moth pick for a wardrobe or drawers. The maker says they are for the common clothes moth. The Pest Expert set is six traps with a lure life of up to 12 weeks." },
+  { q: "What is the difference between a clothes moth trap and a pantry moth trap?", a: "This page matches the product to the moth and the room. London Moth, Pest Expert and the Biocare refills are the clothes and carpet moth products. The Demi Diamond traps are the food-moth set for a kitchen cupboard." },
   { q: "Will a pheromone moth trap kill the larvae in my clothes?", a: "No. The page says a pheromone lure imitates the female’s scent, so it draws males. Larvae are what eat clothes, and a trap does not touch them. The Biocare refill listing states monitoring use only." },
   { q: "Can I refill a clothes moth trap instead of buying a new one?", a: "Yes, if the holders are fine and the pads are spent. The Biocare listing on this page is twenty clothes and carpet moth refill pads." },
 ];
@@ -440,12 +412,12 @@ export default function BestMothTrapsPage() {
 
       <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
-        For UK homes in 2026, the best clothes moth trap on this page is the MothPrevention Clothes Moth Traps (3-Pack) for a wardrobe or drawers, and the Demi Diamond Food Moth Pheromone Traps are for a kitchen cupboard.
+        For UK homes in 2026, the best clothes moth trap on this page is the London Moth Clothes Moth Traps (10-Pack) for a wardrobe or drawers, and the Demi Diamond Food Moth Pheromone Traps are for a kitchen cupboard.
       </p>
 
 <p>
-        Here are six moth products, matched to the moth you have and where it
-        is. The MothPrevention three-pack is our pick for clothes moths in a
+        Here are five moth products, matched to the moth you have and where it
+        is. The London Moth ten-pack is our pick for clothes moths in a
         wardrobe or drawers, and the Demi Diamond traps suit food moths in a
         kitchen cupboard. If you want to check several rooms over a season, the
         Pest Expert set gives a lure life of up to 12 weeks; Biocare pads refill
@@ -539,7 +511,7 @@ export default function BestMothTrapsPage() {
             <strong>Holes in wool or silk, moths in the wardrobe.</strong>{" "}
             Clothes moth pheromone —{" "}
             <a href="#best-clothes" className="underline">
-              the three-pack refillable trap
+              the ten clothes-moth traps
             </a>
             .
           </li>
@@ -675,7 +647,7 @@ export default function BestMothTrapsPage() {
       </p>
       <h3>2. What the listing actually states about lure life</h3>
       <p>
-        Only one of the six listings here states how long its pheromone lasts —
+        Only one of the five listings here states how long its pheromone lasts —
         the Pest Expert set, at up to 12 weeks. The others do not state a figure,
         and the comparison table at the bottom says so rather than filling the
         gap. If lure life matters to you, that is the one listing that commits to

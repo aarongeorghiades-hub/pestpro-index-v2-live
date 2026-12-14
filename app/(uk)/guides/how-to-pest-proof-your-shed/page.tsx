@@ -333,14 +333,14 @@ export default function HowToPestProofYourShedPage() {
 
       <div className="not-prose space-y-4">
         <ProductCard
-          name="Rentokil Advanced Mouse Trap (3 Pack)"
+          name="ROSHIELD 6-Pack Mouse Trap"
           features={[
-            'Classic snap trap with easy-set mechanism',
-            'Instant kill — the most humane lethal trap type',
-            'Three traps per pack — set several at once',
-            'Place perpendicular to walls with trigger end against skirting',
+            'Six snap traps; target species listed as mouse and rat',
+            'The maker describes a high-strength spring, a sensitive trigger and a welded kill bar',
+            'The listing says they can sit inside Roshield rodent bait stations',
+            'Place the trigger end against the wall',
           ]}
-          asin="B07VKD7ZK4"
+          asin="B01NB0QNPI"
           bestFor="Best for Shed Mice"
           rank={2}
         />
@@ -443,10 +443,10 @@ export default function HowToPestProofYourShedPage() {
               </td>
             </tr>
             <tr>
-              <td className="py-3 px-4 text-[var(--color-ink)]">Stainless steel insect mesh (fine aperture)</td>
+              <td className="py-3 px-4 text-[var(--color-ink)]">BugMesh stainless insect mesh, 1mm, 6m x 50mm</td>
               <td className="py-3 px-4 text-[var(--color-ink-soft)]">Covering air vents to exclude mice, wasps, and flies</td>
               <td className="py-3 px-4">
-                <a href={`https://www.amazon.co.uk/dp/B077XX6NKB?tag=${UK_AMAZON_TAG}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-[var(--color-teal-deep)] hover:underline text-sm">View on Amazon</a>
+                <a href={`https://www.amazon.co.uk/dp/B08F7DBNJP?tag=${UK_AMAZON_TAG}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-[var(--color-teal-deep)] hover:underline text-sm">View on Amazon</a>
               </td>
             </tr>
             <tr>

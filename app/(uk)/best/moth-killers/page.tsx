@@ -184,24 +184,25 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-budget",
-    asin: "B002DYARYK",
+    asin: "B006LW9KX4",
     rank: 5,
-    cardName: "Rentokil Moth Killer Hanging Unit Twin Pack",
+    cardName: "Zero In Multi-Hook Clothes Moth Killer",
     cardLabel: "Best Budget Option",
     features: [
-      "Fetched title: Moth Killer hanging unit Twin Pack by RENTOKIL",
-      "Target species listed as Moth",
-      "The listing carries no feature bullets and names no active substance",
-      "Number of pieces listed as 1",
+      "Number of items listed as 1; manufacturer listed as STV",
+      "The maker says it kills clothes moths, their eggs and larvae",
+      "The maker says it hangs on a rail or lies flat in a drawer",
+      "The maker says it lasts up to 6 months, and that it is fragranced",
+      "No active substance is named",
     ],
-    tableCells: ["Rentokil hanging unit, twin pack", "Hanging unit; active not stated, as listed", "Best Budget Option"],
+    tableCells: ["Zero In multi-hook hanging unit", "Hanging unit; active not stated; up to 6 months, per the maker", "Best Budget Option"],
     h2Label: "Best Budget Option",
-    h2Name: "Rentokil Moth Killer Hanging Unit Twin Pack",
+    h2Name: "Zero In Multi-Hook Clothes Moth Killer",
     tocLabel: "Best Budget Option",
-    tocName: "Rentokil Moth Killer Hanging Unit Twin Pack",
-    pick: "For a wardrobe: a Rentokil hanging moth killer, titled as a twin pack.",
-    blurb: "A hanging moth killer from Rentokil for the wardrobe, titled as a twin pack. The listing carries no feature bullets and names no active substance, and its number of pieces reads 1, so check the pack before you buy.",
-    pros: ["Hanging unit format", "Titled as a twin pack", "Target species listed as moth"],
+    tocName: "Zero In Multi-Hook Moth Killer",
+    pick: "For a wardrobe or a drawer: one hanging unit the maker says lasts up to 6 months.",
+    blurb: "A single hanging moth killer for the wardrobe or a drawer. The maker says it kills clothes moths, eggs and larvae, that it can hang on a rail or lie flat, and that it lasts up to 6 months. It is fragranced. No active substance is named, and the number of items is 1.",
+    pros: ["Hangs or lies flat, per the maker", "Up to 6 months, per the maker", "Maker says it kills moths, eggs and larvae", "No active substance named"],
   },
 ];
 
@@ -507,14 +508,14 @@ export default function BestMothKillersPage() {
       <h3>2. Whether the listing names an active substance</h3>
       <p>
         None of the five does. The Acana listings state lavender and natural
-        oils; the Rentokil and London Moth listings state nothing. What kills
+        oils; the Zero In hanging unit and London Moth listings do not name an active. What kills
         the larvae, where a maker claims that, is on the pack.
       </p>
       <h3>3. How long the listing says it lasts</h3>
       <p>
         Acana hangers and sachets: up to 3 months each, with a date wheel or an
-        end indicator. London Moth traps: 4 months each once opened. Rentokil:
-        not stated.
+        end indicator. London Moth traps: 4 months each once opened. The Zero In hanging unit:
+        up to 6 months, per the maker.
       </p>
 
 

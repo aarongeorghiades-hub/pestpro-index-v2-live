@@ -215,7 +215,7 @@ export default function HowToGetRidOfSilverfishPage() {
       {/* ------------------------------------------------------------------ */}
             <p className="not-prose mb-3 text-sm font-semibold text-[var(--color-ink-mute)]">Last checked: December 2026</p>
       <p>
-        For UK homes in 2026, Ready Steady Defend Silverfish Killer Spray 1L is for skirting boards and corners, and the Super Ninja Silverfish Trap (3-Pack) is for finding where they walk.
+        For UK homes in 2026, NOPE! CP Silverfish Killer Spray 500ml is for skirting boards and corners, and the Super Ninja Silverfish Trap (10-Pack) is for finding where they walk.
       </p>
 
       <h2 id="what-are-silverfish">What Are Silverfish?</h2>
