@@ -128,8 +128,8 @@ type ProductRecord = {
 // FEATURE TEXT is rewritten from the banked Amazon bodies fetched 2026-09-01 and
 // re-read this round. A property is asserted only where the listing's own feature
 // text or detail table states it (S52-E), except where the PM ruled the fetched
-// product title sufficient (S50-H) — which is what keeps record 4's "half round"
-// and "1 metre" on the card.
+// product title sufficient (S50-H). Record 4 is now the Defender 5 metre gutter
+// pack, whose listing states half round and square guttering.
 const products: ProductRecord[] = [
   {
     anchorId: "best-overall",
@@ -223,31 +223,32 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-for-gutters",
-    asin: "B004EE18JK",
+    asin: "B007OURU34",
     rank: 4,
-    cardName: "Stainless Steel Pigeon Spikes Half Round Gutter Kit (1m)",
+    cardName: "Defender Gutter Spikes (5m)",
     cardLabel: "Best for Gutters",
     features: [
-      "Half round profile, per the listing title",
-      "Listed as 150mm x 112mm x 1m",
-      "Stainless steel, per the listing's detail table",
-      "Fits a curve a flat base cannot sit against",
+      "The listing says these gutter spikes stop pigeons and gulls landing in gutters and hoppers",
+      "15 strips of 33.4 cm, sold as a 5 metre pack",
+      "The listing says they clip onto the outside edge of the guttering",
+      "The maker says they fit half round and square guttering",
+      "Material listed as Durolon UV-stabilised polycarbonate plastic; pin height listed as 112 mm",
     ],
     tableCells: [
-      "Half Round Gutter Kit (1m)",
+      "Defender Gutter Spikes (5m)",
       "Best for Gutters",
-      "1 m, listed 150mm x 112mm x 1m",
+      "5 m, 15 strips of 33.4 cm",
       "not stated",
-      "Stainless steel",
-      "not stated",
+      "Durolon UV-stabilised polycarbonate plastic",
+      "Clips onto the outside edge of the guttering",
     ],
     h2Label: "Best for Gutters",
-    h2Name: "Stainless Steel Half Round Gutter Kit",
+    h2Name: "Defender Gutter Spikes (5m)",
     tocLabel: "Best for Gutters",
-    tocName: "Half Round Gutter Kit",
-    pick: "Best for guttering: a half round stainless kit shaped for the curve.",
-    blurb: "Guttering is the one place a flat strip will not sit, because the surface is curved. This half round kit is made for that shape, listed at 150mm x 112mm x 1m in stainless steel. If birds are using the gutter and the sills, you need this and a flat strip.",
-    pros: ["Half round profile for gutters", "Stainless steel, per the detail table", "Listed at 150mm x 112mm x 1m"],
+    tocName: "Defender Gutter Spikes",
+    pick: "Best for guttering: a 5 metre clip-on pack the maker says fits half round and square gutters.",
+    blurb: "Guttering is the one place a flat sill strip is the wrong shape. This pack is sold as gutter spikes: 15 strips of 33.4 cm, five metres in all, that the listing says clip onto the outside edge of the guttering. The maker says they fit half round and square guttering and sit so water can still flow underneath. If birds are using the gutter and the sills, you need this and a flat strip.",
+    pros: ["Sold as gutter spikes for pigeons and gulls", "5 metres, 15 strips of 33.4 cm", "Clips onto the outside edge, per the listing", "Maker says half round and square guttering"],
   },
   {
     anchorId: "offo-steel-spikes",
@@ -385,7 +386,7 @@ export default function BestPigeonSpikesPage() {
       </div>
 
       <p>
-        Spikes are for pigeons that roost on a ledge, and the five sets here cover sills, deep ledges, gutters and short runs. The S4U steel kit suits a couple of sills and a length of coping. Choose the Defender plastic strips for ledges up to 20 cm deep, or the half round kit if birds are using the gutter. If birds are already nesting, read the legal position before you fit anything.
+        Spikes are for pigeons that roost on a ledge, and the five sets here cover sills, deep ledges, gutters and short runs. The S4U steel kit suits a couple of sills and a length of coping. Choose the Defender plastic strips for ledges up to 20 cm deep, or the Defender gutter spikes if birds are using the gutter. If birds are already nesting, read the legal position before you fit anything.
       </p>
 
       {/* [16] Comparison table */}
@@ -484,7 +485,7 @@ export default function BestPigeonSpikesPage() {
             <strong>Gutters as well as sills.</strong> A flat base will not sit on
             a curve —{" "}
             <a href="#best-for-gutters" className="underline">
-              the half round gutter kit
+              the Defender gutter spikes
             </a>
             .
           </li>

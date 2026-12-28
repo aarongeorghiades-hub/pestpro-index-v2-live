@@ -189,7 +189,7 @@ export default function ProductsPage() {
                 { name: 'ASPECTEK 6-Pack Mouse Trap', asin: 'B00HDVUTZA', desc: 'Reusable snap traps with professional design. Reliable and durable.' },
               { name: 'ROSHIELD Humane Mouse Trap 2-Pack', asin: 'B0CP847PTB', note: 'Humane', desc: 'Two live-catch traps. The maker says they catch mice alive, indoors or out.' },
               { name: 'SWISSINNO Catch Alive Mouse Cage', asin: 'B00C9UZQNK', note: 'Wood', desc: 'One wooden live-catch cage. The title says wood and metal.' },
-              { name: 'REPELEM Peppermint Repellent Sachets', asin: 'B0CGVDXC9C', note: 'Natural', desc: 'Natural peppermint deterrent. Prevents mice from entering.' },
+              { name: 'Scurry Peppermint Oil Rodent Repellent Sachets 8-Pack', asin: 'B0G5B8QQZC', note: 'Natural', desc: 'Eight peppermint oil sachets. The listing says they are for indoor use in homes, garages, lofts and sheds.' },
               { name: 'ASelected 16 Meter Steel Wire Wool 4Pcs 0000 Steel Wool Mice, Grade 0000 Wire Hardware Cloth for Cleaning, Buffing, Polishing Glass, Windows, Tiles, Metal, 4x100g, (4m/Roll) x 4, Grey', asin: 'B0B8SHRBWK' },
               { name: 'The Big Cheese Barrier Foam', asin: 'B0DG629WMQ', note: 'Expanding foam', desc: 'Stops mouse access through holes and gaps.' },
               { name: 'Wire Mesh Roll for Proofing', asin: 'B0BF531JPD', note: 'Air brick protection', desc: 'Protects air bricks and vents from mouse entry.' },
