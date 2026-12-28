@@ -122,25 +122,25 @@ const products: ProductRecord[] = [
   },
   {
     anchorId: "best-water-based",
-    asin: "B008NKRSAO",
+    asin: "B07CGFH9X7",
     rank: 2,
-    cardName: "Everbuild Triple Action Wood Treatment 25L",
+    cardName: "Permagard Insecticide 1L Concentrate — Woodworm Killer",
     cardLabel: "Best 25-Litre Concentrate",
     features: [
-      "25 litres, as listed; brand Everbuild",
-      "The description says it penetrates wood and joinery and protects against wet rot, dry rot, fungi and wood-boring insects and larvae",
-      "Listed for internal and external use, including damp timber",
-      "One feature says solvent-free; the material row says solvent based",
-      "The listing does not describe it as a concentrate to dilute, and names no active substance",
+      "1 litre of concentrate, as listed; brand Permagard Products Ltd",
+      "The listing says 1L of concentrate is diluted with 24L of water",
+      "The listing says the diluted mix treats 82.5–125 m² of timber, depending on use",
+      "The product description names permethrin and says it is applied by low-pressure spray or brush",
+      "The listing describes it as a professional concentrated woodworm treatment; delivery is listed as GB mainland only",
     ],
-    tableCells: ["Everbuild Triple Action 25L", "25 litre tin; wood-boring insects named; active not stated", "Best 25-Litre Concentrate"],
+    tableCells: ["Permagard 1L Concentrate", "Concentrate; 1L + 24L water; permethrin named in the description", "Best 25-Litre Concentrate"],
     h2Label: "Best 25-Litre Concentrate",
-    h2Name: "Everbuild Triple Action Wood Treatment 25L",
+    h2Name: "Permagard Insecticide 1L Concentrate",
     tocLabel: "Best 25-Litre Concentrate",
-    tocName: "Everbuild Triple Action 25L",
-    pick: "For a lot of timber: a 25 litre tin the description says kills wood-boring insects and larvae.",
-    blurb: "For a large amount of timber. The description says this 25 litre Everbuild treatment penetrates wood and joinery and protects against wet rot, dry rot, fungi and wood-boring insects and larvae. It is listed for inside and outside, including damp timber. One feature calls it solvent-free and the material row says solvent based, so read the tin. It is not described as a concentrate you dilute, and no active is named.",
-    pros: ["25 litres, as listed", "Description names wood-boring insects and larvae", "Listed for internal and external use", "No active substance named"],
+    tocName: "Permagard 1L Concentrate",
+    pick: "For a lot of timber: a 1 litre concentrate the listing says to dilute with 24 litres of water.",
+    blurb: "For a large amount of timber. This is a 1 litre concentrate, and the listing says to dilute it with 24 litres of water. The same listing says that mix treats 82.5 to 125 square metres of timber, depending on use. The product description names permethrin and says to apply it by low-pressure spray or brush. Delivery is listed as GB mainland only.",
+    pros: ["1 litre concentrate, as listed", "Listing says dilute with 24 litres of water", "Description names permethrin", "Spray or brush, per the description"],
   },
   {
     anchorId: "best-spray",
@@ -215,7 +215,7 @@ export default function BestWoodwormTreatmentsPage() {
   return (
     <GuideLayout
       title="Best Woodworm Treatments UK 2026 &mdash; Fluids &amp; Sprays"
-      subtitle="Three woodworm treatments and a moisture meter for UK homes, from a litre of solvent fluid to a 25 litre tin and a 500ml spray"
+      subtitle="Three woodworm treatments and a moisture meter for UK homes, from a litre of solvent fluid to a concentrate that makes 25 litres and a 500ml spray"
       lastUpdated="September 2026"
       readingTime="8 min"
       breadcrumbParent={{ label: "Best", href: "/best" }}
@@ -256,8 +256,9 @@ export default function BestWoodwormTreatmentsPage() {
 
       <p>
         Three woodworm treatments and one moisture meter. Barrettine&rsquo;s 1
-        litre solvent fluid is the main pick, the Everbuild tin is 25
-        litres if you have a lot of timber, and the Soluguard 500ml spray is
+        litre solvent fluid is the main pick, the Permagard 1 litre concentrate
+        is the listing that says to dilute with 24 litres of water if you have a
+        lot of timber, and the Soluguard 500ml spray is
         the small-area option, with coverage listed at 1.65 m². If you are unsure whether the timber is
         damp, start with the Stanley meter.
       </p>
@@ -355,8 +356,8 @@ export default function BestWoodwormTreatmentsPage() {
             .
           </li>
           <li>
-            <strong>You are choosing between a fluid, a 25 litre tin and a spray.</strong>{" "}
-            One of the three treatments names its active; two do not &mdash;{" "}
+            <strong>You are choosing between a fluid, a concentrate and a spray.</strong>{" "}
+            Two of the three treatments name permethrin; one does not &mdash;{" "}
             <a href="#what-decides" className="underline">
               what decides the choice
             </a>
@@ -468,13 +469,14 @@ export default function BestWoodwormTreatmentsPage() {
       </p>
       <h3>2. Whether the listing names an active substance</h3>
       <p>
-        Soluguard states permethrin at 0.2%. The Barrettine listing claims
-        what it kills and names no substance. The Everbuild listing names wood-boring insects and names no substance.
-        What is in the spray is on the page; what is in the other two is on the container.
+        Soluguard states permethrin at 0.2%. The Permagard description names
+        permethrin. The Barrettine listing claims
+        what it kills and names no substance.
+        What is in the spray and the concentrate is on the page; what is in the Barrettine fluid is on the container.
       </p>
       <h3>3. How it is applied, as listed</h3>
       <p>
-        The 1-litre Barrettine fluid does not state an application method on the listing used here. Everbuild is a 25 litre tin and is not described as a concentrate to dilute. Soluguard is applied by brush or spray, with coverage listed as 1.65 m². The meter treats nothing and is listed
+        The 1-litre Barrettine fluid does not state an application method on the listing used here. Permagard is a 1 litre concentrate the listing says to dilute with 24 litres of water, then apply by spray or brush. Soluguard is applied by brush or spray, with coverage listed as 1.65 m². The meter treats nothing and is listed
         for wood from 6-44%.
       </p>
 
@@ -512,11 +514,11 @@ export default function BestWoodwormTreatmentsPage() {
           substitute for drying, per SPAB.
         </li>
         <li>
-          <strong>Read the container, not the listing.</strong> Two of the three
-          treatments name no active substance online.
+          <strong>Read the container, not the listing.</strong> One of the three
+          treatments names no active substance online.
         </li>
         <li>
-          <strong>Match the product to the area.</strong> The litre fluid or the 25 litre tin
+          <strong>Match the product to the area.</strong> The litre fluid or the diluted concentrate
           for a larger area; the Soluguard spray for the small area its listing covers.
         </li>
         <li>
